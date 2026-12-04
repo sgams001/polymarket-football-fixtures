@@ -1,5 +1,8 @@
 const list = document.getElementById("list");
 const meta = document.getElementById("meta");
+const expandAll = document.getElementById("expand-all");
+const collapseAll = document.getElementById("collapse-all");
+const STORAGE_KEY = "open-leagues";
 
 const fmt = new Intl.DateTimeFormat("zh-CN", {
   timeZone: "Asia/Shanghai",
@@ -18,6 +21,22 @@ function el(tag, cls, text) {
   return node;
 }
 
+function readOpen() {
+  try {
+    return new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]"));
+  } catch {
+    return new Set();
+  }
+}
+
+function saveOpen(set) {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify([...set]));
+  } catch {
+    /* storage unavailable */
+  }
+}
+
 function matchRow(m) {
   const row = el("li", "match");
   const teams = el("div", "teams");
@@ -31,15 +50,28 @@ function matchRow(m) {
   return row;
 }
 
-function leagueSection(nameEn, nameZh, items) {
-  const section = el("section", "league");
-  const head = el("h2");
-  head.append(el("span", null, nameZh === nameEn ? nameEn : nameZh));
-  if (nameZh !== nameEn) head.append(el("small", null, nameEn));
+function leagueSection(nameEn, nameZh, items, openSet) {
+  const details = el("details", "league");
+  details.dataset.league = nameEn;
+  details.open = openSet.has(nameEn);
+
+  const summary = el("summary");
+  const title = el("span", "league-title");
+  title.append(el("span", "name-zh", nameZh === nameEn ? nameEn : nameZh));
+  if (nameZh !== nameEn) title.append(el("small", "name-en", nameEn));
+  summary.append(title, el("span", "count", `${items.length} 场`));
+
   const ul = el("ul", "matches");
   items.forEach((m) => ul.append(matchRow(m)));
-  section.append(head, ul);
-  return section;
+  details.append(summary, ul);
+
+  details.addEventListener("toggle", () => {
+    const set = readOpen();
+    if (details.open) set.add(nameEn);
+    else set.delete(nameEn);
+    saveOpen(set);
+  });
+  return details;
 }
 
 async function load() {
@@ -62,13 +94,27 @@ async function load() {
       if (!groups.has(m.league.en)) groups.set(m.league.en, []);
       groups.get(m.league.en).push(m);
     }
+    const openSet = readOpen();
     for (const [nameEn, items] of groups) {
-      list.append(leagueSection(nameEn, items[0].league.zh, items));
+      list.append(leagueSection(nameEn, items[0].league.zh, items, openSet));
     }
   } catch (err) {
     meta.textContent = "加载失败";
     list.append(el("p", "empty", `数据加载失败：${err.message}`));
   }
 }
+
+function setAll(open) {
+  const set = open ? new Set() : readOpen();
+  list.querySelectorAll("details.league").forEach((node) => {
+    node.open = open;
+    if (open) set.add(node.dataset.league);
+    else set.delete(node.dataset.league);
+  });
+  saveOpen(set);
+}
+
+if (expandAll) expandAll.addEventListener("click", () => setAll(true));
+if (collapseAll) collapseAll.addEventListener("click", () => setAll(false));
 
 load();
