@@ -5,6 +5,7 @@ Collects league, teams and kickoff time, translates names to Chinese with a
 committed dictionary cache, and writes data/matches.json for the static page.
 """
 import argparse
+import html
 import json
 import os
 import re
@@ -39,6 +40,7 @@ LEAGUE_ALIASES = {
     "spanish la liga": "La Liga",
     "serie a": "Serie A",
     "italian serie a": "Serie A",
+    "sea": "Serie A",
     "bundesliga": "Bundesliga",
     "german bundesliga": "Bundesliga",
     "ligue 1": "Ligue 1",
@@ -90,7 +92,7 @@ TITLE_SPLIT = re.compile(r"\s+(?:vs\.?|v\.?|versus)\s+", re.I)
 MAX_LOOKBACK = timedelta(hours=2)
 MAX_LOOKAHEAD = timedelta(days=3)
 MAX_MATCHES = 400
-MAX_TRANSLATIONS = 180
+MAX_TRANSLATIONS = 300
 
 
 def http_json(url, timeout=25, retries=2):
@@ -138,37 +140,41 @@ def parse_iso(value):
     return moment if moment.tzinfo else moment.replace(tzinfo=timezone.utc)
 
 
-def fetch_window_events(limit=25, max_pages=48):
+def fetch_window_events(limit=25, step_hours=6, max_pages=16):
     now = datetime.now(timezone.utc)
-    end_min = now.strftime("%Y-%m-%dT%H:%M:%SZ")
-    end_max = (now + MAX_LOOKAHEAD + timedelta(hours=6)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    events, seen, offset = [], set(), 0
-    for _ in range(max_pages):
-        query = urllib.parse.urlencode(
-            {
-                "tag_slug": "soccer",
-                "closed": "false",
-                "active": "true",
-                "limit": limit,
-                "offset": offset,
-                "end_date_min": end_min,
-                "end_date_max": end_max,
-            }
-        )
-        try:
-            page = http_json(f"{GAMMA}/events?{query}")
-        except Exception as exc:  # noqa: BLE001
-            print(f"[warn] fetch offset {offset}: {exc}", file=sys.stderr)
-            break
-        if not isinstance(page, list) or not page:
-            break
-        for event in page:
-            if isinstance(event, dict) and event.get("id") not in seen:
-                seen.add(event.get("id"))
-                events.append(event)
-        if len(page) < limit:
-            break
-        offset += limit
+    end = now + MAX_LOOKAHEAD + timedelta(hours=6)
+    events, seen = [], set()
+    start = now
+    while start < end:
+        stop = min(start + timedelta(hours=step_hours), end)
+        offset = 0
+        for _ in range(max_pages):
+            query = urllib.parse.urlencode(
+                {
+                    "tag_slug": "soccer",
+                    "closed": "false",
+                    "active": "true",
+                    "limit": limit,
+                    "offset": offset,
+                    "end_date_min": start.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                    "end_date_max": stop.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                }
+            )
+            try:
+                page = http_json(f"{GAMMA}/events?{query}")
+            except Exception as exc:  # noqa: BLE001
+                print(f"[warn] fetch {start.isoformat()} offset {offset}: {exc}", file=sys.stderr)
+                break
+            if not isinstance(page, list) or not page:
+                break
+            for event in page:
+                if isinstance(event, dict) and event.get("id") not in seen:
+                    seen.add(event.get("id"))
+                    events.append(event)
+            if len(page) < limit:
+                break
+            offset += limit
+        start = stop
     return events
 
 
@@ -273,6 +279,68 @@ def gemini_translate(text):
         return None
 
 
+WIKI_UA = "polymarket-football-fixtures/1.0 (https://github.com/sgams001/polymarket-football-fixtures)"
+
+
+def wiki_json(params):
+    params = {**params, "format": "json", "formatversion": "2"}
+    url = "https://en.wikipedia.org/w/api.php?" + urllib.parse.urlencode(params)
+    req = urllib.request.Request(url, headers={"User-Agent": WIKI_UA})
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        return json.load(resp)
+
+
+def wiki_langlink(title):
+    data = wiki_json({"action": "query", "titles": title, "redirects": "1", "prop": "langlinks", "lllang": "zh", "lllimit": "1"})
+    pages = (data.get("query") or {}).get("pages") or []
+    if not pages or pages[0].get("missing"):
+        return None
+    links = pages[0].get("langlinks") or []
+    if not links:
+        return None
+    link = links[0]
+    return link.get("title") if isinstance(link, dict) else str(link)
+
+
+def zh_simplify(title):
+    try:
+        url = "https://zh.wikipedia.org/w/api.php?" + urllib.parse.urlencode(
+            {
+                "action": "parse",
+                "page": title,
+                "prop": "displaytitle",
+                "variant": "zh-cn",
+                "redirects": "1",
+                "format": "json",
+                "formatversion": "2",
+            }
+        )
+        req = urllib.request.Request(url, headers={"User-Agent": WIKI_UA})
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            data = json.load(resp)
+        text = (data.get("parse") or {}).get("displaytitle") or ""
+        text = html.unescape(re.sub(r"<[^>]+>", "", text)).strip()
+        return text if text and has_cjk(text) else None
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def wikipedia_translate(text):
+    try:
+        zh = wiki_langlink(text)
+        if not zh:
+            hits = wiki_json({"action": "query", "list": "search", "srsearch": f"{text} football club", "srlimit": "1"})
+            results = (hits.get("query") or {}).get("search") or []
+            if not results:
+                return None
+            zh = wiki_langlink(results[0]["title"])
+    except Exception:  # noqa: BLE001
+        return None
+    if not zh or not has_cjk(zh):
+        return None
+    return zh_simplify(zh) or zh
+
+
 def mymemory_translate(text):
     query = urllib.parse.urlencode({"q": text, "langpair": "en|zh-CN"})
     try:
@@ -299,7 +367,7 @@ class Translator:
             return hit
         if has_cjk(name) or not self.online or self.budget <= 0 or norm(name) in self.failed:
             return name
-        zh = gemini_translate(name) or mymemory_translate(name)
+        zh = gemini_translate(name) or wikipedia_translate(name) or mymemory_translate(name)
         self.budget -= 1
         time.sleep(0.2)
         if not zh:
