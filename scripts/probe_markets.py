@@ -13,10 +13,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
+from trade import config, events as events_cache  # noqa: E402
 from trade.match import match_signals  # noqa: E402
-from trade.polymarket import fetch_events  # noqa: E402
 from trade.signals import fetch_strict_core  # noqa: E402
-from trade import config  # noqa: E402
 
 
 def reachable(url: str, timeout: int = 6) -> bool:
@@ -45,12 +44,17 @@ def main() -> int:
         print("    python3 scripts/probe_markets.py")
         return 2
 
-    try:
-        events = fetch_events()
-    except Exception as exc:  # noqa: BLE001
-        print(f"[x] 拉取 Polymarket 事件失败: {exc}")
-        return 2
-    print(f"[2/3] Polymarket soccer 事件: {len(events)} 个")
+    events = events_cache.load()
+    source = "cache"
+    if events is None:
+        try:
+            events_cache.refresh(signals)
+            events = events_cache.load() or []
+            source = "live"
+        except Exception as exc:  # noqa: BLE001
+            print(f"[x] 拉取 Polymarket 事件失败: {exc}")
+            return 2
+    print(f"[2/3] Polymarket soccer 事件: {len(events)} 个（{source}）")
 
     matched = match_signals(signals, events)
     print(f"[3/3] 匹配到含 goals 市场的场次: {len(matched)}\n")
