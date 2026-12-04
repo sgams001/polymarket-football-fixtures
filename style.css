@@ -30,24 +30,63 @@ h1 span { color: var(--muted); font-size: 14px; font-weight: 500; margin-left: 8
 
 main { max-width: 860px; margin: 0 auto; padding: 12px 16px 40px; }
 
-.league { margin-top: 18px; }
-.league h2 {
+.toolbar {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  padding: 4px 0 8px;
+}
+.toolbar button {
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.toolbar button:hover { border-color: var(--accent); color: var(--accent); }
+
+.league {
+  margin-top: 10px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.league summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 14px;
   font-size: 15px;
-  margin: 0 0 8px;
+  user-select: none;
+}
+.league summary::-webkit-details-marker { display: none; }
+.league summary::after {
+  content: "▸";
+  color: var(--muted);
+  transition: transform 0.15s;
+}
+.league[open] summary::after { transform: rotate(90deg); }
+.league summary:hover .name-zh { color: var(--accent); }
+.league-title {
   display: flex;
   align-items: baseline;
   gap: 8px;
+  min-width: 0;
+  flex: 1;
 }
-.league h2 small { color: var(--muted); font-weight: 500; font-size: 12.5px; }
+.league-title .name-en { color: var(--muted); font-weight: 500; font-size: 12.5px; }
+.count { color: var(--muted); font-size: 12.5px; white-space: nowrap; }
 
 .matches {
   list-style: none;
   margin: 0;
   padding: 0;
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  overflow: hidden;
-  background: var(--panel);
+  border-top: 1px solid var(--line);
 }
 
 .match {
