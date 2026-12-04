@@ -37,7 +37,25 @@ function saveOpen(set) {
   }
 }
 
-function matchRow(m) {
+const SIGNAL_LABELS = { strict: "4+ 强", core: "4+ 核心", watch: "4+ 观察" };
+
+function matchKey(m) {
+  return `${m.kickoff}|${m.league.en}|${m.home.en}|${m.away.en}`;
+}
+
+function signalBadge(sig) {
+  const a = el("a", `sig sig-${sig.tier}`, SIGNAL_LABELS[sig.tier] || "4+");
+  a.href = sig.link || "#";
+  a.target = "_blank";
+  a.rel = "noopener";
+  const parts = [];
+  if (sig.market_p4p != null) parts.push(`市场P4+ ${Math.round(sig.market_p4p * 100)}%`);
+  if (sig.xg_total != null) parts.push(`xG ${Number(sig.xg_total).toFixed(2)}`);
+  a.title = [...parts, "TTG4 信号"].join(" · ");
+  return a;
+}
+
+function matchRow(m, signals) {
   const row = el("li", "match");
   const teams = el("div", "teams");
   teams.append(
@@ -46,11 +64,13 @@ function matchRow(m) {
   );
   const time = el("div", "time");
   time.append(el("span", "kickoff", fmt.format(new Date(m.kickoff))), el("span", "tz", "北京时间"));
-  row.append(teams, time);
+  const sig = signals && signals[matchKey(m)];
+  if (sig) row.append(teams, signalBadge(sig), time);
+  else row.append(teams, time);
   return row;
 }
 
-function leagueSection(nameEn, nameZh, items, openSet) {
+function leagueSection(nameEn, nameZh, items, openSet, signals) {
   const details = el("details", "league");
   details.dataset.league = nameEn;
   details.open = openSet.has(nameEn);
@@ -62,7 +82,7 @@ function leagueSection(nameEn, nameZh, items, openSet) {
   summary.append(title, el("span", "count", `${items.length} 场`));
 
   const ul = el("ul", "matches");
-  items.forEach((m) => ul.append(matchRow(m)));
+  items.forEach((m) => ul.append(matchRow(m, signals)));
   details.append(summary, ul);
 
   details.addEventListener("toggle", () => {
@@ -80,8 +100,11 @@ async function load() {
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
     const matches = data.matches || [];
+    const sigRes = await fetch(`data/signals.json?v=${Date.now()}`).catch(() => null);
+    const signals = (sigRes && sigRes.ok ? (await sigRes.json()).signals : null) || {};
+    const sigCount = Object.keys(signals).length;
     meta.textContent = data.updatedAt
-      ? `共 ${matches.length} 场 · 更新于 ${fmt.format(new Date(data.updatedAt))}（北京时间）`
+      ? `共 ${matches.length} 场${sigCount ? ` · TTG4 信号 ${sigCount} 场` : ""} · 更新于 ${fmt.format(new Date(data.updatedAt))}（北京时间）`
       : "暂无数据";
 
     if (!matches.length) {
@@ -96,7 +119,7 @@ async function load() {
     }
     const openSet = readOpen();
     for (const [nameEn, items] of groups) {
-      list.append(leagueSection(nameEn, items[0].league.zh, items, openSet));
+      list.append(leagueSection(nameEn, items[0].league.zh, items, openSet, signals));
     }
   } catch (err) {
     meta.textContent = "加载失败";
