@@ -93,11 +93,17 @@ LEAGUE_ALIASES = {
 
 SKIP_TAGS = {"sports", "football", "soccer", "games", "sports games", "international"}
 
+EXONYMS = {
+    "munchen": "munich",
+    "koln": "cologne",
+    "nurnberg": "nuremberg",
+}
+
 TITLE_SPLIT = re.compile(r"\s+(?:vs\.?|v\.?|versus)\s+", re.I)
 MAX_LOOKBACK = timedelta(hours=2)
 MAX_LOOKAHEAD = timedelta(days=12)
 MAX_MATCHES = 400
-MAX_TRANSLATIONS = 60
+MAX_TRANSLATIONS = 180
 
 
 def http_json(url, timeout=25, retries=2):
@@ -215,12 +221,17 @@ class ZhDict:
         self.dirty = False
 
     def lookup(self, table, name):
-        key = norm(name)
+        key = " ".join(EXONYMS.get(tok, tok) for tok in norm(name).split())
         target = self.leagues if table == "leagues" else self.teams
-        for candidate in (key, re.sub(r" (f c|fc|afc|cf|sc|ac|club|football club)$", "", key)):
-            for known, zh in target.items():
-                if norm(known) == candidate:
-                    return zh
+        trimmed = re.sub(r" (f c|fc|afc|cf|sc|ac|club|football club)$", "", key)
+        bare = re.sub(r"^(fc|afc|cf|sc|ac|as|ss|ssc|rc|cd|ca|club|sl|sk|sv|vfl|vfb|tsg|fs|us|ud|cs|fk|if) ", "", trimmed)
+        index = {}
+        for known, zh in target.items():
+            known_key = " ".join(EXONYMS.get(tok, tok) for tok in norm(known).split())
+            index.setdefault(known_key, zh)
+        for candidate in (key, trimmed, bare):
+            if candidate in index:
+                return index[candidate]
         return None
 
     def add(self, table, name, zh):
@@ -289,6 +300,7 @@ class Translator:
         time.sleep(0.2)
         if not zh:
             self.failed.add(norm(name))
+            print(f"[warn] translate failed ({self.table}): {name}", file=sys.stderr)
             return name
         self.dictionary.add(self.table, name, zh)
         return zh
