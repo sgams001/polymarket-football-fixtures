@@ -183,11 +183,7 @@ def event_kickoff(event):
     return None
 
 
-MARKET_SUFFIX = re.compile(
-    r"\s*[-–]\s*(?:exact score|first team to score|halftime result|player props|more markets"
-    r"|correct score|both teams to score|total goals|odd/even|anytime goalscorer)\b.*$",
-    re.I,
-)
+MARKET_SUFFIX = re.compile(r"\s+[-–]\s+[^-–]+$")
 
 
 def parse_teams(title):
@@ -309,6 +305,7 @@ class Translator:
             self.failed.add(norm(name))
             print(f"[warn] translate failed ({self.table}): {name}", file=sys.stderr)
             return name
+        zh = re.sub(r"(足球俱乐部|足球会|足球隊)$", "", zh).strip()
         self.dictionary.add(self.table, name, zh)
         return zh
 
