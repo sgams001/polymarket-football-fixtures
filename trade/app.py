@@ -5,7 +5,7 @@ import time
 from pathlib import Path
 
 from fastapi import Depends, FastAPI, HTTPException
-from fastapi.responses import HTMLResponse
+from fastapi.responses import FileResponse, HTMLResponse
 from fastapi.security import HTTPBasic, HTTPBasicCredentials
 from pydantic import BaseModel
 
@@ -14,6 +14,8 @@ from .match import match_signals
 from .polymarket import fetch_events, over_price
 
 TEMPLATE = Path(__file__).parent / "templates" / "index.html"
+SITE_DIR = (Path(__file__).parent.parent / "site").resolve()
+DATA_DIR = Path(config.ROOT).resolve() / "data"
 security = HTTPBasic(auto_error=False)
 
 app = FastAPI(title="Polymarket 4+ signals", docs_url=None, redoc_url=None)
@@ -47,6 +49,24 @@ def board(force: bool = False):
 @app.get("/", response_class=HTMLResponse)
 def index(_: None = Depends(auth)):
     return TEMPLATE.read_text(encoding="utf-8")
+
+
+@app.get("/fixtures", response_class=HTMLResponse)
+def fixtures_page(_: None = Depends(auth)):
+    return FileResponse(SITE_DIR / "index.html")
+
+
+@app.get("/fixtures/{path:path}")
+def fixtures_static(path: str, _: None = Depends(auth)):
+    if path.startswith("data/"):
+        target = (DATA_DIR / path[5:]).resolve()
+        base = DATA_DIR
+    else:
+        target = (SITE_DIR / path).resolve()
+        base = SITE_DIR
+    if not target.is_file() or not target.is_relative_to(base):
+        raise HTTPException(404)
+    return FileResponse(target)
 
 
 @app.get("/api/signals")
