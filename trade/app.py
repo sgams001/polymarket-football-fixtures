@@ -9,7 +9,7 @@ from fastapi.responses import HTMLResponse
 from fastapi.security import HTTPBasic, HTTPBasicCredentials
 from pydantic import BaseModel
 
-from . import config, orders, signals, store
+from . import config, events as events_cache, orders, signals, store
 from .match import match_signals
 from .polymarket import fetch_events, over_price
 
@@ -34,7 +34,12 @@ def auth(creds: HTTPBasicCredentials | None = Depends(security)):
 
 def board(force: bool = False):
     if force or time.time() - _board["ts"] > BOARD_TTL:
-        items = match_signals(signals.fetch_strict_core(), fetch_events())
+        sigs = signals.fetch_strict_core()
+        evs = events_cache.load()
+        if evs is None:
+            evs = events_cache.refresh(sigs)
+            evs = events_cache.load() or []
+        items = match_signals(sigs, evs)
         _board.update(ts=time.time(), items=items)
     return _board["items"]
 
