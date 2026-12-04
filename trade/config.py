@@ -27,3 +27,4 @@ SITE_USER = env("TRADE_USER")
 SITE_PASS = env("TRADE_PASS")
 
 DB_PATH = env("TRADE_DB", str(ROOT / "data" / "trade.db"))
+PRICE_LINES = tuple(x.strip() for x in env("TRADE_LINES", "2.5,3.5").split(",") if x.strip())
