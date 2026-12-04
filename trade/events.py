@@ -18,6 +18,16 @@ def refresh(signals=None, max_pages=6, limit=25):
     if not signals:
         return store(fetch_events(max_pages=2, limit=limit))
 
+    from . import discover
+
+    events = discover.events_for(signals)
+    if events:
+        return store(events)
+
+    return _refresh_windows(signals, max_pages, limit)
+
+
+def _refresh_windows(signals, max_pages=6, limit=25):
     from .match import find_event
     from .polymarket import event_kickoff, fetch_page
 
