@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T02:27:06Z",
+ "updatedAt": "2026-12-04T02:28:17Z",
  "count": 110,
  "matches": [
   {
@@ -1252,7 +1252,7 @@
    },
    "home": {
     "en": "AEK",
-    "zh": "AEK"
+    "zh": "AEK雅典"
    },
    "away": {
     "en": "Galatasaray SK",
@@ -1647,7 +1647,7 @@
    },
    "away": {
     "en": "NEC",
-    "zh": "NEC"
+    "zh": "奈梅亨"
    },
    "kickoff": "2026-12-10T17:45:00Z"
   },
@@ -1732,7 +1732,7 @@
    },
    "away": {
     "en": "OFI",
-    "zh": "OFI"
+    "zh": "OFI克里特"
    },
    "kickoff": "2026-12-10T20:00:00Z"
   },
