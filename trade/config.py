@@ -28,3 +28,4 @@ SITE_PASS = env("TRADE_PASS")
 
 DB_PATH = env("TRADE_DB", str(ROOT / "data" / "trade.db"))
 PRICE_LINES = tuple(x.strip() for x in env("TRADE_LINES", "2.5,3.5").split(",") if x.strip())
+ONLINE_TRANSLATE = env("TRADE_TRANSLATE", "1").lower() not in ("0", "false", "no")
