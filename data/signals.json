@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T11:08:37Z",
+ "updatedAt": "2026-12-04T11:13:49Z",
  "version": "v1",
  "count": 11,
  "signals": {
@@ -31,7 +31,7 @@
    "model_p4p": 0.5919,
    "xg_total": 4.132,
    "ttg4_match_id": "2026-12-04_周五003",
-   "link": "http://127.0.0.1:8010/match/2026-12-04_周五003"
+   "link": "http://43.139.17.37/ttg4/match/2026-12-04_周五003"
   },
   "2026-12-04T19:00:00Z|Eredivisie|Telstar 1963|FC Groningen": {
    "tier": "watch",
@@ -40,8 +40,8 @@
      "tier": "watch",
      "name": "4+ 观察",
      "odds": {
-      "s4": 4.1,
-      "s5": 7.0,
+      "s4": 4.2,
+      "s5": 6.75,
       "s6": 11.5,
       "s7": 15.0
      }
@@ -51,7 +51,7 @@
    "model_p4p": 0.5357,
    "xg_total": 3.845,
    "ttg4_match_id": "2026-12-04_周五004",
-   "link": "http://127.0.0.1:8010/match/2026-12-04_周五004"
+   "link": "http://43.139.17.37/ttg4/match/2026-12-04_周五004"
   },
   "2026-12-04T19:00:00Z|Netherlands Eerste Divisie|TOP Oss|Almere City FC": {
    "tier": "strict",
@@ -91,7 +91,7 @@
    "model_p4p": 0.4223,
    "xg_total": 3.312,
    "ttg4_match_id": "2026-12-04_周五005",
-   "link": "http://127.0.0.1:8010/match/2026-12-04_周五005"
+   "link": "http://43.139.17.37/ttg4/match/2026-12-04_周五005"
   },
   "2026-12-04T19:30:00Z|Bundesliga|FC Bayern München|SC Paderborn 07": {
    "tier": "core",
@@ -121,7 +121,7 @@
    "model_p4p": 0.4499,
    "xg_total": 3.438,
    "ttg4_match_id": "2026-12-04_周五006",
-   "link": "http://127.0.0.1:8010/match/2026-12-04_周五006"
+   "link": "http://43.139.17.37/ttg4/match/2026-12-04_周五006"
   },
   "2026-12-04T19:45:00Z|Ligue 1|Toulouse FC|Paris Saint-Germain FC": {
    "tier": "core",
@@ -151,7 +151,7 @@
    "model_p4p": 0.6094,
    "xg_total": 4.226,
    "ttg4_match_id": "2026-12-04_周五008",
-   "link": "http://127.0.0.1:8010/match/2026-12-04_周五008"
+   "link": "http://43.139.17.37/ttg4/match/2026-12-04_周五008"
   },
   "2026-12-05T08:40:00Z|Australian A-League|Western Sydney Wanderers FC|Perth Glory FC": {
    "tier": "core",
@@ -181,7 +181,7 @@
    "model_p4p": 0.3425,
    "xg_total": 2.954,
    "ttg4_match_id": "2026-12-05_周六004",
-   "link": "http://127.0.0.1:8010/match/2026-12-05_周六004"
+   "link": "http://43.139.17.37/ttg4/match/2026-12-05_周六004"
   },
   "2026-12-05T13:00:00Z|La Liga|Real Racing Club|RC Deportivo A Coruña": {
    "tier": "watch",
@@ -201,7 +201,7 @@
    "model_p4p": 0.5664,
    "xg_total": 3.999,
    "ttg4_match_id": "2026-12-05_周六006",
-   "link": "http://127.0.0.1:8010/match/2026-12-05_周六006"
+   "link": "http://43.139.17.37/ttg4/match/2026-12-05_周六006"
   },
   "2026-12-05T14:00:00Z|Serie A|AC Monza|Como 1907": {
    "tier": "watch",
@@ -221,7 +221,7 @@
    "model_p4p": 0.6731,
    "xg_total": 4.592,
    "ttg4_match_id": "2026-12-05_周六007",
-   "link": "http://127.0.0.1:8010/match/2026-12-05_周六007"
+   "link": "http://43.139.17.37/ttg4/match/2026-12-05_周六007"
   },
   "2026-12-05T14:30:00Z|Bundesliga|RB Leipzig|1. FSV Mainz 05": {
    "tier": "core",
@@ -248,10 +248,10 @@
     }
    ],
    "market_p4p": 0.5492,
-   "model_p4p": 0.7039,
-   "xg_total": 4.787,
+   "model_p4p": 0.6612,
+   "xg_total": 4.521,
    "ttg4_match_id": "2026-12-05_周六008",
-   "link": "http://127.0.0.1:8010/match/2026-12-05_周六008"
+   "link": "http://43.139.17.37/ttg4/match/2026-12-05_周六008"
   },
   "2026-12-05T14:30:00Z|Bundesliga|FC Augsburg|1. FC Köln": {
    "tier": "strict",
@@ -288,10 +288,10 @@
     }
    ],
    "market_p4p": 0.46,
-   "model_p4p": 0.432,
-   "xg_total": 3.356,
+   "model_p4p": 0.5251,
+   "xg_total": 3.793,
    "ttg4_match_id": "2026-12-05_周六009",
-   "link": "http://127.0.0.1:8010/match/2026-12-05_周六009"
+   "link": "http://43.139.17.37/ttg4/match/2026-12-05_周六009"
   },
   "2026-12-05T14:30:00Z|Bundesliga|SC Freiburg|TSG 1899 Hoffenheim": {
    "tier": "watch",
@@ -311,7 +311,7 @@
    "model_p4p": 0.4132,
    "xg_total": 3.271,
    "ttg4_match_id": "2026-12-05_周六011",
-   "link": "http://127.0.0.1:8010/match/2026-12-05_周六011"
+   "link": "http://43.139.17.37/ttg4/match/2026-12-05_周六011"
   }
  }
 }
