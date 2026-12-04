@@ -74,14 +74,25 @@ def main():
     print("unique matches in window (all tags):", len(matches))
     print("saturated tags:", saturated or "none")
 
-    deep = pages("football", limit=25, max_pages=20)
-    print("football tag deep events:", len(deep))
-    for event in deep:
-        teams = u.parse_teams(event.get("title"))
-        kickoff = u.event_kickoff(event)
-        if teams and kickoff and lo <= kickoff <= hi:
-            matches.add((u.norm(teams[0]), u.norm(teams[1]), kickoff.strftime("%Y%m%d%H")))
-    print("unique matches incl. deep football:", len(matches))
+    for tag in ("football", "soccer"):
+        deep = pages(tag, limit=25, max_pages=40)
+        kicks = [u.event_kickoff(e) for e in deep if isinstance(e, dict)]
+        kicks = [k for k in kicks if k]
+        deep_matches = set()
+        for event in deep:
+            teams = u.parse_teams(event.get("title"))
+            kickoff = u.event_kickoff(event)
+            if teams and kickoff and lo <= kickoff <= hi:
+                deep_matches.add((u.norm(teams[0]), u.norm(teams[1]), kickoff.strftime("%Y%m%d%H")))
+        beyond = sum(1 for k in kicks if k > hi)
+        no_teams = sum(1 for e in deep if not u.parse_teams(e.get("title")))
+        print(
+            f"DEEP {tag}: events={len(deep)} with_kickoff={len(kicks)} beyond_+12d={beyond} "
+            f"non_fixture_titles={no_teams} window_matches={len(deep_matches)} "
+            f"kickoff_min={min(kicks).isoformat() if kicks else '-'} kickoff_max={max(kicks).isoformat() if kicks else '-'}"
+        )
+        matches |= deep_matches
+    print("unique matches incl. deep scans:", len(matches))
 
 
 if __name__ == "__main__":
