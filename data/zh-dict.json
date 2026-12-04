@@ -93,7 +93,8 @@
   "Primera División (Uruguay)": "乌拉圭足球甲级联赛",
   "Primera B (Chile)": "巴勒斯坦人体育俱乐部",
   "J3 League": "日本足球丙级联赛",
-  "Serbian SuperLiga": "塞尔维亚足球超级联赛"
+  "Serbian SuperLiga": "塞尔维亚足球超级联赛",
+  "AFC Champions League Elite": "亚足联冠军精英联赛"
  },
  "teams": {
   "Arsenal": "阿森纳",
@@ -1125,6 +1126,25 @@
   "FK Zorya Luhansk": "卢甘斯克索尔亚",
   "FK Kudrivka": "库德里夫卡",
   "RNK Veres Rivne": "罗夫诺维列斯",
-  "FK Livyi Bereh": "左岸"
+  "FK Livyi Bereh": "左岸",
+  "Linfield FC": "林菲尔德",
+  "Larne FC": "拉恩",
+  "Abha Saudi Club": "艾卜哈",
+  "Igdir FK": "伊格迪尔",
+  "Sivasspor": "锡瓦斯体育俱乐部",
+  "Mardin 1969 Spor": "马尔丁 1969 体育俱乐部",
+  "Sariyer SK": "萨里耶尔体育俱乐部",
+  "FK Radnicki Nis": "尼什工人",
+  "FK IMT Novi Beograd": "贝尔格莱德新城 IMT",
+  "OFK Beograd": "OFK贝尔格莱德",
+  "FK Cukaricki Belgrade": "楚卡瑞奇基",
+  "Sepsi OSK": "塞普西",
+  "FC Corvinul 1921 Hunedoara": "胡内多阿拉科尔维努尔 1921",
+  "Burgos CF": "布尔戈斯",
+  "Cádiz CF": "加的斯",
+  "PFC Ludogorets 1945 Razgrad": "拉兹格勒卢多戈雷茨",
+  "PFC Cherno More Varna": "切尔诺莫雷",
+  "Pakhtakor": "塔什干棉农",
+  "Tractor Tabriz": "大不里士拖拉机"
  }
 }
