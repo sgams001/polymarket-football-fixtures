@@ -23,6 +23,14 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 scripts/update.py
 
+      - name: Merge TTG4 signals
+        continue-on-error: true
+        env:
+          TTG4_BASE: ${{ secrets.TTG4_BASE }}
+          TTG4_USER: ${{ secrets.TTG4_USER }}
+          TTG4_PASS: ${{ secrets.TTG4_PASS }}
+        run: python3 scripts/merge_ttg4.py
+
       - name: Commit data
         run: |
           git config user.name "github-actions[bot]"
