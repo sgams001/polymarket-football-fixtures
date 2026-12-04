@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T09:18:34Z",
+ "updatedAt": "2026-12-04T09:27:32Z",
  "count": 400,
  "matches": [
   {
@@ -3246,23 +3246,6 @@
    "away": {
     "en": "Baniyas Club",
     "zh": "班尼亚斯俱乐部"
-   },
-   "kickoff": "2026-12-05T15:25:00Z"
-  },
-  {
-   "id": "1493621",
-   "slug": "uae1-shj-khf-2026-12-05",
-   "league": {
-    "en": "UAE Pro League",
-    "zh": "阿联酋超"
-   },
-   "home": {
-    "en": "Sharjah FC",
-    "zh": "沙迦"
-   },
-   "away": {
-    "en": "Khor Fakkan Club",
-    "zh": "豪尔费坎俱乐部"
    },
    "kickoff": "2026-12-05T15:25:00Z"
   },
@@ -6799,6 +6782,23 @@
    "away": {
     "en": "NK Osijek",
     "zh": "奥西耶克"
+   },
+   "kickoff": "2026-12-06T17:00:00Z"
+  },
+  {
+   "id": "1496121",
+   "slug": "mls-clt-fcc-2026-12-06",
+   "league": {
+    "en": "MLS",
+    "zh": "美职联"
+   },
+   "home": {
+    "en": "Charlotte FC",
+    "zh": "夏洛特"
+   },
+   "away": {
+    "en": "FC Cincinnati",
+    "zh": "辛辛那提"
    },
    "kickoff": "2026-12-06T17:00:00Z"
   }
