@@ -183,11 +183,18 @@ def event_kickoff(event):
     return None
 
 
+MARKET_SUFFIX = re.compile(
+    r"\s*[-–]\s*(?:exact score|first team to score|halftime result|player props|more markets"
+    r"|correct score|both teams to score|total goals|odd/even|anytime goalscorer)\b.*$",
+    re.I,
+)
+
+
 def parse_teams(title):
     parts = TITLE_SPLIT.split(str(title or ""))
     if len(parts) != 2:
         return None
-    home, away = (part.strip(" ?.()[]") for part in parts)
+    home, away = (MARKET_SUFFIX.sub("", part).strip(" ?.()[]") for part in parts)
     if not home or not away:
         return None
     return home, away
