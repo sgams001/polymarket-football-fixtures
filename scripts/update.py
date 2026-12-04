@@ -145,7 +145,7 @@ def parse_iso(value):
     return moment if moment.tzinfo else moment.replace(tzinfo=timezone.utc)
 
 
-def fetch_events(tag, limit=100, max_pages=4):
+def fetch_events(tag, limit=25, max_pages=8):
     events, offset = [], 0
     for _ in range(max_pages):
         query = urllib.parse.urlencode(
