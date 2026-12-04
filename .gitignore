@@ -1,0 +1,4 @@
+data/trade.db
+trade/.env
+__pycache__/
+*.pyc
