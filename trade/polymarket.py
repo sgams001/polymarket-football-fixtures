@@ -17,8 +17,7 @@ UA = (
 )
 TITLE_SPLIT = re.compile(r"\s+(?:vs\.?|v\.?|versus)\s+", re.I)
 MARKET_SUFFIX = re.compile(r"\s+[-–]\s+[^-–]+$")
-TOTAL_RE = re.compile(r"(total\s*goals|over\s*/\s*under|o/u|goals\s+over|over\s+total)", re.I)
-LINE_RE = re.compile(r"\b([0-9]{1,2}(?:\.[05])?)\b")
+FULL_MATCH_TOTAL = re.compile(r":\s*O/U\s*([0-9]{1,2}\.[05])\s*$", re.I)
 
 
 def http_json(url: str, timeout: int = 25, retries: int = 2):
@@ -78,28 +77,46 @@ def parse_teams(title):
     return home, away
 
 
-def fetch_events(days: float = 4.0, step_hours: int = 12, max_pages: int = 6, limit: int = 25):
+def fetch_page(start, stop, offset=0, limit=25):
+    query = urllib.parse.urlencode(
+        {
+            "tag_slug": "soccer",
+            "closed": "false",
+            "active": "true",
+            "limit": limit,
+            "offset": offset,
+            "end_date_min": start.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "end_date_max": stop.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        }
+    )
+    return http_json(f"{config.GAMMA}/events?{query}", timeout=20, retries=0)
+
+
+def fetch_events(windows=None, days: float = 4.0, step_hours: int = 6, max_pages: int = 2, limit: int = 25):
+    """拉 soccer 事件。windows 为 [(start, stop)]，给了就只扫这些开球窗口，否则按天分桶。"""
     now = datetime.now(timezone.utc)
-    end = now + timedelta(days=days)
+    if windows:
+        spans = sorted((max(start, now), stop) for start, stop in windows if stop > now)
+        merged = []
+        for start, stop in spans:
+            if merged and start <= merged[-1][1]:
+                merged[-1] = (merged[-1][0], max(stop, merged[-1][1]))
+            else:
+                merged.append((start, stop))
+        spans = merged
+    else:
+        end = now + timedelta(days=days)
+        spans, start = [], now
+        while start < end:
+            stop = min(start + timedelta(hours=step_hours), end)
+            spans.append((start, stop))
+            start = stop
     events, seen = [], set()
-    start = now
-    while start < end:
-        stop = min(start + timedelta(hours=step_hours), end)
+    for start, stop in spans:
         offset = 0
         for _ in range(max_pages):
-            query = urllib.parse.urlencode(
-                {
-                    "tag_slug": "soccer",
-                    "closed": "false",
-                    "active": "true",
-                    "limit": limit,
-                    "offset": offset,
-                    "end_date_min": start.strftime("%Y-%m-%dT%H:%M:%SZ"),
-                    "end_date_max": stop.strftime("%Y-%m-%dT%H:%M:%SZ"),
-                }
-            )
             try:
-                page = http_json(f"{config.GAMMA}/events?{query}")
+                page = fetch_page(start, stop, offset, limit)
             except Exception as exc:  # noqa: BLE001
                 print(f"[warn] events {start.isoformat()} offset {offset}: {exc}", file=sys.stderr)
                 break
@@ -112,7 +129,6 @@ def fetch_events(days: float = 4.0, step_hours: int = 12, max_pages: int = 6, li
             if len(page) < limit:
                 break
             offset += limit
-        start = stop
     return events
 
 
@@ -127,24 +143,17 @@ def _json_list(value):
 
 
 def goals_markets(event):
-    """挑出 event 里 total goals 的 Over token（2.5/3.5 线）。"""
+    """挑出全场 total goals 的 Over token（O/U 2.5/3.5 等，排除半场/单队/角球）。"""
     found = {}
     for market in event.get("markets") or []:
         if not isinstance(market, dict) or market.get("closed"):
             continue
-        text = " ".join(str(market.get(k) or "") for k in ("question", "groupItemTitle", "groupSlug", "slug"))
-        if not TOTAL_RE.search(text):
+        match = FULL_MATCH_TOTAL.search(str(market.get("question") or ""))
+        if not match:
             continue
         outcomes = _json_list(market.get("outcomes"))
         token_ids = _json_list(market.get("clobTokenIds"))
-        line = None
-        for candidate in [text, *[str(o) for o in outcomes]]:
-            match = re.search(r"\b([0-9]{1,2}\.[05])\b", candidate)
-            if match:
-                line = match.group(1)
-                break
-        if not line:
-            continue
+        line = match.group(1)
         over_idx = next(
             (i for i, o in enumerate(outcomes) if str(o).strip().lower().startswith(("over", "yes"))),
             None,
@@ -162,11 +171,26 @@ def goals_markets(event):
 
 
 def over_price(token_id: str):
-    """返回 (best_ask, 欧赔, 卖一档最大可成交金额)。"""
-    price = None
+    """返回 (最优卖一价, 欧赔, 该价可成交金额)。价格与深度取自同一份 order book。"""
+    asks = None
+    try:
+        book = http_json(f"{config.CLOB}/book?{urllib.parse.urlencode({'token_id': token_id})}", timeout=15, retries=1)
+        asks = sorted(
+            ((float(a["price"]), float(a["size"])) for a in book.get("asks") or [] if float(a.get("size") or 0) > 0),
+            key=lambda item: item[0],
+        )
+    except Exception:  # noqa: BLE001
+        asks = None
+    if asks:
+        price = asks[0][0]
+        if price <= 0:
+            return None, None, None
+        depth = round(sum(size for p, size in asks if p <= price + 1e-9) * price, 2)
+        return round(price, 4), round(1.0 / price, 3), depth
     try:
         payload = http_json(
             f"{config.CLOB}/price?{urllib.parse.urlencode({'token_id': token_id, 'side': 'buy'})}",
+            timeout=15,
             retries=1,
         )
         price = float(payload.get("price"))
@@ -174,15 +198,4 @@ def over_price(token_id: str):
         return None, None, None
     if not price or price <= 0:
         return None, None, None
-    depth = None
-    try:
-        book = http_json(f"{config.CLOB}/book?{urllib.parse.urlencode({'token_id': token_id})}", retries=1)
-        asks = sorted(
-            ((float(a["price"]), float(a["size"])) for a in book.get("asks") or []),
-            key=lambda item: item[0],
-        )
-        if asks:
-            depth = round(sum(size for p, size in asks if p <= price + 1e-9) * price, 2)
-    except Exception:  # noqa: BLE001
-        pass
-    return round(price, 4), round(1.0 / price, 3), depth
+    return round(price, 4), round(1.0 / price, 3), None
