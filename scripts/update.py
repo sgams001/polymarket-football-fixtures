@@ -11,6 +11,7 @@ import re
 import sys
 import time
 import unicodedata
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -23,6 +24,10 @@ OUT_PATH = DATA_DIR / "matches.json"
 
 GAMMA = "https://gamma-api.polymarket.com"
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+BROWSER_UA = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+)
 
 FOOTBALL_TAGS = [
     "football", "soccer",
@@ -100,13 +105,23 @@ def http_json(url, timeout=25, retries=2):
     for attempt in range(retries + 1):
         try:
             req = urllib.request.Request(
-                url, headers={"User-Agent": "pm-football-fixtures/1.0", "Accept": "application/json"}
+                url,
+                headers={
+                    "User-Agent": BROWSER_UA,
+                    "Accept": "application/json, text/plain, */*",
+                    "Accept-Language": "en-US,en;q=0.9",
+                    "Referer": "https://polymarket.com/",
+                },
             )
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 return json.load(resp)
+        except urllib.error.HTTPError as exc:
+            if exc.code not in (403, 406, 408, 429) and exc.code < 500:
+                raise
+            last = exc
         except Exception as exc:  # noqa: BLE001 - network errors vary by platform
             last = exc
-            time.sleep(1.5 * (attempt + 1))
+        time.sleep(1.5 * (attempt + 1))
     raise last
 
 
@@ -335,6 +350,16 @@ def main():
             events.extend(batch)
 
     matches = build_matches(events, online=not args.no_net)
+    if not matches:
+        previous = []
+        if OUT_PATH.exists():
+            try:
+                previous = json.loads(OUT_PATH.read_text(encoding="utf-8")).get("matches") or []
+            except (ValueError, OSError):
+                previous = []
+        if previous:
+            print("[warn] fetched 0 matches; keeping previous data", file=sys.stderr)
+            return
     OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUT_PATH.write_text(
         json.dumps(
