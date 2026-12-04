@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T02:12:42Z",
+ "updatedAt": "2026-12-04T02:21:46Z",
  "count": 400,
  "matches": [
   {
@@ -11,11 +11,11 @@
    },
    "home": {
     "en": "FC Bayern München",
-    "zh": "FC Bayern München"
+    "zh": "拜仁慕尼黑"
    },
    "away": {
     "en": "SC Paderborn 07",
-    "zh": "SC Paderborn 07"
+    "zh": "帕德博恩 07"
    },
    "kickoff": "2026-12-04T19:30:00Z"
   },
@@ -28,11 +28,11 @@
    },
    "home": {
     "en": "FC Bayern München",
-    "zh": "FC Bayern München"
+    "zh": "拜仁慕尼黑"
    },
    "away": {
     "en": "SC Paderborn 07 - More Markets",
-    "zh": "SC Paderborn 07 - More Markets"
+    "zh": "帕德博恩07 - 更多盘口"
    },
    "kickoff": "2026-12-04T19:30:00Z"
   },
@@ -45,11 +45,11 @@
    },
    "home": {
     "en": "FC Bayern München",
-    "zh": "FC Bayern München"
+    "zh": "拜仁慕尼黑"
    },
    "away": {
     "en": "SC Paderborn 07 - Total Corners",
-    "zh": "SC Paderborn 07 - Total Corners"
+    "zh": "帕德博恩07 - 角球总数"
    },
    "kickoff": "2026-12-04T19:30:00Z"
   },
@@ -62,11 +62,11 @@
    },
    "home": {
     "en": "FC Bayern München",
-    "zh": "FC Bayern München"
+    "zh": "拜仁慕尼黑"
    },
    "away": {
     "en": "SC Paderborn 07 - Halftime Result",
-    "zh": "SC Paderborn 07 - Halftime Result"
+    "zh": "帕德博恩07 - 半场结果"
    },
    "kickoff": "2026-12-04T19:30:00Z"
   },
@@ -79,11 +79,11 @@
    },
    "home": {
     "en": "FC Bayern München",
-    "zh": "FC Bayern München"
+    "zh": "拜仁慕尼黑"
    },
    "away": {
     "en": "SC Paderborn 07 - Exact Score",
-    "zh": "SC Paderborn 07 - Exact Score"
+    "zh": "帕德博恩07 - সঠিক স্কোর"
    },
    "kickoff": "2026-12-04T19:30:00Z"
   },
@@ -96,11 +96,11 @@
    },
    "home": {
     "en": "FC Bayern München",
-    "zh": "FC Bayern München"
+    "zh": "拜仁慕尼黑"
    },
    "away": {
     "en": "SC Paderborn 07 - First Team to Score",
-    "zh": "SC Paderborn 07 - First Team to Score"
+    "zh": "帕德博恩07 - 首个得分球队"
    },
    "kickoff": "2026-12-04T19:30:00Z"
   },
@@ -113,11 +113,11 @@
    },
    "home": {
     "en": "FC Bayern München",
-    "zh": "FC Bayern München"
+    "zh": "拜仁慕尼黑"
    },
    "away": {
     "en": "SC Paderborn 07 - Player Props",
-    "zh": "SC Paderborn 07 - Player Props"
+    "zh": "帕德博恩07 - 球员道具盘"
    },
    "kickoff": "2026-12-04T19:30:00Z"
   },
@@ -151,7 +151,7 @@
    },
    "away": {
     "en": "Paris Saint-Germain FC - Total Corners",
-    "zh": "Paris Saint-Germain FC - Total Corners"
+    "zh": "巴黎圣日耳曼足球俱乐部 - 角球总数"
    },
    "kickoff": "2026-12-04T19:45:00Z"
   },
@@ -168,7 +168,7 @@
    },
    "away": {
     "en": "Paris Saint-Germain FC - More Markets",
-    "zh": "Paris Saint-Germain FC - More Markets"
+    "zh": "巴黎圣日耳曼足球俱乐部 - 更多盘口"
    },
    "kickoff": "2026-12-04T19:45:00Z"
   },
@@ -185,7 +185,7 @@
    },
    "away": {
     "en": "Paris Saint-Germain FC - Halftime Result",
-    "zh": "Paris Saint-Germain FC - Halftime Result"
+    "zh": "巴黎圣日耳曼足球俱乐部 - 半场结果"
    },
    "kickoff": "2026-12-04T19:45:00Z"
   },
@@ -202,7 +202,7 @@
    },
    "away": {
     "en": "Paris Saint-Germain FC - Exact Score",
-    "zh": "Paris Saint-Germain FC - Exact Score"
+    "zh": "巴黎圣日耳曼足球俱乐部 - সঠিক স্কোর"
    },
    "kickoff": "2026-12-04T19:45:00Z"
   },
@@ -219,7 +219,7 @@
    },
    "away": {
     "en": "Paris Saint-Germain FC - First Team to Score",
-    "zh": "Paris Saint-Germain FC - First Team to Score"
+    "zh": "巴黎圣日耳曼足球俱乐部 - 首个得分球队"
    },
    "kickoff": "2026-12-04T19:45:00Z"
   },
@@ -249,11 +249,11 @@
    },
    "home": {
     "en": "Deportivo Alavés",
-    "zh": "Deportivo Alavés"
+    "zh": "阿拉维斯"
    },
    "away": {
     "en": "RCD Espanyol de Barcelona",
-    "zh": "RCD Espanyol de Barcelona"
+    "zh": "西班牙人足球俱乐部"
    },
    "kickoff": "2026-12-04T20:00:00Z"
   },
@@ -266,11 +266,11 @@
    },
    "home": {
     "en": "Deportivo Alavés",
-    "zh": "Deportivo Alavés"
+    "zh": "阿拉维斯"
    },
    "away": {
     "en": "RCD Espanyol de Barcelona - More Markets",
-    "zh": "RCD Espanyol de Barcelona - More Markets"
+    "zh": "西班牙人 - 更多盘口"
    },
    "kickoff": "2026-12-04T20:00:00Z"
   },
@@ -283,11 +283,11 @@
    },
    "home": {
     "en": "Deportivo Alavés",
-    "zh": "Deportivo Alavés"
+    "zh": "阿拉维斯"
    },
    "away": {
     "en": "RCD Espanyol de Barcelona - Total Corners",
-    "zh": "RCD Espanyol de Barcelona - Total Corners"
+    "zh": "西班牙人 - 角球总数"
    },
    "kickoff": "2026-12-04T20:00:00Z"
   },
@@ -300,11 +300,11 @@
    },
    "home": {
     "en": "Deportivo Alavés",
-    "zh": "Deportivo Alavés"
+    "zh": "阿拉维斯"
    },
    "away": {
     "en": "RCD Espanyol de Barcelona - Halftime Result",
-    "zh": "RCD Espanyol de Barcelona - Halftime Result"
+    "zh": "西班牙人 - 半场赛果"
    },
    "kickoff": "2026-12-04T20:00:00Z"
   },
@@ -317,11 +317,11 @@
    },
    "home": {
     "en": "Deportivo Alavés",
-    "zh": "Deportivo Alavés"
+    "zh": "阿拉维斯"
    },
    "away": {
     "en": "RCD Espanyol de Barcelona - Exact Score",
-    "zh": "RCD Espanyol de Barcelona - Exact Score"
+    "zh": "西班牙人足球俱乐部 - সঠিক স্কোর"
    },
    "kickoff": "2026-12-04T20:00:00Z"
   },
@@ -334,11 +334,11 @@
    },
    "home": {
     "en": "Deportivo Alavés",
-    "zh": "Deportivo Alavés"
+    "zh": "阿拉维斯"
    },
    "away": {
     "en": "RCD Espanyol de Barcelona - First Team to Score",
-    "zh": "RCD Espanyol de Barcelona - First Team to Score"
+    "zh": "西班牙人足球俱乐部 - 首个得分球队"
    },
    "kickoff": "2026-12-04T20:00:00Z"
   },
@@ -351,11 +351,11 @@
    },
    "home": {
     "en": "Deportivo Alavés",
-    "zh": "Deportivo Alavés"
+    "zh": "阿拉维斯"
    },
    "away": {
     "en": "RCD Espanyol de Barcelona - Player Props",
-    "zh": "RCD Espanyol de Barcelona - Player Props"
+    "zh": "西班牙人 - 球员道具投注"
    },
    "kickoff": "2026-12-04T20:00:00Z"
   },
@@ -929,11 +929,11 @@
    },
    "home": {
     "en": "Real Racing Club",
-    "zh": "Real Racing Club"
+    "zh": "真实赛车俱乐部"
    },
    "away": {
     "en": "RC Deportivo A Coruña",
-    "zh": "RC Deportivo A Coruña"
+    "zh": "拉科鲁尼亚体育"
    },
    "kickoff": "2026-12-05T13:00:00Z"
   },
@@ -946,11 +946,11 @@
    },
    "home": {
     "en": "Real Racing Club",
-    "zh": "Real Racing Club"
+    "zh": "真实赛车俱乐部"
    },
    "away": {
     "en": "RC Deportivo A Coruña - More Markets",
-    "zh": "RC Deportivo A Coruña - More Markets"
+    "zh": "拉科鲁尼亚竞技俱乐部 - 更多盘口"
    },
    "kickoff": "2026-12-05T13:00:00Z"
   },
@@ -963,11 +963,11 @@
    },
    "home": {
     "en": "Real Racing Club",
-    "zh": "Real Racing Club"
+    "zh": "真实赛车俱乐部"
    },
    "away": {
     "en": "RC Deportivo A Coruña - Total Corners",
-    "zh": "RC Deportivo A Coruña - Total Corners"
+    "zh": "拉科鲁尼亚竞技 - 角球总数"
    },
    "kickoff": "2026-12-05T13:00:00Z"
   },
@@ -980,11 +980,11 @@
    },
    "home": {
     "en": "Real Racing Club",
-    "zh": "Real Racing Club"
+    "zh": "真实赛车俱乐部"
    },
    "away": {
     "en": "RC Deportivo A Coruña - Halftime Result",
-    "zh": "RC Deportivo A Coruña - Halftime Result"
+    "zh": "拉科鲁尼亚体育 - 半场赛果"
    },
    "kickoff": "2026-12-05T13:00:00Z"
   },
@@ -997,11 +997,11 @@
    },
    "home": {
     "en": "Real Racing Club",
-    "zh": "Real Racing Club"
+    "zh": "真实赛车俱乐部"
    },
    "away": {
     "en": "RC Deportivo A Coruña - Exact Score",
-    "zh": "RC Deportivo A Coruña - Exact Score"
+    "zh": "拉科鲁尼亚竞技—确切比分"
    },
    "kickoff": "2026-12-05T13:00:00Z"
   },
@@ -1014,11 +1014,11 @@
    },
    "home": {
     "en": "Real Racing Club",
-    "zh": "Real Racing Club"
+    "zh": "真实赛车俱乐部"
    },
    "away": {
     "en": "RC Deportivo A Coruña - First Team to Score",
-    "zh": "RC Deportivo A Coruña - First Team to Score"
+    "zh": "拉科鲁尼亚体育 - 首个得分球队"
    },
    "kickoff": "2026-12-05T13:00:00Z"
   },
@@ -1031,11 +1031,11 @@
    },
    "home": {
     "en": "Real Racing Club",
-    "zh": "Real Racing Club"
+    "zh": "真实赛车俱乐部"
    },
    "away": {
     "en": "RC Deportivo A Coruña - Player Props",
-    "zh": "RC Deportivo A Coruña - Player Props"
+    "zh": "拉科鲁尼亚体育 - 球员道具投注"
    },
    "kickoff": "2026-12-05T13:00:00Z"
   },
@@ -1048,11 +1048,11 @@
    },
    "home": {
     "en": "1. FC Union Berlin",
-    "zh": "1. FC Union Berlin"
+    "zh": "1. 柏林联合"
    },
    "away": {
     "en": "Hamburger SV",
-    "zh": "Hamburger SV"
+    "zh": "汉堡"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1065,11 +1065,11 @@
    },
    "home": {
     "en": "SC Freiburg",
-    "zh": "SC Freiburg"
+    "zh": "弗赖堡"
    },
    "away": {
     "en": "TSG 1899 Hoffenheim",
-    "zh": "TSG 1899 Hoffenheim"
+    "zh": "霍芬海姆"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1082,11 +1082,11 @@
    },
    "home": {
     "en": "FC Augsburg",
-    "zh": "FC Augsburg"
+    "zh": "奥格斯堡"
    },
    "away": {
     "en": "1. FC Köln",
-    "zh": "1. FC Köln"
+    "zh": "科隆足球俱乐部"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1103,7 +1103,7 @@
    },
    "away": {
     "en": "1. FSV Mainz 05",
-    "zh": "1. FSV Mainz 05"
+    "zh": "1. 美因茨05"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1116,7 +1116,7 @@
    },
    "home": {
     "en": "Bayer 04 Leverkusen",
-    "zh": "Bayer 04 Leverkusen"
+    "zh": "勒沃库森 04"
    },
    "away": {
     "en": "Borussia Mönchengladbach",
@@ -1133,11 +1133,11 @@
    },
    "home": {
     "en": "Bayer 04 Leverkusen",
-    "zh": "Bayer 04 Leverkusen"
+    "zh": "勒沃库森 04"
    },
    "away": {
     "en": "Borussia Mönchengladbach - More Markets",
-    "zh": "Borussia Mönchengladbach - More Markets"
+    "zh": "门兴格拉德巴赫 - 更多盘口"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1154,7 +1154,7 @@
    },
    "away": {
     "en": "1. FSV Mainz 05 - More Markets",
-    "zh": "1. FSV Mainz 05 - More Markets"
+    "zh": "美因茨05 - 更多盘口"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1167,11 +1167,11 @@
    },
    "home": {
     "en": "FC Augsburg",
-    "zh": "FC Augsburg"
+    "zh": "奥格斯堡"
    },
    "away": {
     "en": "1. FC Köln - More Markets",
-    "zh": "1. FC Köln - More Markets"
+    "zh": "1. 科隆 - 更多盘口"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1184,11 +1184,11 @@
    },
    "home": {
     "en": "SC Freiburg",
-    "zh": "SC Freiburg"
+    "zh": "弗赖堡"
    },
    "away": {
     "en": "TSG 1899 Hoffenheim - More Markets",
-    "zh": "TSG 1899 Hoffenheim - More Markets"
+    "zh": "霍芬海姆 - 更多盘口"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1201,11 +1201,11 @@
    },
    "home": {
     "en": "1. FC Union Berlin",
-    "zh": "1. FC Union Berlin"
+    "zh": "1. 柏林联合"
    },
    "away": {
     "en": "Hamburger SV - More Markets",
-    "zh": "Hamburger SV - More Markets"
+    "zh": "汉堡 - 更多盘口"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1218,11 +1218,11 @@
    },
    "home": {
     "en": "Bayer 04 Leverkusen",
-    "zh": "Bayer 04 Leverkusen"
+    "zh": "勒沃库森 04"
    },
    "away": {
     "en": "Borussia Mönchengladbach - Total Corners",
-    "zh": "Borussia Mönchengladbach - Total Corners"
+    "zh": "门兴格拉德巴赫 - 角球总数"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1239,7 +1239,7 @@
    },
    "away": {
     "en": "1. FSV Mainz 05 - Total Corners",
-    "zh": "1. FSV Mainz 05 - Total Corners"
+    "zh": "1. 美因茨05 - 角球总数"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1252,11 +1252,11 @@
    },
    "home": {
     "en": "FC Augsburg",
-    "zh": "FC Augsburg"
+    "zh": "奥格斯堡"
    },
    "away": {
     "en": "1. FC Köln - Total Corners",
-    "zh": "1. FC Köln - Total Corners"
+    "zh": "1. 科隆 - 角球总数"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1269,11 +1269,11 @@
    },
    "home": {
     "en": "SC Freiburg",
-    "zh": "SC Freiburg"
+    "zh": "弗赖堡"
    },
    "away": {
     "en": "TSG 1899 Hoffenheim - Total Corners",
-    "zh": "TSG 1899 Hoffenheim - Total Corners"
+    "zh": "霍芬海姆 - 角球总数"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1286,11 +1286,11 @@
    },
    "home": {
     "en": "1. FC Union Berlin",
-    "zh": "1. FC Union Berlin"
+    "zh": "1. 柏林联合"
    },
    "away": {
     "en": "Hamburger SV - Total Corners",
-    "zh": "Hamburger SV - Total Corners"
+    "zh": "汉堡 - 角球总数"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1303,11 +1303,11 @@
    },
    "home": {
     "en": "1. FC Union Berlin",
-    "zh": "1. FC Union Berlin"
+    "zh": "1. 柏林联合"
    },
    "away": {
     "en": "Hamburger SV - Halftime Result",
-    "zh": "Hamburger SV - Halftime Result"
+    "zh": "汉堡 - 半场结果"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1320,11 +1320,11 @@
    },
    "home": {
     "en": "1. FC Union Berlin",
-    "zh": "1. FC Union Berlin"
+    "zh": "1. 柏林联合"
    },
    "away": {
     "en": "Hamburger SV - Exact Score",
-    "zh": "Hamburger SV - Exact Score"
+    "zh": "汉堡 - সঠিক স্কোর"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1337,11 +1337,11 @@
    },
    "home": {
     "en": "1. FC Union Berlin",
-    "zh": "1. FC Union Berlin"
+    "zh": "1. 柏林联合"
    },
    "away": {
     "en": "Hamburger SV - First Team to Score",
-    "zh": "Hamburger SV - First Team to Score"
+    "zh": "汉堡 - 首个得分球队"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1354,11 +1354,11 @@
    },
    "home": {
     "en": "SC Freiburg",
-    "zh": "SC Freiburg"
+    "zh": "弗赖堡"
    },
    "away": {
     "en": "TSG 1899 Hoffenheim - Halftime Result",
-    "zh": "TSG 1899 Hoffenheim - Halftime Result"
+    "zh": "霍芬海姆 - 半场结果"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1371,11 +1371,11 @@
    },
    "home": {
     "en": "SC Freiburg",
-    "zh": "SC Freiburg"
+    "zh": "弗赖堡"
    },
    "away": {
     "en": "TSG 1899 Hoffenheim - Exact Score",
-    "zh": "TSG 1899 Hoffenheim - Exact Score"
+    "zh": "霍芬海姆 - সঠিক স্কোর"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1388,11 +1388,11 @@
    },
    "home": {
     "en": "SC Freiburg",
-    "zh": "SC Freiburg"
+    "zh": "弗赖堡"
    },
    "away": {
     "en": "TSG 1899 Hoffenheim - First Team to Score",
-    "zh": "TSG 1899 Hoffenheim - First Team to Score"
+    "zh": "霍芬海姆 - 首个得分球队"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1405,11 +1405,11 @@
    },
    "home": {
     "en": "FC Augsburg",
-    "zh": "FC Augsburg"
+    "zh": "奥格斯堡"
    },
    "away": {
     "en": "1. FC Köln - Halftime Result",
-    "zh": "1. FC Köln - Halftime Result"
+    "zh": "1. 科隆 - 半场结果"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1422,11 +1422,11 @@
    },
    "home": {
     "en": "FC Augsburg",
-    "zh": "FC Augsburg"
+    "zh": "奥格斯堡"
    },
    "away": {
     "en": "1. FC Köln - Exact Score",
-    "zh": "1. FC Köln - Exact Score"
+    "zh": "1. 科隆 - 具体比分"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1439,11 +1439,11 @@
    },
    "home": {
     "en": "FC Augsburg",
-    "zh": "FC Augsburg"
+    "zh": "奥格斯堡"
    },
    "away": {
     "en": "1. FC Köln - First Team to Score",
-    "zh": "1. FC Köln - First Team to Score"
+    "zh": "1. 科隆队 - 首个得分球队"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1460,7 +1460,7 @@
    },
    "away": {
     "en": "1. FSV Mainz 05 - Halftime Result",
-    "zh": "1. FSV Mainz 05 - Halftime Result"
+    "zh": "美因茨05 - 半场赛果"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1477,7 +1477,7 @@
    },
    "away": {
     "en": "1. FSV Mainz 05 - Exact Score",
-    "zh": "1. FSV Mainz 05 - Exact Score"
+    "zh": "1. 美因茨05 - সঠিক স্কোর"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1494,7 +1494,7 @@
    },
    "away": {
     "en": "1. FSV Mainz 05 - First Team to Score",
-    "zh": "1. FSV Mainz 05 - First Team to Score"
+    "zh": "1. 美因茨05 - 首个得分球队"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1507,11 +1507,11 @@
    },
    "home": {
     "en": "Bayer 04 Leverkusen",
-    "zh": "Bayer 04 Leverkusen"
+    "zh": "勒沃库森 04"
    },
    "away": {
     "en": "Borussia Mönchengladbach - Halftime Result",
-    "zh": "Borussia Mönchengladbach - Halftime Result"
+    "zh": "门兴格拉德巴赫 - 半场结果"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1524,11 +1524,11 @@
    },
    "home": {
     "en": "Bayer 04 Leverkusen",
-    "zh": "Bayer 04 Leverkusen"
+    "zh": "勒沃库森 04"
    },
    "away": {
     "en": "Borussia Mönchengladbach - Exact Score",
-    "zh": "Borussia Mönchengladbach - Exact Score"
+    "zh": "门兴格拉德巴赫 - সঠিক স্কোর"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1541,11 +1541,11 @@
    },
    "home": {
     "en": "Bayer 04 Leverkusen",
-    "zh": "Bayer 04 Leverkusen"
+    "zh": "勒沃库森 04"
    },
    "away": {
     "en": "Borussia Mönchengladbach - First Team to Score",
-    "zh": "Borussia Mönchengladbach - First Team to Score"
+    "zh": "门兴格拉德巴赫 - 首个得分球队"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1558,11 +1558,11 @@
    },
    "home": {
     "en": "Bayer 04 Leverkusen",
-    "zh": "Bayer 04 Leverkusen"
+    "zh": "勒沃库森 04"
    },
    "away": {
     "en": "Borussia Mönchengladbach - Player Props",
-    "zh": "Borussia Mönchengladbach - Player Props"
+    "zh": "门兴格拉德巴赫 - 球员道具投注"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1579,7 +1579,7 @@
    },
    "away": {
     "en": "1. FSV Mainz 05 - Player Props",
-    "zh": "1. FSV Mainz 05 - Player Props"
+    "zh": "1. 美因茨05 - 球员命盘"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1592,11 +1592,11 @@
    },
    "home": {
     "en": "FC Augsburg",
-    "zh": "FC Augsburg"
+    "zh": "奥格斯堡"
    },
    "away": {
     "en": "1. FC Köln - Player Props",
-    "zh": "1. FC Köln - Player Props"
+    "zh": "1. 科隆 - 球员道具投注"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1609,11 +1609,11 @@
    },
    "home": {
     "en": "SC Freiburg",
-    "zh": "SC Freiburg"
+    "zh": "弗赖堡"
    },
    "away": {
     "en": "TSG 1899 Hoffenheim - Player Props",
-    "zh": "TSG 1899 Hoffenheim - Player Props"
+    "zh": "霍芬海姆 - 球员道具投注盘口"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -1626,11 +1626,11 @@
    },
    "home": {
     "en": "1. FC Union Berlin",
-    "zh": "1. FC Union Berlin"
+    "zh": "1. 柏林联合"
    },
    "away": {
     "en": "Hamburger SV - Player Props",
-    "zh": "Hamburger SV - Player Props"
+    "zh": "汉堡 - 球员道具盘"
    },
    "kickoff": "2026-12-05T14:30:00Z"
   },
@@ -2799,11 +2799,11 @@
    },
    "home": {
     "en": "Rayo Vallecano de Madrid",
-    "zh": "Rayo Vallecano de Madrid"
+    "zh": "马德里巴列卡诺"
    },
    "away": {
     "en": "Levante UD",
-    "zh": "Levante UD"
+    "zh": "莱万特"
    },
    "kickoff": "2026-12-05T15:15:00Z"
   },
@@ -2816,11 +2816,11 @@
    },
    "home": {
     "en": "Rayo Vallecano de Madrid",
-    "zh": "Rayo Vallecano de Madrid"
+    "zh": "马德里巴列卡诺"
    },
    "away": {
     "en": "Levante UD - More Markets",
-    "zh": "Levante UD - More Markets"
+    "zh": "莱万特 - 更多盘口"
    },
    "kickoff": "2026-12-05T15:15:00Z"
   },
@@ -2833,11 +2833,11 @@
    },
    "home": {
     "en": "Rayo Vallecano de Madrid",
-    "zh": "Rayo Vallecano de Madrid"
+    "zh": "马德里巴列卡诺"
    },
    "away": {
     "en": "Levante UD - Total Corners",
-    "zh": "Levante UD - Total Corners"
+    "zh": "莱万特 - 角球总数"
    },
    "kickoff": "2026-12-05T15:15:00Z"
   },
@@ -2850,11 +2850,11 @@
    },
    "home": {
     "en": "Rayo Vallecano de Madrid",
-    "zh": "Rayo Vallecano de Madrid"
+    "zh": "马德里巴列卡诺"
    },
    "away": {
     "en": "Levante UD - Halftime Result",
-    "zh": "Levante UD - Halftime Result"
+    "zh": "莱万特 - 半场赛果"
    },
    "kickoff": "2026-12-05T15:15:00Z"
   },
@@ -2867,11 +2867,11 @@
    },
    "home": {
     "en": "Rayo Vallecano de Madrid",
-    "zh": "Rayo Vallecano de Madrid"
+    "zh": "马德里巴列卡诺"
    },
    "away": {
     "en": "Levante UD - Exact Score",
-    "zh": "Levante UD - Exact Score"
+    "zh": "莱万特 - সঠিক স্কোর"
    },
    "kickoff": "2026-12-05T15:15:00Z"
   },
@@ -2884,11 +2884,11 @@
    },
    "home": {
     "en": "Rayo Vallecano de Madrid",
-    "zh": "Rayo Vallecano de Madrid"
+    "zh": "马德里巴列卡诺"
    },
    "away": {
     "en": "Levante UD - First Team to Score",
-    "zh": "Levante UD - First Team to Score"
+    "zh": "莱万特 - 首个得分球队"
    },
    "kickoff": "2026-12-05T15:15:00Z"
   },
@@ -2901,11 +2901,11 @@
    },
    "home": {
     "en": "Rayo Vallecano de Madrid",
-    "zh": "Rayo Vallecano de Madrid"
+    "zh": "马德里巴列卡诺"
    },
    "away": {
     "en": "Levante UD - Player Props",
-    "zh": "Levante UD - Player Props"
+    "zh": "莱万特 - 球员道具盘"
    },
    "kickoff": "2026-12-05T15:15:00Z"
   },
@@ -3003,11 +3003,11 @@
    },
    "home": {
     "en": "Lille OSC",
-    "zh": "Lille OSC"
+    "zh": "里尔"
    },
    "away": {
     "en": "AJ Auxerre",
-    "zh": "AJ Auxerre"
+    "zh": "欧塞尔"
    },
    "kickoff": "2026-12-05T16:15:00Z"
   },
@@ -3020,11 +3020,11 @@
    },
    "home": {
     "en": "Lille OSC",
-    "zh": "Lille OSC"
+    "zh": "里尔"
    },
    "away": {
     "en": "AJ Auxerre - Total Corners",
-    "zh": "AJ Auxerre - Total Corners"
+    "zh": "欧塞尔 - 角球总数"
    },
    "kickoff": "2026-12-05T16:15:00Z"
   },
@@ -3037,11 +3037,11 @@
    },
    "home": {
     "en": "Lille OSC",
-    "zh": "Lille OSC"
+    "zh": "里尔"
    },
    "away": {
     "en": "AJ Auxerre - More Markets",
-    "zh": "AJ Auxerre - More Markets"
+    "zh": "欧塞尔 - 更多盘口"
    },
    "kickoff": "2026-12-05T16:15:00Z"
   },
@@ -3054,11 +3054,11 @@
    },
    "home": {
     "en": "Lille OSC",
-    "zh": "Lille OSC"
+    "zh": "里尔"
    },
    "away": {
     "en": "AJ Auxerre - Halftime Result",
-    "zh": "AJ Auxerre - Halftime Result"
+    "zh": "欧塞尔 - 半场结果"
    },
    "kickoff": "2026-12-05T16:15:00Z"
   },
@@ -3071,11 +3071,11 @@
    },
    "home": {
     "en": "Lille OSC",
-    "zh": "Lille OSC"
+    "zh": "里尔"
    },
    "away": {
     "en": "AJ Auxerre - Exact Score",
-    "zh": "AJ Auxerre - Exact Score"
+    "zh": "欧塞尔 - সঠিক স্কোর"
    },
    "kickoff": "2026-12-05T16:15:00Z"
   },
@@ -3088,11 +3088,11 @@
    },
    "home": {
     "en": "Lille OSC",
-    "zh": "Lille OSC"
+    "zh": "里尔"
    },
    "away": {
     "en": "AJ Auxerre - First Team to Score",
-    "zh": "AJ Auxerre - First Team to Score"
+    "zh": "欧塞尔 - 首个得分球队"
    },
    "kickoff": "2026-12-05T16:15:00Z"
   },
@@ -3105,7 +3105,7 @@
    },
    "home": {
     "en": "Lille OSC",
-    "zh": "Lille OSC"
+    "zh": "里尔"
    },
    "away": {
     "en": "AJ Auxerre - Player Props",
@@ -3228,7 +3228,7 @@
    },
    "away": {
     "en": "Brighton & Hove Albion FC - Player Props",
-    "zh": "Brighton & Hove Albion FC - Player Props"
+    "zh": "布莱顿-球员支线盘口"
    },
    "kickoff": "2026-12-05T17:30:00Z"
   },
@@ -3245,7 +3245,7 @@
    },
    "away": {
     "en": "Real Sociedad de Fútbol",
-    "zh": "Real Sociedad de Fútbol"
+    "zh": "皇家 Sociedad 足球俱乐部"
    },
    "kickoff": "2026-12-05T17:30:00Z"
   },
@@ -3262,7 +3262,7 @@
    },
    "away": {
     "en": "Real Sociedad de Fútbol - More Markets",
-    "zh": "Real Sociedad de Fútbol - More Markets"
+    "zh": "皇家社会足球俱乐部 - 更多盘口"
    },
    "kickoff": "2026-12-05T17:30:00Z"
   },
@@ -3279,7 +3279,7 @@
    },
    "away": {
     "en": "Real Sociedad de Fútbol - Total Corners",
-    "zh": "Real Sociedad de Fútbol - Total Corners"
+    "zh": "皇家社会足球俱乐部 - 角球总数"
    },
    "kickoff": "2026-12-05T17:30:00Z"
   },
@@ -3296,7 +3296,7 @@
    },
    "away": {
     "en": "Real Sociedad de Fútbol - Halftime Result",
-    "zh": "Real Sociedad de Fútbol - Halftime Result"
+    "zh": "皇家 Sociedad de Fútbol - 半场结果"
    },
    "kickoff": "2026-12-05T17:30:00Z"
   },
@@ -3313,7 +3313,7 @@
    },
    "away": {
     "en": "Real Sociedad de Fútbol - Exact Score",
-    "zh": "Real Sociedad de Fútbol - Exact Score"
+    "zh": "皇家社会足球俱乐部 - সঠিক স্কোর"
    },
    "kickoff": "2026-12-05T17:30:00Z"
   },
@@ -3330,7 +3330,7 @@
    },
    "away": {
     "en": "Real Sociedad de Fútbol - First Team to Score",
-    "zh": "Real Sociedad de Fútbol - First Team to Score"
+    "zh": "皇家社会足球俱乐部 - 首个得分球队"
    },
    "kickoff": "2026-12-05T17:30:00Z"
   },
@@ -3347,7 +3347,7 @@
    },
    "away": {
     "en": "Real Sociedad de Fútbol - Player Props",
-    "zh": "Real Sociedad de Fútbol - Player Props"
+    "zh": "皇家社会足球俱乐部 - 球员道具投注"
    },
    "kickoff": "2026-12-05T17:30:00Z"
   },
@@ -3364,7 +3364,7 @@
    },
    "away": {
     "en": "SV Werder Bremen",
-    "zh": "SV Werder Bremen"
+    "zh": "云达不莱梅"
    },
    "kickoff": "2026-12-05T17:30:00Z"
   },
@@ -3381,7 +3381,7 @@
    },
    "away": {
     "en": "SV Werder Bremen - More Markets",
-    "zh": "SV Werder Bremen - More Markets"
+    "zh": "云达不莱梅 - 更多盘口"
    },
    "kickoff": "2026-12-05T17:30:00Z"
   },
@@ -3398,7 +3398,7 @@
    },
    "away": {
     "en": "SV Werder Bremen - Total Corners",
-    "zh": "SV Werder Bremen - Total Corners"
+    "zh": "云达不莱梅 - 角球总数"
    },
    "kickoff": "2026-12-05T17:30:00Z"
   },
@@ -3415,7 +3415,7 @@
    },
    "away": {
     "en": "SV Werder Bremen - Halftime Result",
-    "zh": "SV Werder Bremen - Halftime Result"
+    "zh": "云达不莱梅 - 半场结果"
    },
    "kickoff": "2026-12-05T17:30:00Z"
   },
@@ -3432,7 +3432,7 @@
    },
    "away": {
     "en": "SV Werder Bremen - Exact Score",
-    "zh": "SV Werder Bremen - Exact Score"
+    "zh": "云达不莱梅 - সঠিক স্কোর"
    },
    "kickoff": "2026-12-05T17:30:00Z"
   },
@@ -3449,7 +3449,7 @@
    },
    "away": {
     "en": "SV Werder Bremen - First Team to Score",
-    "zh": "SV Werder Bremen - First Team to Score"
+    "zh": "云达不莱梅 - 首个得分球队"
    },
    "kickoff": "2026-12-05T17:30:00Z"
   },
@@ -3466,7 +3466,7 @@
    },
    "away": {
     "en": "SV Werder Bremen - Player Props",
-    "zh": "SV Werder Bremen - Player Props"
+    "zh": "云达不莱梅 - 球员道具投注"
    },
    "kickoff": "2026-12-05T17:30:00Z"
   },
@@ -3551,7 +3551,7 @@
    },
    "away": {
     "en": "FC Porto",
-    "zh": "FC Porto"
+    "zh": "波尔图"
    },
    "kickoff": "2026-12-05T18:00:00Z"
   },
@@ -3632,7 +3632,7 @@
    },
    "home": {
     "en": "Racing Club de Lens",
-    "zh": "Racing Club de Lens"
+    "zh": "朗斯足球俱乐部"
    },
    "away": {
     "en": "Le Havre AC",
@@ -3649,11 +3649,11 @@
    },
    "home": {
     "en": "AS Monaco FC",
-    "zh": "AS Monaco FC"
+    "zh": "摩纳哥"
    },
    "away": {
     "en": "Angers SCO",
-    "zh": "Angers SCO"
+    "zh": "昂热体育俱乐部"
    },
    "kickoff": "2026-12-05T19:45:00Z"
   },
@@ -3666,11 +3666,11 @@
    },
    "home": {
     "en": "RC Strasbourg Alsace",
-    "zh": "RC Strasbourg Alsace"
+    "zh": "斯特拉斯堡"
    },
    "away": {
     "en": "FC Lorient",
-    "zh": "FC Lorient"
+    "zh": "洛里昂足球俱乐部"
    },
    "kickoff": "2026-12-05T19:45:00Z"
   },
@@ -3683,11 +3683,11 @@
    },
    "home": {
     "en": "Paris FC",
-    "zh": "Paris FC"
+    "zh": "巴黎足球俱乐部"
    },
    "away": {
     "en": "Le Mans FC",
-    "zh": "Le Mans FC"
+    "zh": "勒芒足球俱乐部"
    },
    "kickoff": "2026-12-05T19:45:00Z"
   },
@@ -3700,11 +3700,11 @@
    },
    "home": {
     "en": "Paris FC",
-    "zh": "Paris FC"
+    "zh": "巴黎足球俱乐部"
    },
    "away": {
     "en": "Le Mans FC - Total Corners",
-    "zh": "Le Mans FC - Total Corners"
+    "zh": "勒芒足球俱乐部 - 角球总数"
    },
    "kickoff": "2026-12-05T19:45:00Z"
   },
@@ -3717,11 +3717,11 @@
    },
    "home": {
     "en": "RC Strasbourg Alsace",
-    "zh": "RC Strasbourg Alsace"
+    "zh": "斯特拉斯堡"
    },
    "away": {
     "en": "FC Lorient - Total Corners",
-    "zh": "FC Lorient - Total Corners"
+    "zh": "洛里昂 - 角球总数"
    },
    "kickoff": "2026-12-05T19:45:00Z"
   },
@@ -3734,11 +3734,11 @@
    },
    "home": {
     "en": "AS Monaco FC",
-    "zh": "AS Monaco FC"
+    "zh": "摩纳哥"
    },
    "away": {
     "en": "Angers SCO - Total Corners",
-    "zh": "Angers SCO - Total Corners"
+    "zh": "昂热 SCO - 角球总数"
    },
    "kickoff": "2026-12-05T19:45:00Z"
   },
@@ -3751,11 +3751,11 @@
    },
    "home": {
     "en": "Racing Club de Lens",
-    "zh": "Racing Club de Lens"
+    "zh": "朗斯足球俱乐部"
    },
    "away": {
     "en": "Le Havre AC - Total Corners",
-    "zh": "Le Havre AC - Total Corners"
+    "zh": "勒阿弗尔 - 角球总数"
    },
    "kickoff": "2026-12-05T19:45:00Z"
   },
@@ -3768,11 +3768,11 @@
    },
    "home": {
     "en": "Paris FC",
-    "zh": "Paris FC"
+    "zh": "巴黎足球俱乐部"
    },
    "away": {
     "en": "Le Mans FC - More Markets",
-    "zh": "Le Mans FC - More Markets"
+    "zh": "勒芒足球俱乐部 - 更多盘口"
    },
    "kickoff": "2026-12-05T19:45:00Z"
   },
@@ -3785,11 +3785,11 @@
    },
    "home": {
     "en": "RC Strasbourg Alsace",
-    "zh": "RC Strasbourg Alsace"
+    "zh": "斯特拉斯堡"
    },
    "away": {
     "en": "FC Lorient - More Markets",
-    "zh": "FC Lorient - More Markets"
+    "zh": "洛里昂 - 更多盘口"
    },
    "kickoff": "2026-12-05T19:45:00Z"
   },
@@ -3802,11 +3802,11 @@
    },
    "home": {
     "en": "AS Monaco FC",
-    "zh": "AS Monaco FC"
+    "zh": "摩纳哥"
    },
    "away": {
     "en": "Angers SCO - More Markets",
-    "zh": "Angers SCO - More Markets"
+    "zh": "昂热 - 更多盘口"
    },
    "kickoff": "2026-12-05T19:45:00Z"
   },
@@ -3819,11 +3819,11 @@
    },
    "home": {
     "en": "Racing Club de Lens",
-    "zh": "Racing Club de Lens"
+    "zh": "朗斯足球俱乐部"
    },
    "away": {
     "en": "Le Havre AC - More Markets",
-    "zh": "Le Havre AC - More Markets"
+    "zh": "勒阿弗尔 - 更多盘口"
    },
    "kickoff": "2026-12-05T19:45:00Z"
   },
@@ -3836,11 +3836,11 @@
    },
    "home": {
     "en": "Racing Club de Lens",
-    "zh": "Racing Club de Lens"
+    "zh": "朗斯足球俱乐部"
    },
    "away": {
     "en": "Le Havre AC - Halftime Result",
-    "zh": "Le Havre AC - Halftime Result"
+    "zh": "勒阿弗尔 - 半场结果"
    },
    "kickoff": "2026-12-05T19:45:00Z"
   },
@@ -3853,11 +3853,11 @@
    },
    "home": {
     "en": "Racing Club de Lens",
-    "zh": "Racing Club de Lens"
+    "zh": "朗斯足球俱乐部"
    },
    "away": {
     "en": "Le Havre AC - Exact Score",
-    "zh": "Le Havre AC - Exact Score"
+    "zh": "勒阿弗尔 - সঠিক স্কোর"
    },
    "kickoff": "2026-12-05T19:45:00Z"
   },
@@ -3870,11 +3870,11 @@
    },
    "home": {
     "en": "Racing Club de Lens",
-    "zh": "Racing Club de Lens"
+    "zh": "朗斯足球俱乐部"
    },
    "away": {
     "en": "Le Havre AC - First Team to Score",
-    "zh": "Le Havre AC - First Team to Score"
+    "zh": "勒阿弗尔 - 先得分的球队"
    },
    "kickoff": "2026-12-05T19:45:00Z"
   },
@@ -3887,7 +3887,7 @@
    },
    "home": {
     "en": "AS Monaco FC",
-    "zh": "AS Monaco FC"
+    "zh": "摩纳哥"
    },
    "away": {
     "en": "Angers SCO - Halftime Result",
@@ -3904,7 +3904,7 @@
    },
    "home": {
     "en": "AS Monaco FC",
-    "zh": "AS Monaco FC"
+    "zh": "摩纳哥"
    },
    "away": {
     "en": "Angers SCO - Exact Score",
@@ -3921,7 +3921,7 @@
    },
    "home": {
     "en": "AS Monaco FC",
-    "zh": "AS Monaco FC"
+    "zh": "摩纳哥"
    },
    "away": {
     "en": "Angers SCO - First Team to Score",
@@ -3938,7 +3938,7 @@
    },
    "home": {
     "en": "RC Strasbourg Alsace",
-    "zh": "RC Strasbourg Alsace"
+    "zh": "斯特拉斯堡"
    },
    "away": {
     "en": "FC Lorient - Halftime Result",
@@ -3955,7 +3955,7 @@
    },
    "home": {
     "en": "RC Strasbourg Alsace",
-    "zh": "RC Strasbourg Alsace"
+    "zh": "斯特拉斯堡"
    },
    "away": {
     "en": "FC Lorient - Exact Score",
@@ -3972,7 +3972,7 @@
    },
    "home": {
     "en": "RC Strasbourg Alsace",
-    "zh": "RC Strasbourg Alsace"
+    "zh": "斯特拉斯堡"
    },
    "away": {
     "en": "FC Lorient - First Team to Score",
@@ -3989,7 +3989,7 @@
    },
    "home": {
     "en": "Paris FC",
-    "zh": "Paris FC"
+    "zh": "巴黎足球俱乐部"
    },
    "away": {
     "en": "Le Mans FC - Halftime Result",
@@ -4006,7 +4006,7 @@
    },
    "home": {
     "en": "Paris FC",
-    "zh": "Paris FC"
+    "zh": "巴黎足球俱乐部"
    },
    "away": {
     "en": "Le Mans FC - Exact Score",
@@ -4023,7 +4023,7 @@
    },
    "home": {
     "en": "Paris FC",
-    "zh": "Paris FC"
+    "zh": "巴黎足球俱乐部"
    },
    "away": {
     "en": "Le Mans FC - First Team to Score",
@@ -4040,7 +4040,7 @@
    },
    "home": {
     "en": "Paris FC",
-    "zh": "Paris FC"
+    "zh": "巴黎足球俱乐部"
    },
    "away": {
     "en": "Le Mans FC - Player Props",
@@ -4057,7 +4057,7 @@
    },
    "home": {
     "en": "RC Strasbourg Alsace",
-    "zh": "RC Strasbourg Alsace"
+    "zh": "斯特拉斯堡"
    },
    "away": {
     "en": "FC Lorient - Player Props",
@@ -4074,7 +4074,7 @@
    },
    "home": {
     "en": "Racing Club de Lens",
-    "zh": "Racing Club de Lens"
+    "zh": "朗斯足球俱乐部"
    },
    "away": {
     "en": "Le Havre AC - Player Props",
@@ -4197,7 +4197,7 @@
    },
    "away": {
     "en": "Manchester City FC - Player Props",
-    "zh": "Manchester City FC - Player Props"
+    "zh": "曼城足球俱乐部 - 球员道具投注"
    },
    "kickoff": "2026-12-05T20:00:00Z"
   },
@@ -4210,11 +4210,11 @@
    },
    "home": {
     "en": "FC Barcelona",
-    "zh": "FC Barcelona"
+    "zh": "巴塞罗那"
    },
    "away": {
     "en": "RC Celta de Vigo",
-    "zh": "RC Celta de Vigo"
+    "zh": "皇家维戈塞尔塔"
    },
    "kickoff": "2026-12-05T20:00:00Z"
   },
@@ -4227,11 +4227,11 @@
    },
    "home": {
     "en": "FC Barcelona",
-    "zh": "FC Barcelona"
+    "zh": "巴塞罗那"
    },
    "away": {
     "en": "RC Celta de Vigo - More Markets",
-    "zh": "RC Celta de Vigo - More Markets"
+    "zh": "皇家维戈塞尔塔 - 更多盘口"
    },
    "kickoff": "2026-12-05T20:00:00Z"
   },
@@ -4244,11 +4244,11 @@
    },
    "home": {
     "en": "FC Barcelona",
-    "zh": "FC Barcelona"
+    "zh": "巴塞罗那"
    },
    "away": {
     "en": "RC Celta de Vigo - Total Corners",
-    "zh": "RC Celta de Vigo - Total Corners"
+    "zh": "皇家维戈塞尔塔 - 角球总数"
    },
    "kickoff": "2026-12-05T20:00:00Z"
   },
@@ -4261,11 +4261,11 @@
    },
    "home": {
     "en": "FC Barcelona",
-    "zh": "FC Barcelona"
+    "zh": "巴塞罗那"
    },
    "away": {
     "en": "RC Celta de Vigo - Halftime Result",
-    "zh": "RC Celta de Vigo - Halftime Result"
+    "zh": "皇家维戈塞尔塔—半场结果"
    },
    "kickoff": "2026-12-05T20:00:00Z"
   },
@@ -4278,11 +4278,11 @@
    },
    "home": {
     "en": "FC Barcelona",
-    "zh": "FC Barcelona"
+    "zh": "巴塞罗那"
    },
    "away": {
     "en": "RC Celta de Vigo - Exact Score",
-    "zh": "RC Celta de Vigo - Exact Score"
+    "zh": "皇家维戈塞尔塔—确切比分"
    },
    "kickoff": "2026-12-05T20:00:00Z"
   },
@@ -4295,11 +4295,11 @@
    },
    "home": {
     "en": "FC Barcelona",
-    "zh": "FC Barcelona"
+    "zh": "巴塞罗那"
    },
    "away": {
     "en": "RC Celta de Vigo - First Team to Score",
-    "zh": "RC Celta de Vigo - First Team to Score"
+    "zh": "皇家维戈塞尔塔 - 首个得分球队"
    },
    "kickoff": "2026-12-05T20:00:00Z"
   },
@@ -4312,11 +4312,11 @@
    },
    "home": {
     "en": "FC Barcelona",
-    "zh": "FC Barcelona"
+    "zh": "巴塞罗那"
    },
    "away": {
     "en": "RC Celta de Vigo - Player Props",
-    "zh": "RC Celta de Vigo - Player Props"
+    "zh": "维戈塞尔塔 - 球员道具投注"
    },
    "kickoff": "2026-12-05T20:00:00Z"
   },
@@ -4533,11 +4533,11 @@
    },
    "home": {
     "en": "CA Osasuna",
-    "zh": "CA Osasuna"
+    "zh": "奥萨苏纳"
    },
    "away": {
     "en": "Elche CF",
-    "zh": "Elche CF"
+    "zh": "埃尔切"
    },
    "kickoff": "2026-12-06T13:00:00Z"
   },
@@ -4550,11 +4550,11 @@
    },
    "home": {
     "en": "CA Osasuna",
-    "zh": "CA Osasuna"
+    "zh": "奥萨苏纳"
    },
    "away": {
     "en": "Elche CF - More Markets",
-    "zh": "Elche CF - More Markets"
+    "zh": "埃尔切 - 更多盘口"
    },
    "kickoff": "2026-12-06T13:00:00Z"
   },
@@ -4567,11 +4567,11 @@
    },
    "home": {
     "en": "CA Osasuna",
-    "zh": "CA Osasuna"
+    "zh": "奥萨苏纳"
    },
    "away": {
     "en": "Elche CF - Total Corners",
-    "zh": "Elche CF - Total Corners"
+    "zh": "埃尔切 - 角球总数"
    },
    "kickoff": "2026-12-06T13:00:00Z"
   },
@@ -4584,11 +4584,11 @@
    },
    "home": {
     "en": "CA Osasuna",
-    "zh": "CA Osasuna"
+    "zh": "奥萨苏纳"
    },
    "away": {
     "en": "Elche CF - Halftime Result",
-    "zh": "Elche CF - Halftime Result"
+    "zh": "埃尔切足球俱乐部 - 半场结果"
    },
    "kickoff": "2026-12-06T13:00:00Z"
   },
@@ -4601,11 +4601,11 @@
    },
    "home": {
     "en": "CA Osasuna",
-    "zh": "CA Osasuna"
+    "zh": "奥萨苏纳"
    },
    "away": {
     "en": "Elche CF - Exact Score",
-    "zh": "Elche CF - Exact Score"
+    "zh": "埃尔切 - সঠিক স্কোর"
    },
    "kickoff": "2026-12-06T13:00:00Z"
   },
@@ -4618,11 +4618,11 @@
    },
    "home": {
     "en": "CA Osasuna",
-    "zh": "CA Osasuna"
+    "zh": "奥萨苏纳"
    },
    "away": {
     "en": "Elche CF - First Team to Score",
-    "zh": "Elche CF - First Team to Score"
+    "zh": "埃尔切 - 首个得分球队"
    },
    "kickoff": "2026-12-06T13:00:00Z"
   },
@@ -4941,11 +4941,11 @@
    },
    "home": {
     "en": "FC Schalke 04",
-    "zh": "FC Schalke 04"
+    "zh": "沙尔克04"
    },
    "away": {
     "en": "BV Borussia 09 Dortmund",
-    "zh": "BV Borussia 09 Dortmund"
+    "zh": "多特蒙德09足球俱乐部"
    },
    "kickoff": "2026-12-06T14:30:00Z"
   },
@@ -4958,11 +4958,11 @@
    },
    "home": {
     "en": "FC Schalke 04",
-    "zh": "FC Schalke 04"
+    "zh": "沙尔克04"
    },
    "away": {
     "en": "BV Borussia 09 Dortmund - More Markets",
-    "zh": "BV Borussia 09 Dortmund - More Markets"
+    "zh": "多特蒙德 - 更多盘口"
    },
    "kickoff": "2026-12-06T14:30:00Z"
   },
@@ -4975,11 +4975,11 @@
    },
    "home": {
     "en": "FC Schalke 04",
-    "zh": "FC Schalke 04"
+    "zh": "沙尔克04"
    },
    "away": {
     "en": "BV Borussia 09 Dortmund - Total Corners",
-    "zh": "BV Borussia 09 Dortmund - Total Corners"
+    "zh": "多特蒙德 - 角球总数"
    },
    "kickoff": "2026-12-06T14:30:00Z"
   },
@@ -4992,11 +4992,11 @@
    },
    "home": {
     "en": "FC Schalke 04",
-    "zh": "FC Schalke 04"
+    "zh": "沙尔克04"
    },
    "away": {
     "en": "BV Borussia 09 Dortmund - Halftime Result",
-    "zh": "BV Borussia 09 Dortmund - Halftime Result"
+    "zh": "多特蒙德 - 半场结果"
    },
    "kickoff": "2026-12-06T14:30:00Z"
   },
@@ -5009,11 +5009,11 @@
    },
    "home": {
     "en": "FC Schalke 04",
-    "zh": "FC Schalke 04"
+    "zh": "沙尔克04"
    },
    "away": {
     "en": "BV Borussia 09 Dortmund - Exact Score",
-    "zh": "BV Borussia 09 Dortmund - Exact Score"
+    "zh": "多特蒙德-确切比分"
    },
    "kickoff": "2026-12-06T14:30:00Z"
   },
@@ -5026,11 +5026,11 @@
    },
    "home": {
     "en": "FC Schalke 04",
-    "zh": "FC Schalke 04"
+    "zh": "沙尔克04"
    },
    "away": {
     "en": "BV Borussia 09 Dortmund - First Team to Score",
-    "zh": "BV Borussia 09 Dortmund - First Team to Score"
+    "zh": "多特蒙德足球俱乐部 - 先得分的球队"
    },
    "kickoff": "2026-12-06T14:30:00Z"
   },
@@ -5064,7 +5064,7 @@
    },
    "away": {
     "en": "Real Madrid CF - More Markets",
-    "zh": "Real Madrid CF - More Markets"
+    "zh": "皇家马德里足球俱乐部 - 更多盘口"
    },
    "kickoff": "2026-12-06T15:15:00Z"
   },
@@ -5081,7 +5081,7 @@
    },
    "away": {
     "en": "Real Madrid CF - Total Corners",
-    "zh": "Real Madrid CF - Total Corners"
+    "zh": "皇家马德里足球俱乐部 - 角球总数"
    },
    "kickoff": "2026-12-06T15:15:00Z"
   },
@@ -5098,7 +5098,7 @@
    },
    "away": {
     "en": "Real Madrid CF - Halftime Result",
-    "zh": "Real Madrid CF - Halftime Result"
+    "zh": "皇家马德里足球俱乐部 - 半场结果"
    },
    "kickoff": "2026-12-06T15:15:00Z"
   },
@@ -5115,7 +5115,7 @@
    },
    "away": {
     "en": "Real Madrid CF - Exact Score",
-    "zh": "Real Madrid CF - Exact Score"
+    "zh": "皇家马德里足球俱乐部 - সঠিক স্কোর"
    },
    "kickoff": "2026-12-06T15:15:00Z"
   },
@@ -5132,7 +5132,7 @@
    },
    "away": {
     "en": "Real Madrid CF - First Team to Score",
-    "zh": "Real Madrid CF - First Team to Score"
+    "zh": "皇家马德里足球俱乐部 - 首个得分球队"
    },
    "kickoff": "2026-12-06T15:15:00Z"
   },
@@ -5519,7 +5519,7 @@
    },
    "home": {
     "en": "SV 07 Elversberg",
-    "zh": "SV 07 Elversberg"
+    "zh": "埃尔弗斯贝格"
    },
    "away": {
     "en": "VfB Stuttgart",
@@ -5536,11 +5536,11 @@
    },
    "home": {
     "en": "SV 07 Elversberg",
-    "zh": "SV 07 Elversberg"
+    "zh": "埃尔弗斯贝格"
    },
    "away": {
     "en": "VfB Stuttgart - More Markets",
-    "zh": "VfB Stuttgart - More Markets"
+    "zh": "斯图加特 - 更多盘口"
    },
    "kickoff": "2026-12-06T16:30:00Z"
   },
@@ -5553,11 +5553,11 @@
    },
    "home": {
     "en": "SV 07 Elversberg",
-    "zh": "SV 07 Elversberg"
+    "zh": "埃尔弗斯贝格"
    },
    "away": {
     "en": "VfB Stuttgart - Total Corners",
-    "zh": "VfB Stuttgart - Total Corners"
+    "zh": "斯图加特 - 角球总数"
    },
    "kickoff": "2026-12-06T16:30:00Z"
   },
@@ -5570,11 +5570,11 @@
    },
    "home": {
     "en": "SV 07 Elversberg",
-    "zh": "SV 07 Elversberg"
+    "zh": "埃尔弗斯贝格"
    },
    "away": {
     "en": "VfB Stuttgart - Halftime Result",
-    "zh": "VfB Stuttgart - Halftime Result"
+    "zh": "斯图加特 - 半场结果"
    },
    "kickoff": "2026-12-06T16:30:00Z"
   },
@@ -5587,11 +5587,11 @@
    },
    "home": {
     "en": "SV 07 Elversberg",
-    "zh": "SV 07 Elversberg"
+    "zh": "埃尔弗斯贝格"
    },
    "away": {
     "en": "VfB Stuttgart - Exact Score",
-    "zh": "VfB Stuttgart - Exact Score"
+    "zh": "斯图加特 - সঠিক স্কোর"
    },
    "kickoff": "2026-12-06T16:30:00Z"
   },
@@ -5604,11 +5604,11 @@
    },
    "home": {
     "en": "SV 07 Elversberg",
-    "zh": "SV 07 Elversberg"
+    "zh": "埃尔弗斯贝格"
    },
    "away": {
     "en": "VfB Stuttgart - First Team to Score",
-    "zh": "VfB Stuttgart - First Team to Score"
+    "zh": "斯图加特 - 首个得分球队"
    },
    "kickoff": "2026-12-06T16:30:00Z"
   },
@@ -5676,7 +5676,7 @@
    },
    "away": {
     "en": "Valencia CF - More Markets",
-    "zh": "Valencia CF - More Markets"
+    "zh": "巴伦西亚 - 更多盘口"
    },
    "kickoff": "2026-12-06T17:30:00Z"
   },
@@ -5693,7 +5693,7 @@
    },
    "away": {
     "en": "Valencia CF - Total Corners",
-    "zh": "Valencia CF - Total Corners"
+    "zh": "瓦伦西亚 - 角球总数"
    },
    "kickoff": "2026-12-06T17:30:00Z"
   },
@@ -5710,7 +5710,7 @@
    },
    "away": {
     "en": "Valencia CF - Halftime Result",
-    "zh": "Valencia CF - Halftime Result"
+    "zh": "巴伦西亚 - 半场结果"
    },
    "kickoff": "2026-12-06T17:30:00Z"
   },
@@ -5727,7 +5727,7 @@
    },
    "away": {
     "en": "Valencia CF - Exact Score",
-    "zh": "Valencia CF - Exact Score"
+    "zh": "瓦伦西亚 - সঠিক স্কোর"
    },
    "kickoff": "2026-12-06T17:30:00Z"
   },
@@ -5744,7 +5744,7 @@
    },
    "away": {
     "en": "Valencia CF - First Team to Score",
-    "zh": "Valencia CF - First Team to Score"
+    "zh": "瓦伦西亚 - 先得分的球队"
    },
    "kickoff": "2026-12-06T17:30:00Z"
   },
@@ -5944,11 +5944,11 @@
    },
    "home": {
     "en": "Club Atlético de Madrid",
-    "zh": "Club Atlético de Madrid"
+    "zh": "马德里竞技俱乐部"
    },
    "away": {
     "en": "Real Betis Balompié",
-    "zh": "Real Betis Balompié"
+    "zh": "皇家贝蒂斯"
    },
    "kickoff": "2026-12-06T20:00:00Z"
   },
@@ -5961,11 +5961,11 @@
    },
    "home": {
     "en": "Club Atlético de Madrid",
-    "zh": "Club Atlético de Madrid"
+    "zh": "马德里竞技俱乐部"
    },
    "away": {
     "en": "Real Betis Balompié - More Markets",
-    "zh": "Real Betis Balompié - More Markets"
+    "zh": "皇家贝蒂斯 - 更多投注盘口"
    },
    "kickoff": "2026-12-06T20:00:00Z"
   },
@@ -5978,11 +5978,11 @@
    },
    "home": {
     "en": "Club Atlético de Madrid",
-    "zh": "Club Atlético de Madrid"
+    "zh": "马德里竞技俱乐部"
    },
    "away": {
     "en": "Real Betis Balompié - Total Corners",
-    "zh": "Real Betis Balompié - Total Corners"
+    "zh": "皇家贝蒂斯 - 角球总数"
    },
    "kickoff": "2026-12-06T20:00:00Z"
   },
@@ -5995,11 +5995,11 @@
    },
    "home": {
     "en": "Club Atlético de Madrid",
-    "zh": "Club Atlético de Madrid"
+    "zh": "马德里竞技俱乐部"
    },
    "away": {
     "en": "Real Betis Balompié - Halftime Result",
-    "zh": "Real Betis Balompié - Halftime Result"
+    "zh": "皇家贝蒂斯 - 半场结果"
    },
    "kickoff": "2026-12-06T20:00:00Z"
   },
@@ -6012,11 +6012,11 @@
    },
    "home": {
     "en": "Club Atlético de Madrid",
-    "zh": "Club Atlético de Madrid"
+    "zh": "马德里竞技俱乐部"
    },
    "away": {
     "en": "Real Betis Balompié - Exact Score",
-    "zh": "Real Betis Balompié - Exact Score"
+    "zh": "皇家贝蒂斯 - সঠিক স্কোর"
    },
    "kickoff": "2026-12-06T20:00:00Z"
   },
@@ -6029,11 +6029,11 @@
    },
    "home": {
     "en": "Club Atlético de Madrid",
-    "zh": "Club Atlético de Madrid"
+    "zh": "马德里竞技俱乐部"
    },
    "away": {
     "en": "Real Betis Balompié - First Team to Score",
-    "zh": "Real Betis Balompié - First Team to Score"
+    "zh": "皇家贝蒂斯 - 先得分的球队"
    },
    "kickoff": "2026-12-06T20:00:00Z"
   },
@@ -6203,7 +6203,7 @@
    },
    "away": {
     "en": "Málaga CF",
-    "zh": "Málaga CF"
+    "zh": "马拉加足球俱乐部"
    },
    "kickoff": "2026-12-07T20:00:00Z"
   },
@@ -6220,7 +6220,7 @@
    },
    "away": {
     "en": "Málaga CF - More Markets",
-    "zh": "Málaga CF - More Markets"
+    "zh": "马拉加足球俱乐部 - 更多盘口"
    },
    "kickoff": "2026-12-07T20:00:00Z"
   },
@@ -6237,7 +6237,7 @@
    },
    "away": {
     "en": "Málaga CF - Total Corners",
-    "zh": "Málaga CF - Total Corners"
+    "zh": "马拉加 - 角球总数"
    },
    "kickoff": "2026-12-07T20:00:00Z"
   },
@@ -6254,7 +6254,7 @@
    },
    "away": {
     "en": "Málaga CF - Halftime Result",
-    "zh": "Málaga CF - Halftime Result"
+    "zh": "马拉加 - 半场赛果"
    },
    "kickoff": "2026-12-07T20:00:00Z"
   },
@@ -6271,7 +6271,7 @@
    },
    "away": {
     "en": "Málaga CF - Exact Score",
-    "zh": "Málaga CF - Exact Score"
+    "zh": "马拉加足球俱乐部 - সঠিক স্কোর"
    },
    "kickoff": "2026-12-07T20:00:00Z"
   },
@@ -6288,7 +6288,7 @@
    },
    "away": {
     "en": "Málaga CF - First Team to Score",
-    "zh": "Málaga CF - First Team to Score"
+    "zh": "马拉加足球俱乐部 - 先得分的球队"
    },
    "kickoff": "2026-12-07T20:00:00Z"
   },
@@ -6675,7 +6675,7 @@
    },
    "home": {
     "en": "FC Bayern München",
-    "zh": "FC Bayern München"
+    "zh": "拜仁慕尼黑"
    },
    "away": {
     "en": "SK Slavia Praha",
@@ -6726,7 +6726,7 @@
    },
    "home": {
     "en": "AS Roma",
-    "zh": "AS Roma"
+    "zh": "罗马"
    },
    "away": {
     "en": "Sporting CP",
@@ -6743,7 +6743,7 @@
    },
    "home": {
     "en": "FC Barcelona",
-    "zh": "FC Barcelona"
+    "zh": "巴塞罗那"
    },
    "away": {
     "en": "Manchester City FC",
@@ -6760,7 +6760,7 @@
    },
    "home": {
     "en": "SSC Napoli",
-    "zh": "SSC Napoli"
+    "zh": "那不勒斯"
    },
    "away": {
     "en": "Club Brugge KV",
@@ -6777,7 +6777,7 @@
    },
    "home": {
     "en": "SSC Napoli",
-    "zh": "SSC Napoli"
+    "zh": "那不勒斯"
    },
    "away": {
     "en": "Club Brugge KV - Total Corners",
@@ -6794,7 +6794,7 @@
    },
    "home": {
     "en": "FC Barcelona",
-    "zh": "FC Barcelona"
+    "zh": "巴塞罗那"
    },
    "away": {
     "en": "Manchester City FC - Total Corners",
