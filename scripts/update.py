@@ -29,19 +29,6 @@ BROWSER_UA = (
     "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 )
 
-FOOTBALL_TAGS = [
-    "football", "soccer",
-    "epl", "premier-league", "la-liga", "serie-a", "bundesliga", "ligue-1",
-    "champions-league", "ucl", "europa-league", "uel", "conference-league",
-    "efl-championship", "championship", "scottish-premiership",
-    "eredivisie", "primeira-liga", "liga-portugal", "super-lig",
-    "mls", "liga-mx", "brasileirao", "libertadores",
-    "argentine-primera-division", "j1-league", "k-league-1",
-    "chinese-super-league", "saudi-pro-league", "belgian-pro-league",
-    "swiss-super-league", "austrian-bundesliga", "danish-superliga",
-    "eliteserien", "allsvenskan", "ekstraklasa",
-]
-
 # tag / series label (normalized) -> canonical English league name
 LEAGUE_ALIASES = {
     "epl": "Premier League",
@@ -101,7 +88,7 @@ EXONYMS = {
 
 TITLE_SPLIT = re.compile(r"\s+(?:vs\.?|v\.?|versus)\s+", re.I)
 MAX_LOOKBACK = timedelta(hours=2)
-MAX_LOOKAHEAD = timedelta(days=12)
+MAX_LOOKAHEAD = timedelta(days=3)
 MAX_MATCHES = 400
 MAX_TRANSLATIONS = 180
 
@@ -151,20 +138,34 @@ def parse_iso(value):
     return moment if moment.tzinfo else moment.replace(tzinfo=timezone.utc)
 
 
-def fetch_events(tag, limit=25, max_pages=8):
-    events, offset = [], 0
+def fetch_window_events(limit=25, max_pages=48):
+    now = datetime.now(timezone.utc)
+    end_min = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+    end_max = (now + MAX_LOOKAHEAD + timedelta(hours=6)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    events, seen, offset = [], set(), 0
     for _ in range(max_pages):
         query = urllib.parse.urlencode(
-            {"tag_slug": tag, "closed": "false", "active": "true", "limit": limit, "offset": offset}
+            {
+                "tag_slug": "soccer",
+                "closed": "false",
+                "active": "true",
+                "limit": limit,
+                "offset": offset,
+                "end_date_min": end_min,
+                "end_date_max": end_max,
+            }
         )
         try:
             page = http_json(f"{GAMMA}/events?{query}")
         except Exception as exc:  # noqa: BLE001
-            print(f"[warn] tag {tag}: {exc}", file=sys.stderr)
+            print(f"[warn] fetch offset {offset}: {exc}", file=sys.stderr)
             break
         if not isinstance(page, list) or not page:
             break
-        events.extend(page)
+        for event in page:
+            if isinstance(event, dict) and event.get("id") not in seen:
+                seen.add(event.get("id"))
+                events.append(event)
         if len(page) < limit:
             break
         offset += limit
@@ -359,11 +360,8 @@ def main():
         if isinstance(events, dict):
             events = events.get("events") or []
     else:
-        events = []
-        for tag in FOOTBALL_TAGS:
-            batch = fetch_events(tag)
-            print(f"[info] {tag}: {len(batch)} events", file=sys.stderr)
-            events.extend(batch)
+        events = fetch_window_events()
+        print(f"[info] fetched {len(events)} soccer events in window", file=sys.stderr)
 
     matches = build_matches(events, online=not args.no_net)
     if not matches:
