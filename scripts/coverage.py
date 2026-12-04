@@ -55,9 +55,12 @@ def main():
     print("candidate tags:", len(candidates))
 
     matches, saturated, tag_counts = set(), [], {}
+    saved = {}
     for tag in sorted(candidates):
         events = pages(tag)
         tag_counts[tag] = len(events)
+        if tag in ("serie-a", "la-liga", "bundesliga", "epl", "italian-serie-a"):
+            saved[tag] = [e.get("title") for e in events[:15]]
         if len(events) >= 200:
             saturated.append(tag)
         for event in events:
@@ -73,6 +76,11 @@ def main():
             print(f"  {tag:34s} {tag_counts[tag]}")
     print("unique matches in window (all tags):", len(matches))
     print("saturated tags:", saturated or "none")
+    print("all candidate tags:", sorted(candidates))
+    for tag, titles in saved.items():
+        print(f"TITLES {tag}:")
+        for t in titles:
+            print("   ", t)
 
     for tag in ("football", "soccer"):
         deep = pages(tag, limit=25, max_pages=40)
