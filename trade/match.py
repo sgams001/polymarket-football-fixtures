@@ -10,6 +10,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import update as fixture_update  # noqa: E402
 from match_ttg4 import PAIR_MIN, TEAM_MIN, TIME_TOL, team_score  # noqa: E402
 
+from . import config  # noqa: E402
 from .polymarket import event_kickoff, goals_markets, over_price, parse_teams  # noqa: E402
 
 CST = timezone(timedelta(hours=8))
@@ -27,33 +28,44 @@ def _kickoff(sig):
     return datetime.strptime(sig["kickoff"], "%Y-%m-%d %H:%M:%S").replace(tzinfo=CST)
 
 
+def find_event(sig, index):
+    """在 (kickoff, event) 索引里找该信号对应的含 goals 市场的事件。"""
+    try:
+        ko = _kickoff(sig)
+    except (KeyError, ValueError, TypeError):
+        return None
+    best = None
+    for eko, event in index:
+        if abs(eko - ko) > TIME_TOL:
+            continue
+        teams = parse_teams(event.get("title"))
+        if not teams:
+            continue
+        goals = goals_markets(event)
+        if not goals:
+            continue
+        home_en, away_en = teams
+        s_home = team_score(sig["home"], {"zh": to_zh(home_en), "en": home_en})
+        s_away = team_score(sig["away"], {"zh": to_zh(away_en), "en": away_en})
+        pair = (s_home + s_away) / 2
+        if pair >= PAIR_MIN and min(s_home, s_away) >= TEAM_MIN and (best is None or pair > best[0]):
+            best = (pair, event, teams, goals)
+    return best
+
+
 def match_signals(signals, events):
     index = [(event_kickoff(event), event) for event in events]
     index = [(ko, event) for ko, event in index if ko]
     matched = []
     for sig in signals:
-        try:
-            ko = _kickoff(sig)
-        except (KeyError, ValueError, TypeError):
-            continue
-        best = None
-        for eko, event in index:
-            if abs(eko - ko) > TIME_TOL:
-                continue
-            teams = parse_teams(event.get("title"))
-            if not teams:
-                continue
-            home_en, away_en = teams
-            s_home = team_score(sig["home"], {"zh": to_zh(home_en), "en": home_en})
-            s_away = team_score(sig["away"], {"zh": to_zh(away_en), "en": away_en})
-            pair = (s_home + s_away) / 2
-            if pair >= PAIR_MIN and min(s_home, s_away) >= TEAM_MIN and (best is None or pair > best[0]):
-                best = (pair, event, teams)
+        best = find_event(sig, index)
         if not best:
             continue
-        pair, event, teams = best
+        pair, event, teams, goals = best
         markets = {}
-        for line, info in goals_markets(event).items():
+        for line, info in goals.items():
+            if config.PRICE_LINES and line not in config.PRICE_LINES:
+                continue
             price, odds, depth = over_price(info["token_id"])
             markets[line] = {**info, "price": price, "odds": odds, "depth": depth}
         if not markets:
