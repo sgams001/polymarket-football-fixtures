@@ -1,0 +1,32 @@
+name: probe
+
+on:
+  workflow_dispatch:
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: probe
+        run: |
+          url="https://gamma-api.polymarket.com/events?tag_slug=epl&closed=false&active=true&limit=1"
+          CHROME="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          for ua in "$CHROME" "python-urllib/3.12" "curl/8.5.0"; do
+            code=$(curl -s -o /tmp/o -w "%{http_code} %{size_download}" -A "$ua" "$url")
+            echo "curl UA=[${ua:0:30}] -> $code"
+          done
+          python3 - <<'EOF'
+          import urllib.request
+          url = "https://gamma-api.polymarket.com/events?tag_slug=epl&closed=false&active=true&limit=1"
+          for ua in [
+              "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+              "pm-football-fixtures/1.0",
+          ]:
+              req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept": "application/json"})
+              try:
+                  with urllib.request.urlopen(req, timeout=25) as r:
+                      body = r.read()
+                  print(f"urllib UA=[{ua[:30]}] -> {r.status} {len(body)}b")
+              except Exception as exc:
+                  print(f"urllib UA=[{ua[:30]}] -> {exc}")
+          EOF
