@@ -1,208 +1,8 @@
 {
- "updatedAt": "2026-12-05T08:39:27Z",
+ "updatedAt": "2026-12-05T16:01:30Z",
  "version": "v1",
- "count": 15,
+ "count": 8,
  "signals": {
-  "2026-12-05T08:40:00Z|Australian A-League|Western Sydney Wanderers FC|Perth Glory FC": {
-   "tier": "core",
-   "rules": [
-    {
-     "tier": "core",
-     "name": "4+ 核心",
-     "odds": {
-      "s4": 4.4,
-      "s5": 5.75,
-      "s6": 8.25,
-      "s7": 8.75
-     }
-    },
-    {
-     "tier": "watch",
-     "name": "4+ 观察",
-     "odds": {
-      "s4": 4.4,
-      "s5": 5.75,
-      "s6": 8.25,
-      "s7": 8.75
-     }
-    }
-   ],
-   "market_p4p": 0.508,
-   "model_p4p": 0.3425,
-   "xg_total": 2.954,
-   "ttg4_match_id": "2026-12-05_周六004",
-   "link": "http://43.139.17.37/ttg4/match/2026-12-05_周六004"
-  },
-  "2026-12-05T12:30:00Z|Premier League|Chelsea FC|Liverpool FC": {
-   "tier": "watch",
-   "rules": [
-    {
-     "tier": "watch",
-     "name": "4+ 观察",
-     "odds": {
-      "s4": 4.3,
-      "s5": 6.6,
-      "s6": 10.5,
-      "s7": 14.0
-     }
-    }
-   ],
-   "market_p4p": 0.439,
-   "model_p4p": 0.6117,
-   "xg_total": 4.238,
-   "ttg4_match_id": "2026-12-05_周六005",
-   "link": "http://43.139.17.37/ttg4/match/2026-12-05_周六005"
-  },
-  "2026-12-05T13:00:00Z|La Liga|Real Racing Club|RC Deportivo A Coruña": {
-   "tier": "watch",
-   "rules": [
-    {
-     "tier": "watch",
-     "name": "4+ 观察",
-     "odds": {
-      "s4": 4.25,
-      "s5": 7.0,
-      "s6": 13.0,
-      "s7": 17.0
-     }
-    }
-   ],
-   "market_p4p": 0.4098,
-   "model_p4p": 0.5664,
-   "xg_total": 3.999,
-   "ttg4_match_id": "2026-12-05_周六006",
-   "link": "http://43.139.17.37/ttg4/match/2026-12-05_周六006"
-  },
-  "2026-12-05T14:00:00Z|Serie A|AC Monza|Como 1907": {
-   "tier": "watch",
-   "rules": [
-    {
-     "tier": "watch",
-     "name": "4+ 观察",
-     "odds": {
-      "s4": 4.5,
-      "s5": 6.6,
-      "s6": 10.5,
-      "s7": 13.0
-     }
-    }
-   ],
-   "market_p4p": 0.4353,
-   "model_p4p": 0.6731,
-   "xg_total": 4.592,
-   "ttg4_match_id": "2026-12-05_周六007",
-   "link": "http://43.139.17.37/ttg4/match/2026-12-05_周六007"
-  },
-  "2026-12-05T14:30:00Z|Bundesliga|RB Leipzig|1. FSV Mainz 05": {
-   "tier": "core",
-   "rules": [
-    {
-     "tier": "core",
-     "name": "4+ 核心",
-     "odds": {
-      "s4": 4.1,
-      "s5": 5.5,
-      "s6": 8.0,
-      "s7": 8.5
-     }
-    },
-    {
-     "tier": "watch",
-     "name": "4+ 观察",
-     "odds": {
-      "s4": 4.1,
-      "s5": 5.5,
-      "s6": 8.0,
-      "s7": 8.5
-     }
-    }
-   ],
-   "market_p4p": 0.5332,
-   "model_p4p": 0.6612,
-   "xg_total": 4.521,
-   "ttg4_match_id": "2026-12-05_周六008",
-   "link": "http://43.139.17.37/ttg4/match/2026-12-05_周六008"
-  },
-  "2026-12-05T14:30:00Z|Bundesliga|FC Augsburg|1. FC Köln": {
-   "tier": "strict",
-   "rules": [
-    {
-     "tier": "strict",
-     "name": "4+ 强信号",
-     "odds": {
-      "s4": 4.0,
-      "s5": 6.55,
-      "s6": 10.0,
-      "s7": 12.0
-     }
-    },
-    {
-     "tier": "core",
-     "name": "4+ 核心",
-     "odds": {
-      "s4": 4.0,
-      "s5": 6.55,
-      "s6": 10.0,
-      "s7": 12.0
-     }
-    },
-    {
-     "tier": "watch",
-     "name": "4+ 观察",
-     "odds": {
-      "s4": 4.0,
-      "s5": 6.55,
-      "s6": 10.0,
-      "s7": 12.0
-     }
-    }
-   ],
-   "market_p4p": 0.4672,
-   "model_p4p": 0.5251,
-   "xg_total": 3.793,
-   "ttg4_match_id": "2026-12-05_周六009",
-   "link": "http://43.139.17.37/ttg4/match/2026-12-05_周六009"
-  },
-  "2026-12-05T14:30:00Z|Bundesliga|SC Freiburg|TSG 1899 Hoffenheim": {
-   "tier": "watch",
-   "rules": [
-    {
-     "tier": "watch",
-     "name": "4+ 观察",
-     "odds": {
-      "s4": 4.0,
-      "s5": 6.6,
-      "s6": 12.0,
-      "s7": 14.0
-     }
-    }
-   ],
-   "market_p4p": 0.4433,
-   "model_p4p": 0.4132,
-   "xg_total": 3.271,
-   "ttg4_match_id": "2026-12-05_周六011",
-   "link": "http://43.139.17.37/ttg4/match/2026-12-05_周六011"
-  },
-  "2026-12-05T15:00:00Z|Premier League|Aston Villa FC|Crystal Palace FC": {
-   "tier": "watch",
-   "rules": [
-    {
-     "tier": "watch",
-     "name": "4+ 观察",
-     "odds": {
-      "s4": 4.4,
-      "s5": 7.0,
-      "s6": 11.5,
-      "s7": 16.0
-     }
-    }
-   ],
-   "market_p4p": 0.4143,
-   "model_p4p": 0.5675,
-   "xg_total": 4.005,
-   "ttg4_match_id": "2026-12-05_周六015",
-   "link": "http://43.139.17.37/ttg4/match/2026-12-05_周六015"
-  },
   "2026-12-05T17:00:00Z|Serie A|Frosinone Calcio|FC Internazionale Milano": {
    "tier": "core",
    "rules": [
@@ -210,24 +10,24 @@
      "tier": "core",
      "name": "4+ 核心",
      "odds": {
-      "s4": 4.2,
+      "s4": 3.95,
       "s5": 5.2,
-      "s6": 7.3,
-      "s7": 6.8
+      "s6": 7.6,
+      "s7": 7.1
      }
     },
     {
      "tier": "watch",
      "name": "4+ 观察",
      "odds": {
-      "s4": 4.2,
+      "s4": 3.95,
       "s5": 5.2,
-      "s6": 7.3,
-      "s7": 6.8
+      "s6": 7.6,
+      "s7": 7.1
      }
     }
    ],
-   "market_p4p": 0.5696,
+   "market_p4p": 0.5721,
    "model_p4p": 0.7258,
    "xg_total": 4.936,
    "ttg4_match_id": "2026-12-05_周六017",
@@ -240,38 +40,78 @@
      "tier": "strict",
      "name": "4+ 强信号",
      "odds": {
-      "s4": 4.0,
-      "s5": 6.7,
-      "s6": 10.0,
-      "s7": 12.0
+      "s4": 4.1,
+      "s5": 6.5,
+      "s6": 9.5,
+      "s7": 10.5
      }
     },
     {
      "tier": "core",
      "name": "4+ 核心",
      "odds": {
-      "s4": 4.0,
-      "s5": 6.7,
-      "s6": 10.0,
-      "s7": 12.0
+      "s4": 4.1,
+      "s5": 6.5,
+      "s6": 9.5,
+      "s7": 10.5
      }
     },
     {
      "tier": "watch",
      "name": "4+ 观察",
      "odds": {
-      "s4": 4.0,
-      "s5": 6.7,
-      "s6": 10.0,
-      "s7": 12.0
+      "s4": 4.1,
+      "s5": 6.5,
+      "s6": 9.5,
+      "s7": 10.5
      }
     }
    ],
-   "market_p4p": 0.4648,
+   "market_p4p": 0.4768,
    "model_p4p": 0.4339,
    "xg_total": 3.365,
    "ttg4_match_id": "2026-12-05_周六018",
    "link": "http://43.139.17.37/ttg4/match/2026-12-05_周六018"
+  },
+  "2026-12-05T19:00:00Z|Eredivisie|AZ|PSV": {
+   "tier": "strict",
+   "rules": [
+    {
+     "tier": "strict",
+     "name": "4+ 强信号",
+     "odds": {
+      "s4": 3.9,
+      "s5": 5.5,
+      "s6": 9.0,
+      "s7": 9.0
+     }
+    },
+    {
+     "tier": "core",
+     "name": "4+ 核心",
+     "odds": {
+      "s4": 3.9,
+      "s5": 5.5,
+      "s6": 9.0,
+      "s7": 9.0
+     }
+    },
+    {
+     "tier": "watch",
+     "name": "4+ 观察",
+     "odds": {
+      "s4": 3.9,
+      "s5": 5.5,
+      "s6": 9.0,
+      "s7": 9.0
+     }
+    }
+   ],
+   "market_p4p": 0.5266,
+   "model_p4p": 0.4692,
+   "xg_total": 3.527,
+   "ttg4_match_id": "2026-12-05_周六020",
+   "link": "http://43.139.17.37/ttg4/match/2026-12-05_周六020"
   },
   "2026-12-05T19:45:00Z|Ligue 1|Paris FC|Le Mans FC": {
    "tier": "watch",

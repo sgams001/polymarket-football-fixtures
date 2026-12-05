@@ -95,7 +95,10 @@
   "J3 League": "日本足球丙级联赛",
   "Serbian SuperLiga": "塞尔维亚足球超级联赛",
   "AFC Champions League Elite": "亚足联冠军精英联赛",
-  "Primera División (Venezuela)": "委内瑞拉足球超级联赛"
+  "Primera División (Venezuela)": "委内瑞拉足球超级联赛",
+  "Superliga (Uzbekistan)": "乌兹别克斯坦足球超级联赛",
+  "Indonesia Liga 2": "印尼乙组足球联赛",
+  "egypt premier league": "埃及足球甲级联赛"
  },
  "teams": {
   "Arsenal": "阿森纳",
@@ -1221,6 +1224,20 @@
   "Kamatamare Sanuki": "赞岐釜玉海",
   "Fukushima United FC": "福岛联",
   "Ehime FC": "爱媛",
-  "FC Ryukyu": "琉球"
+  "FC Ryukyu": "琉球",
+  "FK Termez Surkhon": "苏尔汉河州特尔梅兹",
+  "FK Kokand 1912": "可汗德 1912",
+  "PSMS Medan": "PSMS 棉兰",
+  "FC Adhyaksa Bekasi": "贝加西阿迪亚克萨",
+  "Semen Padang FC": "巴东塞曼",
+  "Persikad Depok": "德波佩尔西卡德",
+  "Deltras FC": "德尔特拉",
+  "Persipura Jayapura": "查亚普拉佩西普拉",
+  "Amarante FC": "阿马兰特",
+  "Al Nassr Club": "利雅得胜利",
+  "Tala'ea El Gaish SC": "陆军先锋体育俱乐部",
+  "Wadi Degla SC": "瓦迪德格拉体育俱乐部",
+  "National Bank of Egypt Club": "埃及国民银行俱乐部",
+  "El Gouna SC": "国民体育俱乐部 (埃及)"
  }
 }
