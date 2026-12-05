@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-05T00:24:22Z",
+ "updatedAt": "2026-12-05T04:01:22Z",
  "version": "v1",
- "count": 14,
+ "count": 16,
  "signals": {
   "2026-12-05T08:40:00Z|Australian A-League|Western Sydney Wanderers FC|Perth Glory FC": {
    "tier": "core",
@@ -11,9 +11,9 @@
      "name": "4+ 核心",
      "odds": {
       "s4": 4.2,
-      "s5": 6.0,
-      "s6": 9.25,
-      "s7": 10.0
+      "s5": 5.8,
+      "s6": 9.0,
+      "s7": 9.5
      }
     },
     {
@@ -21,17 +21,37 @@
      "name": "4+ 观察",
      "odds": {
       "s4": 4.2,
-      "s5": 6.0,
-      "s6": 9.25,
-      "s7": 10.0
+      "s5": 5.8,
+      "s6": 9.0,
+      "s7": 9.5
      }
     }
    ],
-   "market_p4p": 0.4889,
+   "market_p4p": 0.5003,
    "model_p4p": 0.3425,
    "xg_total": 2.954,
    "ttg4_match_id": "2026-12-05_周六004",
    "link": "http://43.139.17.37/ttg4/match/2026-12-05_周六004"
+  },
+  "2026-12-05T12:30:00Z|Premier League|Chelsea FC|Liverpool FC": {
+   "tier": "watch",
+   "rules": [
+    {
+     "tier": "watch",
+     "name": "4+ 观察",
+     "odds": {
+      "s4": 4.3,
+      "s5": 6.5,
+      "s6": 10.5,
+      "s7": 14.0
+     }
+    }
+   ],
+   "market_p4p": 0.4415,
+   "model_p4p": 0.6117,
+   "xg_total": 4.238,
+   "ttg4_match_id": "2026-12-05_周六005",
+   "link": "http://43.139.17.37/ttg4/match/2026-12-05_周六005"
   },
   "2026-12-05T13:00:00Z|La Liga|Real Racing Club|RC Deportivo A Coruña": {
    "tier": "watch",
@@ -81,9 +101,9 @@
      "name": "4+ 核心",
      "odds": {
       "s4": 4.0,
-      "s5": 5.3,
-      "s6": 8.0,
-      "s7": 8.0
+      "s5": 5.25,
+      "s6": 7.75,
+      "s7": 7.75
      }
     },
     {
@@ -91,13 +111,13 @@
      "name": "4+ 观察",
      "odds": {
       "s4": 4.0,
-      "s5": 5.3,
-      "s6": 8.0,
-      "s7": 8.0
+      "s5": 5.25,
+      "s6": 7.75,
+      "s7": 7.75
      }
     }
    ],
-   "market_p4p": 0.5492,
+   "market_p4p": 0.5567,
    "model_p4p": 0.6612,
    "xg_total": 4.521,
    "ttg4_match_id": "2026-12-05_周六008",
@@ -162,6 +182,26 @@
    "xg_total": 3.271,
    "ttg4_match_id": "2026-12-05_周六011",
    "link": "http://43.139.17.37/ttg4/match/2026-12-05_周六011"
+  },
+  "2026-12-05T15:00:00Z|Premier League|Aston Villa FC|Crystal Palace FC": {
+   "tier": "watch",
+   "rules": [
+    {
+     "tier": "watch",
+     "name": "4+ 观察",
+     "odds": {
+      "s4": 4.5,
+      "s5": 7.0,
+      "s6": 11.0,
+      "s7": 15.0
+     }
+    }
+   ],
+   "market_p4p": 0.4171,
+   "model_p4p": 0.5675,
+   "xg_total": 4.005,
+   "ttg4_match_id": "2026-12-05_周六015",
+   "link": "http://43.139.17.37/ttg4/match/2026-12-05_周六015"
   },
   "2026-12-05T17:00:00Z|Serie A|Frosinone Calcio|FC Internazionale Milano": {
    "tier": "core",
