@@ -1,143 +1,7 @@
 {
- "updatedAt": "2026-12-07T14:28:26Z",
- "count": 146,
+ "updatedAt": "2026-12-07T16:01:12Z",
+ "count": 142,
  "matches": [
-  {
-   "id": "1501043",
-   "slug": "rou1-sep-cor-2026-12-07",
-   "league": {
-    "en": "Romania SuperLiga",
-    "zh": "罗马尼亚足球甲级联赛"
-   },
-   "home": {
-    "en": "Sepsi OSK",
-    "zh": "塞普西"
-   },
-   "away": {
-    "en": "FC Corvinul 1921 Hunedoara",
-    "zh": "胡内多阿拉科尔维努尔 1921"
-   },
-   "kickoff": "2026-12-07T15:00:00Z"
-  },
-  {
-   "id": "1517035",
-   "slug": "aze1-saf-neb-2026-12-07",
-   "league": {
-    "en": "Azerbaijan Premier League",
-    "zh": "阿塞拜疆足球超级联赛"
-   },
-   "home": {
-    "en": "Safa",
-    "zh": "萨法体育俱乐部"
-   },
-   "away": {
-    "en": "Neftchi Baku PFC",
-    "zh": "巴库石油工人"
-   },
-   "kickoff": "2026-12-07T15:00:00Z"
-  },
-  {
-   "id": "1518280",
-   "slug": "es3-mer-zam-2026-12-07",
-   "league": {
-    "en": "Primera Federación",
-    "zh": "西班牙皇家足协甲级联赛"
-   },
-   "home": {
-    "en": "Merida AD",
-    "zh": "梅里达 AD"
-   },
-   "away": {
-    "en": "Zamora CF",
-    "zh": "萨莫拉"
-   },
-   "kickoff": "2026-12-07T15:00:00Z"
-  },
-  {
-   "id": "1501075",
-   "slug": "es2-bur-cad-2026-12-07",
-   "league": {
-    "en": "La Liga 2",
-    "zh": "西班牙足球乙级联赛"
-   },
-   "home": {
-    "en": "Burgos CF",
-    "zh": "布尔戈斯"
-   },
-   "away": {
-    "en": "Cádiz CF",
-    "zh": "加的斯"
-   },
-   "kickoff": "2026-12-07T15:15:00Z"
-  },
-  {
-   "id": "1500572",
-   "slug": "srb-obe-cuk-2026-12-07",
-   "league": {
-    "en": "Serbian SuperLiga",
-    "zh": "塞尔维亚足球超级联赛"
-   },
-   "home": {
-    "en": "OFK Beograd",
-    "zh": "OFK贝尔格莱德"
-   },
-   "away": {
-    "en": "FK Cukaricki Belgrade",
-    "zh": "楚卡瑞奇基"
-   },
-   "kickoff": "2026-12-07T16:00:00Z"
-  },
-  {
-   "id": "1501416",
-   "slug": "bul-lud-cmv-2026-12-07",
-   "league": {
-    "en": "Bulgaria Parva Liga",
-    "zh": "保甲"
-   },
-   "home": {
-    "en": "PFC Ludogorets 1945 Razgrad",
-    "zh": "拉兹格勒卢多戈雷茨"
-   },
-   "away": {
-    "en": "PFC Cherno More Varna",
-    "zh": "切尔诺莫雷"
-   },
-   "kickoff": "2026-12-07T16:00:00Z"
-  },
-  {
-   "id": "1507074",
-   "slug": "acle-alw-itj-2026-12-07",
-   "league": {
-    "en": "AFC Champions League Elite",
-    "zh": "亚足联冠军精英联赛"
-   },
-   "home": {
-    "en": "Al Wasl FC",
-    "zh": "迪拜祈祷"
-   },
-   "away": {
-    "en": "Al-Ittihad Club",
-    "zh": "伊蒂哈德"
-   },
-   "kickoff": "2026-12-07T16:00:00Z"
-  },
-  {
-   "id": "1507505",
-   "slug": "acle-qad-shm-2026-12-07",
-   "league": {
-    "en": "AFC Champions League Elite",
-    "zh": "亚足联冠军精英联赛"
-   },
-   "home": {
-    "en": "Al Qadsiah",
-    "zh": "胡拜尔库迪西亚"
-   },
-   "away": {
-    "en": "Al-Shamal",
-    "zh": "撒马尔自治市"
-   },
-   "kickoff": "2026-12-07T16:00:00Z"
-  },
   {
    "id": "1484862",
    "slug": "gre1-pa-atr-2026-12-07",
@@ -2483,6 +2347,74 @@
     "zh": "丘吉尔兄弟体育俱乐部"
    },
    "kickoff": "2026-12-10T14:00:00Z"
+  },
+  {
+   "id": "1517534",
+   "slug": "spl-fai-kha-2026-12-10",
+   "league": {
+    "en": "Saudi Professional League",
+    "zh": "沙特联"
+   },
+   "home": {
+    "en": "Al Faisaly Saudi Club",
+    "zh": "费萨里"
+   },
+   "away": {
+    "en": "Al Khaleej Saudi Club",
+    "zh": "赛哈特海湾"
+   },
+   "kickoff": "2026-12-10T14:45:00Z"
+  },
+  {
+   "id": "1517516",
+   "slug": "egy1-pet-pyf-2026-12-10",
+   "league": {
+    "en": "egypt premier league",
+    "zh": "埃及足球甲级联赛"
+   },
+   "home": {
+    "en": "Montakhab Suez Petrojet",
+    "zh": "蒙塔卡布·苏伊士·佩特罗杰特"
+   },
+   "away": {
+    "en": "Pyramids FC",
+    "zh": "金字塔"
+   },
+   "kickoff": "2026-12-10T15:00:00Z"
+  },
+  {
+   "id": "1517517",
+   "slug": "egy1-apc-zef-2026-12-10",
+   "league": {
+    "en": "egypt premier league",
+    "zh": "埃及足球甲级联赛"
+   },
+   "home": {
+    "en": "Asyut Petroleum SC",
+    "zh": "艾斯尤特石油"
+   },
+   "away": {
+    "en": "ZED FC",
+    "zh": "ZED"
+   },
+   "kickoff": "2026-12-10T15:00:00Z"
+  },
+  {
+   "id": "1484616",
+   "slug": "col-kai-ucr-2026-12-10",
+   "league": {
+    "en": "Europa Conference League",
+    "zh": "欧足联协会联赛"
+   },
+   "home": {
+    "en": "Qairat FK",
+    "zh": "凯拉特"
+   },
+   "away": {
+    "en": "Universitatea Craiova CS",
+    "zh": "克拉约瓦大学体育俱乐部"
+   },
+   "kickoff": "2026-12-10T15:30:00Z"
   }
  ]
 }

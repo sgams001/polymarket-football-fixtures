@@ -102,7 +102,8 @@
   "Taiwan Football Premier League": "台湾企业足球甲级联赛",
   "National League South": "英格兰全国联赛南",
   "National League North": "英格兰全国联赛北",
-  "Liga Promerica": "哥斯达黎加足球甲级联赛"
+  "Liga Promerica": "哥斯达黎加足球甲级联赛",
+  "Europa Conference League": "欧足联协会联赛"
  },
  "teams": {
   "Arsenal": "阿森纳",
@@ -1353,6 +1354,10 @@
   "Worksop Town": "沃索普镇",
   "Darlington FC": "达灵顿",
   "CSD Municipal": "市政体育俱乐部",
-  "SC Delhi": "德里南区"
+  "SC Delhi": "德里南区",
+  "Qairat FK": "凯拉特",
+  "Montakhab Suez Petrojet": "蒙塔卡布·苏伊士·佩特罗杰特",
+  "Asyut Petroleum SC": "艾斯尤特石油",
+  "ZED FC": "ZED"
  }
 }
