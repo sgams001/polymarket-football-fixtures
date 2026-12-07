@@ -1,211 +1,7 @@
 {
- "updatedAt": "2026-12-07T04:01:05Z",
- "count": 142,
+ "updatedAt": "2026-12-07T14:28:26Z",
+ "count": 146,
  "matches": [
-  {
-   "id": "1516394",
-   "slug": "idn2-ran-bar-2026-12-07",
-   "league": {
-    "en": "Indonesia Liga 2",
-    "zh": "印尼乙组足球联赛"
-   },
-   "home": {
-    "en": "Rans Nusantara",
-    "zh": "Rans Nusantara"
-   },
-   "away": {
-    "en": "Barito Putera",
-    "zh": "Barito Putera"
-   },
-   "kickoff": "2026-12-07T08:30:00Z"
-  },
-  {
-   "id": "1519329",
-   "slug": "idn2-pk-sum-2026-12-07",
-   "league": {
-    "en": "Indonesia Liga 2",
-    "zh": "印尼乙组足球联赛"
-   },
-   "home": {
-    "en": "Persiku Kudus",
-    "zh": "古都斯珀西库"
-   },
-   "away": {
-    "en": "Sumsel United",
-    "zh": "南苏门答腊联队"
-   },
-   "kickoff": "2026-12-07T08:30:00Z"
-  },
-  {
-   "id": "1514557",
-   "slug": "aze1-pfk-qar-2026-12-07",
-   "league": {
-    "en": "Azerbaijan Premier League",
-    "zh": "阿塞拜疆足球超级联赛"
-   },
-   "home": {
-    "en": "Araz Nakhchivan PFK",
-    "zh": "纳希切万阿拉兹"
-   },
-   "away": {
-    "en": "Qarabag FK",
-    "zh": "卡拉巴赫"
-   },
-   "kickoff": "2026-12-07T10:30:00Z"
-  },
-  {
-   "id": "1452304",
-   "slug": "ukr1-zor-kud-2026-12-07",
-   "league": {
-    "en": "Ukraine Premier Liha",
-    "zh": "乌超"
-   },
-   "home": {
-    "en": "FK Zorya Luhansk",
-    "zh": "卢甘斯克索尔亚"
-   },
-   "away": {
-    "en": "FK Kudrivka",
-    "zh": "库德里夫卡"
-   },
-   "kickoff": "2026-12-07T11:00:00Z"
-  },
-  {
-   "id": "1452305",
-   "slug": "ukr1-ver-liv-2026-12-07",
-   "league": {
-    "en": "Ukraine Premier Liha",
-    "zh": "乌超"
-   },
-   "home": {
-    "en": "RNK Veres Rivne",
-    "zh": "罗夫诺维列斯"
-   },
-   "away": {
-    "en": "FK Livyi Bereh",
-    "zh": "左岸"
-   },
-   "kickoff": "2026-12-07T11:00:00Z"
-  },
-  {
-   "id": "1516959",
-   "slug": "es3-atm-maj-2026-12-07",
-   "league": {
-    "en": "Primera Federación",
-    "zh": "西班牙皇家足协甲级联赛"
-   },
-   "home": {
-    "en": "Atletico Madrid B",
-    "zh": "马德里竞技俱乐部B队"
-   },
-   "away": {
-    "en": "CF Rayo Majadahonda",
-    "zh": "马哈达翁达闪电"
-   },
-   "kickoff": "2026-12-07T11:00:00Z"
-  },
-  {
-   "id": "1499944",
-   "slug": "srb-rdn-imt-2026-12-07",
-   "league": {
-    "en": "Serbian SuperLiga",
-    "zh": "塞尔维亚足球超级联赛"
-   },
-   "home": {
-    "en": "FK Radnicki Nis",
-    "zh": "尼什工人"
-   },
-   "away": {
-    "en": "FK IMT Novi Beograd",
-    "zh": "贝尔格莱德新城 IMT"
-   },
-   "kickoff": "2026-12-07T12:00:00Z"
-  },
-  {
-   "id": "1516960",
-   "slug": "tha1-pra-pau-2026-12-07",
-   "league": {
-    "en": "Thai League 1",
-    "zh": "泰国足球甲级联赛"
-   },
-   "home": {
-    "en": "Prachuap FC",
-    "zh": "春武里府"
-   },
-   "away": {
-    "en": "BG Pathum United",
-    "zh": "BG巴吞联"
-   },
-   "kickoff": "2026-12-07T12:00:00Z"
-  },
-  {
-   "id": "1138931",
-   "slug": "spl-abh-kho-2026-10-19",
-   "league": {
-    "en": "Saudi Professional League",
-    "zh": "沙特联"
-   },
-   "home": {
-    "en": "Abha Saudi Club",
-    "zh": "艾卜哈"
-   },
-   "away": {
-    "en": "Al Kholood Saudi Club",
-    "zh": "拉斯永恒"
-   },
-   "kickoff": "2026-12-07T13:40:00Z"
-  },
-  {
-   "id": "1506139",
-   "slug": "acle-pak-tra-2026-12-07",
-   "league": {
-    "en": "AFC Champions League Elite",
-    "zh": "亚足联冠军精英联赛"
-   },
-   "home": {
-    "en": "Pakhtakor",
-    "zh": "塔什干棉农"
-   },
-   "away": {
-    "en": "Tractor Tabriz",
-    "zh": "大不里士拖拉机"
-   },
-   "kickoff": "2026-12-07T13:45:00Z"
-  },
-  {
-   "id": "1484705",
-   "slug": "tur2-igd-siv-2026-12-07",
-   "league": {
-    "en": "Turkey 1. Lig",
-    "zh": "土甲"
-   },
-   "home": {
-    "en": "Igdir FK",
-    "zh": "伊格迪尔"
-   },
-   "away": {
-    "en": "Sivasspor",
-    "zh": "锡瓦斯体育俱乐部"
-   },
-   "kickoff": "2026-12-07T14:00:00Z"
-  },
-  {
-   "id": "1484706",
-   "slug": "tur2-mar-sar-2026-12-07",
-   "league": {
-    "en": "Turkey 1. Lig",
-    "zh": "土甲"
-   },
-   "home": {
-    "en": "Mardin 1969 Spor",
-    "zh": "马尔丁 1969 体育俱乐部"
-   },
-   "away": {
-    "en": "Sariyer SK",
-    "zh": "萨里耶尔体育俱乐部"
-   },
-   "kickoff": "2026-12-07T14:00:00Z"
-  },
   {
    "id": "1501043",
    "slug": "rou1-sep-cor-2026-12-07",
@@ -866,6 +662,23 @@
    "away": {
     "en": "Persik Kediri",
     "zh": "佩斯克谏义里"
+   },
+   "kickoff": "2026-12-08T08:30:00Z"
+  },
+  {
+   "id": "1522853",
+   "slug": "idn2-bal-pso-2026-12-08",
+   "league": {
+    "en": "Indonesia Liga 2",
+    "zh": "印尼乙组足球联赛"
+   },
+   "home": {
+    "en": "Persiba Balikpapan",
+    "zh": "纽卡斯尔阿伯丁"
+   },
+   "away": {
+    "en": "Persis Solo",
+    "zh": "Persis Solo"
    },
    "kickoff": "2026-12-08T08:30:00Z"
   },
@@ -1550,6 +1363,159 @@
    "kickoff": "2026-12-08T19:45:00Z"
   },
   {
+   "id": "1521667",
+   "slug": "nln-bed-oxf-2026-12-08",
+   "league": {
+    "en": "National League North",
+    "zh": "英格兰全国联赛北"
+   },
+   "home": {
+    "en": "Bedford Town Football Club",
+    "zh": "贝德福德镇"
+   },
+   "away": {
+    "en": "Oxford City",
+    "zh": "牛津城"
+   },
+   "kickoff": "2026-12-08T19:45:00Z"
+  },
+  {
+   "id": "1521668",
+   "slug": "nln-spe-mfc-2026-12-08",
+   "league": {
+    "en": "National League North",
+    "zh": "英格兰全国联赛北"
+   },
+   "home": {
+    "en": "Spennymoor Town FC",
+    "zh": "斯彭尼莫尔镇"
+   },
+   "away": {
+    "en": "Morecambe FC",
+    "zh": "莫克姆"
+   },
+   "kickoff": "2026-12-08T19:45:00Z"
+  },
+  {
+   "id": "1521836",
+   "slug": "nln-bra-tel-2026-12-08",
+   "league": {
+    "en": "National League North",
+    "zh": "英格兰全国联赛北"
+   },
+   "home": {
+    "en": "Brackley Town FC",
+    "zh": "巴克利镇"
+   },
+   "away": {
+    "en": "AFC Telford United",
+    "zh": "AFC特尔福德联"
+   },
+   "kickoff": "2026-12-08T19:45:00Z"
+  },
+  {
+   "id": "1521837",
+   "slug": "nln-har-kin-2026-12-08",
+   "league": {
+    "en": "National League North",
+    "zh": "英格兰全国联赛北"
+   },
+   "home": {
+    "en": "Harborough Town FC",
+    "zh": "哈伯勒镇"
+   },
+   "away": {
+    "en": "King's Lynn Town",
+    "zh": "金斯林"
+   },
+   "kickoff": "2026-12-08T19:45:00Z"
+  },
+  {
+   "id": "1521838",
+   "slug": "nln-hed-mer-2026-12-08",
+   "league": {
+    "en": "National League North",
+    "zh": "英格兰全国联赛北"
+   },
+   "home": {
+    "en": "Hednesford Town",
+    "zh": "赫德尼斯福德镇"
+   },
+   "away": {
+    "en": "Merthyr Town",
+    "zh": "梅瑟蒂镇"
+   },
+   "kickoff": "2026-12-08T19:45:00Z"
+  },
+  {
+   "id": "1521839",
+   "slug": "nln-mac-mar-2026-12-08",
+   "league": {
+    "en": "National League North",
+    "zh": "英格兰全国联赛北"
+   },
+   "home": {
+    "en": "Macclesfield FC",
+    "zh": "麥克爾斯菲爾德"
+   },
+   "away": {
+    "en": "Marine FC",
+    "zh": "海运联"
+   },
+   "kickoff": "2026-12-08T19:45:00Z"
+  },
+  {
+   "id": "1521840",
+   "slug": "nln-spa-rad-2026-12-08",
+   "league": {
+    "en": "National League North",
+    "zh": "英格兰全国联赛北"
+   },
+   "home": {
+    "en": "Spalding United",
+    "zh": "斯帕尔丁联"
+   },
+   "away": {
+    "en": "Radcliffe FC",
+    "zh": "拉德克利夫"
+   },
+   "kickoff": "2026-12-08T19:45:00Z"
+  },
+  {
+   "id": "1521841",
+   "slug": "nln-wor-dar-2026-12-08",
+   "league": {
+    "en": "National League North",
+    "zh": "英格兰全国联赛北"
+   },
+   "home": {
+    "en": "Worksop Town",
+    "zh": "沃索普镇"
+   },
+   "away": {
+    "en": "Darlington FC",
+    "zh": "达灵顿"
+   },
+   "kickoff": "2026-12-08T19:45:00Z"
+  },
+  {
+   "id": "1522813",
+   "slug": "nirl1-lar-dus-2026-12-08",
+   "league": {
+    "en": "NIFL Premiership",
+    "zh": "北爱超"
+   },
+   "home": {
+    "en": "Larne FC",
+    "zh": "拉恩"
+   },
+   "away": {
+    "en": "Dungannon Swifts",
+    "zh": "邓根伦"
+   },
+   "kickoff": "2026-12-08T19:45:00Z"
+  },
+  {
    "id": "1475117",
    "slug": "ucl-mnu-rbl-2026-12-08",
    "league": {
@@ -1701,6 +1667,23 @@
     "zh": "沃特福德"
    },
    "kickoff": "2026-12-08T20:00:00Z"
+  },
+  {
+   "id": "1522893",
+   "slug": "col2-car-env-2026-12-08",
+   "league": {
+    "en": "Primera B (Colombia)",
+    "zh": "哥伦比亚足球乙级联赛"
+   },
+   "home": {
+    "en": "Real Cartagena FC",
+    "zh": "皇家贝蒂斯"
+   },
+   "away": {
+    "en": "Envigado FC",
+    "zh": "恩维加多"
+   },
+   "kickoff": "2026-12-08T22:45:00Z"
   },
   {
    "id": "1510741",
@@ -1871,6 +1854,23 @@
     "zh": "班加罗尔"
    },
    "kickoff": "2026-12-09T14:00:00Z"
+  },
+  {
+   "id": "1522478",
+   "slug": "gtm-mix-mun-2026-12-09",
+   "league": {
+    "en": "Liga Nacional Guatemala",
+    "zh": "危地马拉国家足球联赛"
+   },
+   "home": {
+    "en": "CSD Mixco",
+    "zh": "米斯科社区服务中心"
+   },
+   "away": {
+    "en": "CSD Municipal",
+    "zh": "市政体育俱乐部"
+   },
+   "kickoff": "2026-12-09T17:00:00Z"
   },
   {
    "id": "1479798",
@@ -2415,6 +2415,74 @@
     "zh": "萨普里萨体育俱乐部"
    },
    "kickoff": "2026-12-10T02:00:00Z"
+  },
+  {
+   "id": "1465503",
+   "slug": "isp-ker-hfc-2026-12-10",
+   "league": {
+    "en": "Indian Super League",
+    "zh": "印度超"
+   },
+   "home": {
+    "en": "Kerala Blasters FC",
+    "zh": "喀拉拉邦爆裂者"
+   },
+   "away": {
+    "en": "SC Delhi",
+    "zh": "德里南区"
+   },
+   "kickoff": "2026-12-10T11:30:00Z"
+  },
+  {
+   "id": "1519613",
+   "slug": "idn1-pje-per-2026-12-10",
+   "league": {
+    "en": "Indonesia Liga 1",
+    "zh": "印尼甲"
+   },
+   "home": {
+    "en": "Persijap Jepara",
+    "zh": "杰帕拉队"
+   },
+   "away": {
+    "en": "Persita Tangerang",
+    "zh": "坦格朗佩西塔"
+   },
+   "kickoff": "2026-12-10T12:00:00Z"
+  },
+  {
+   "id": "1517044",
+   "slug": "spl-abh-riy-2026-12-10",
+   "league": {
+    "en": "Saudi Professional League",
+    "zh": "沙特联"
+   },
+   "home": {
+    "en": "Abha Saudi Club",
+    "zh": "艾卜哈"
+   },
+   "away": {
+    "en": "Al Riyadh Saudi Club",
+    "zh": "利雅得新月"
+   },
+   "kickoff": "2026-12-10T12:30:00Z"
+  },
+  {
+   "id": "1465504",
+   "slug": "isp-che-chb-2026-12-10",
+   "league": {
+    "en": "Indian Super League",
+    "zh": "印度超"
+   },
+   "home": {
+    "en": "Chennaiyin FC",
+    "zh": "钦奈安"
+   },
+   "away": {
+    "en": "Churchill Brothers SC",
+    "zh": "丘吉尔兄弟体育俱乐部"
+   },
+   "kickoff": "2026-12-10T14:00:00Z"
   }
  ]
 }
