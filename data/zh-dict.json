@@ -101,7 +101,8 @@
   "egypt premier league": "埃及足球甲级联赛",
   "Taiwan Football Premier League": "台湾企业足球甲级联赛",
   "National League South": "英格兰全国联赛南",
-  "National League North": "英格兰全国联赛北"
+  "National League North": "英格兰全国联赛北",
+  "Liga Promerica": "哥斯达黎加足球甲级联赛"
  },
  "teams": {
   "Arsenal": "阿森纳",
@@ -1331,6 +1332,8 @@
   "AS FAR": "皇家武装部队体育俱乐部",
   "Modern SC": "德累斯顿体育俱乐部",
   "El Qanah SC": "伊斯梅利亚运河俱乐部",
-  "El Masry SC": "马斯里体育俱乐部"
+  "El Masry SC": "马斯里体育俱乐部",
+  "LD Alajuelense": "阿拉胡埃伦斯体育俱乐部",
+  "Deportivo Saprissa": "萨普里萨体育俱乐部"
  }
 }
