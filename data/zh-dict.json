@@ -103,7 +103,10 @@
   "National League South": "英格兰全国联赛南",
   "National League North": "英格兰全国联赛北",
   "Liga Promerica": "哥斯达黎加足球甲级联赛",
-  "Europa Conference League": "欧足联协会联赛"
+  "Europa Conference League": "欧足联协会联赛",
+  "Azerbaijan First Division": "阿塞拜疆足球甲级联赛",
+  "AFC Champions League Two": "亚足联冠军二级联赛",
+  "League One": "英格兰足球甲级联赛"
  },
  "teams": {
   "Arsenal": "阿森纳",
@@ -1358,6 +1361,33 @@
   "Qairat FK": "凯拉特",
   "Montakhab Suez Petrojet": "蒙塔卡布·苏伊士·佩特罗杰特",
   "Asyut Petroleum SC": "艾斯尤特石油",
-  "ZED FC": "ZED"
+  "ZED FC": "ZED",
+  "Baku Sporting": "巴库体育俱乐部",
+  "Zaqatala FK": "扎加塔拉",
+  "Al Hussein Irbid": "艾侯赛恩体育会 (伊比)",
+  "Al-Seeb": "艾锡卜",
+  "Al Shorta SC": "鲁萨法警察体育俱乐部",
+  "Kuopion PS": "库奥皮奥",
+  "PFK CSKA Sofia": "索菲亚列夫斯基",
+  "FK Crvena zvezda": "贝尔格莱德红星",
+  "Rīga FC": "里加",
+  "Panathinaikós AO": "帕纳辛奈科斯",
+  "Inter Club d'Escaldes": "国际埃斯卡尔德斯",
+  "Lincoln Red Imps FC": "林肯红魔",
+  "K. Sint-Truidense VV": "皇家圣特赖登",
+  "KF Egnatia Rrogozhinë": "埃格纳蒂亚",
+  "FK Kauno Žalgiris": "考纳斯扎尔吉里斯",
+  "FK Borac Banja Luka": "巴尼亚卢卡战士",
+  "Mjällby AIF": "米亚尔比体育俱乐部",
+  "Páfos FC": "帕福斯",
+  "KAA Gent": "皇家根特体育俱乐部",
+  "Sheffield Wednesday FC": "谢菲尔德星期三",
+  "Ghazl El Mahalla SC": "加斯马哈拉体育会",
+  "El Ahly SC": "国民体育俱乐部 (埃及)",
+  "Abo Qir Semad SC": "阿布基尔塞马德体育俱乐部",
+  "Smouha SC": "索莫哈競技俱樂部",
+  "Al Diraiyah Saudi Club": "沙特德拉伊耶俱乐部",
+  "Antigua GFC": "安提瓜 GFC",
+  "CS Cartaginés": "卡达真尼斯体育会"
  }
 }
