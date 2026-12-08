@@ -1,194 +1,7 @@
 {
- "updatedAt": "2026-12-08T04:00:55Z",
- "count": 157,
+ "updatedAt": "2026-12-08T15:02:06Z",
+ "count": 153,
  "matches": [
-  {
-   "id": "1505721",
-   "slug": "idn1-mak-pke-2026-12-08",
-   "league": {
-    "en": "Indonesia Liga 1",
-    "zh": "印尼甲"
-   },
-   "home": {
-    "en": "PSM Makassar",
-    "zh": "望加锡"
-   },
-   "away": {
-    "en": "Persik Kediri",
-    "zh": "佩斯克谏义里"
-   },
-   "kickoff": "2026-12-08T08:30:00Z"
-  },
-  {
-   "id": "1522853",
-   "slug": "idn2-bal-pso-2026-12-08",
-   "league": {
-    "en": "Indonesia Liga 2",
-    "zh": "印尼乙组足球联赛"
-   },
-   "home": {
-    "en": "Persiba Balikpapan",
-    "zh": "纽卡斯尔阿伯丁"
-   },
-   "away": {
-    "en": "Persis Solo",
-    "zh": "Persis Solo"
-   },
-   "kickoff": "2026-12-08T08:30:00Z"
-  },
-  {
-   "id": "1526327",
-   "slug": "aze2-bak-zaq-2026-12-08",
-   "league": {
-    "en": "Azerbaijan First Division",
-    "zh": "阿塞拜疆足球甲级联赛"
-   },
-   "home": {
-    "en": "Baku Sporting",
-    "zh": "巴库体育俱乐部"
-   },
-   "away": {
-    "en": "Zaqatala FK",
-    "zh": "扎加塔拉"
-   },
-   "kickoff": "2026-12-08T10:00:00Z"
-  },
-  {
-   "id": "1505702",
-   "slug": "itsb-ben-pad-2026-12-08",
-   "league": {
-    "en": "Serie B",
-    "zh": "意大利足球乙级联赛"
-   },
-   "home": {
-    "en": "Benevento Calcio",
-    "zh": "贝内文托"
-   },
-   "away": {
-    "en": "Calcio Padova",
-    "zh": "帕多瓦"
-   },
-   "kickoff": "2026-12-08T11:30:00Z"
-  },
-  {
-   "id": "1505957",
-   "slug": "idn1-adb-pej-2026-12-08",
-   "league": {
-    "en": "Indonesia Liga 1",
-    "zh": "印尼甲"
-   },
-   "home": {
-    "en": "Isenmulang Kalteng FC",
-    "zh": "中加里曼丹伊斯穆朗"
-   },
-   "away": {
-    "en": "Persija Jakarta",
-    "zh": "佩斯查雅加达"
-   },
-   "kickoff": "2026-12-08T12:00:00Z"
-  },
-  {
-   "id": "1505958",
-   "slug": "idn1-mau-bau-2026-12-08",
-   "league": {
-    "en": "Indonesia Liga 1",
-    "zh": "印尼甲"
-   },
-   "home": {
-    "en": "Madura United",
-    "zh": "马都拉联"
-   },
-   "away": {
-    "en": "Bali United",
-    "zh": "巴厘联"
-   },
-   "kickoff": "2026-12-08T12:00:00Z"
-  },
-  {
-   "id": "1498108",
-   "slug": "pt2-ama-avs-2026-12-08",
-   "league": {
-    "en": "Liga Portugal 2",
-    "zh": "葡乙"
-   },
-   "home": {
-    "en": "Amarante FC",
-    "zh": "阿马兰特"
-   },
-   "away": {
-    "en": "AVS Futebol SAD",
-    "zh": "AVS"
-   },
-   "kickoff": "2026-12-08T14:00:00Z"
-  },
-  {
-   "id": "1506165",
-   "slug": "itsb-car-pis-2026-12-08",
-   "league": {
-    "en": "Serie B",
-    "zh": "意大利足球乙级联赛"
-   },
-   "home": {
-    "en": "Carrarese Calcio",
-    "zh": "卡拉拉"
-   },
-   "away": {
-    "en": "Pisa SC",
-    "zh": "比萨体育俱乐部"
-   },
-   "kickoff": "2026-12-08T14:00:00Z"
-  },
-  {
-   "id": "1506166",
-   "slug": "itsb-vic-man-2026-12-08",
-   "league": {
-    "en": "Serie B",
-    "zh": "意大利足球乙级联赛"
-   },
-   "home": {
-    "en": "L.R. Vicenza",
-    "zh": "维琴察"
-   },
-   "away": {
-    "en": "Mantova 1911",
-    "zh": "曼托瓦1911"
-   },
-   "kickoff": "2026-12-08T14:00:00Z"
-  },
-  {
-   "id": "1506389",
-   "slug": "egy1-teg-wds-2026-12-08",
-   "league": {
-    "en": "egypt premier league",
-    "zh": "埃及足球甲级联赛"
-   },
-   "home": {
-    "en": "Tala'ea El Gaish SC",
-    "zh": "陆军先锋体育俱乐部"
-   },
-   "away": {
-    "en": "Wadi Degla SC",
-    "zh": "瓦迪德格拉体育俱乐部"
-   },
-   "kickoff": "2026-12-08T15:00:00Z"
-  },
-  {
-   "id": "1506390",
-   "slug": "egy1-nbo-egs-2026-12-08",
-   "league": {
-    "en": "egypt premier league",
-    "zh": "埃及足球甲级联赛"
-   },
-   "home": {
-    "en": "National Bank of Egypt Club",
-    "zh": "埃及国民银行俱乐部"
-   },
-   "away": {
-    "en": "El Gouna SC",
-    "zh": "国民体育俱乐部 (埃及)"
-   },
-   "kickoff": "2026-12-08T15:00:00Z"
-  },
   {
    "id": "1506156",
    "slug": "acle-alg-aln-2026-12-08",
@@ -1140,6 +953,23 @@
     "zh": "布卡拉曼加竞技"
    },
    "kickoff": "2026-12-09T01:15:00Z"
+  },
+  {
+   "id": "1528308",
+   "slug": "tpe1-han-tpc-2026-12-09",
+   "league": {
+    "en": "Taiwan Football Premier League",
+    "zh": "台湾企业足球甲级联赛"
+   },
+   "home": {
+    "en": "New Taipei Hang Yuan",
+    "zh": "航源足球队"
+   },
+   "away": {
+    "en": "Taiwan Power Company",
+    "zh": "台湾电力公司"
+   },
+   "kickoff": "2026-12-09T07:00:00Z"
   },
   {
    "id": "1519611",
@@ -2670,6 +2500,108 @@
     "zh": "瓜达拉哈拉体育俱乐部"
    },
    "kickoff": "2026-12-11T02:00:00Z"
+  },
+  {
+   "id": "1470040",
+   "slug": "aus-ade-mac-2026-12-11",
+   "league": {
+    "en": "Australian A-League",
+    "zh": "澳超"
+   },
+   "home": {
+    "en": "Adelaide United FC",
+    "zh": "阿德莱德联"
+   },
+   "away": {
+    "en": "Macarthur FC",
+    "zh": "麦克阿瑟"
+   },
+   "kickoff": "2026-12-11T08:40:00Z"
+  },
+  {
+   "id": "1505473",
+   "slug": "clf-vla-duk-2026-12-11",
+   "league": {
+    "en": "Club Friendlies",
+    "zh": "按竞技荣誉排列的足球俱乐部列表"
+   },
+   "home": {
+    "en": "FC Sellier & Bellot Vlasim",
+    "zh": "弗拉希姆塞利尔和贝洛特"
+   },
+   "away": {
+    "en": "Dukla Praha",
+    "zh": "布拉格杜克拉"
+   },
+   "kickoff": "2026-12-11T10:00:00Z"
+  },
+  {
+   "id": "1470042",
+   "slug": "aus-per-mct-2026-12-11",
+   "league": {
+    "en": "Australian A-League",
+    "zh": "澳超"
+   },
+   "home": {
+    "en": "Perth Glory FC",
+    "zh": "珀斯光荣"
+   },
+   "away": {
+    "en": "Melbourne City FC",
+    "zh": "墨尔本城"
+   },
+   "kickoff": "2026-12-11T10:45:00Z"
+  },
+  {
+   "id": "1522476",
+   "slug": "spl-qad-fat-2026-12-11",
+   "league": {
+    "en": "Saudi Professional League",
+    "zh": "沙特联"
+   },
+   "home": {
+    "en": "Al Qadisiyah Saudi Club",
+    "zh": "胡拜尔库迪西亚"
+   },
+   "away": {
+    "en": "Al Fateh Saudi Club",
+    "zh": "哈萨征服体育俱乐部"
+   },
+   "kickoff": "2026-12-11T11:40:00Z"
+  },
+  {
+   "id": "1505677",
+   "slug": "isr-pet-iti-2026-12-11",
+   "league": {
+    "en": "Israel Premier League",
+    "zh": "以超"
+   },
+   "home": {
+    "en": "Hapoel Petah Tikva FC",
+    "zh": "佩塔提克瓦工人"
+   },
+   "away": {
+    "en": "Ironi Tiberias",
+    "zh": "泰比利亚伊旺尼"
+   },
+   "kickoff": "2026-12-11T12:00:00Z"
+  },
+  {
+   "id": "1523234",
+   "slug": "spl-kho-hil-2026-12-11",
+   "league": {
+    "en": "Saudi Professional League",
+    "zh": "沙特联"
+   },
+   "home": {
+    "en": "Al Kholood Saudi Club",
+    "zh": "拉斯永恒"
+   },
+   "away": {
+    "en": "Al Hilal Saudi Club",
+    "zh": "利雅得新月"
+   },
+   "kickoff": "2026-12-11T14:50:00Z"
   }
  ]
 }
