@@ -1,58 +1,7 @@
 {
- "updatedAt": "2026-12-08T15:02:06Z",
- "count": 153,
+ "updatedAt": "2026-12-08T16:01:06Z",
+ "count": 154,
  "matches": [
-  {
-   "id": "1506156",
-   "slug": "acle-alg-aln-2026-12-08",
-   "league": {
-    "en": "AFC Champions League Elite",
-    "zh": "亚足联冠军精英联赛"
-   },
-   "home": {
-    "en": "Al Gharafa SC",
-    "zh": "加拉法体育俱乐部"
-   },
-   "away": {
-    "en": "Al Nassr Club",
-    "zh": "利雅得胜利"
-   },
-   "kickoff": "2026-12-08T16:00:00Z"
-  },
-  {
-   "id": "1523835",
-   "slug": "acl2-hui-als-2026-12-08",
-   "league": {
-    "en": "AFC Champions League Two",
-    "zh": "亚足联冠军二级联赛"
-   },
-   "home": {
-    "en": "Al Hussein Irbid",
-    "zh": "艾侯赛恩体育会 (伊比)"
-   },
-   "away": {
-    "en": "Al-Seeb",
-    "zh": "艾锡卜"
-   },
-   "kickoff": "2026-12-08T16:00:00Z"
-  },
-  {
-   "id": "1523836",
-   "slug": "acl2-sho-ebe-2026-12-08",
-   "league": {
-    "en": "AFC Champions League Two",
-    "zh": "亚足联冠军二级联赛"
-   },
-   "home": {
-    "en": "Al Shorta SC",
-    "zh": "鲁萨法警察体育俱乐部"
-   },
-   "away": {
-    "en": "East Bengal FC",
-    "zh": "东孟加拉"
-   },
-   "kickoff": "2026-12-08T16:00:00Z"
-  },
   {
    "id": "1506849",
    "slug": "itsb-asc-sta-2026-12-08",
@@ -989,6 +938,23 @@
    "kickoff": "2026-12-09T08:30:00Z"
   },
   {
+   "id": "1528979",
+   "slug": "idn1-are-mal-2026-12-09",
+   "league": {
+    "en": "Indonesia Liga 1",
+    "zh": "印尼甲"
+   },
+   "home": {
+    "en": "Arema FC",
+    "zh": "阿雷马"
+   },
+   "away": {
+    "en": "Java United FC",
+    "zh": "爪哇联队"
+   },
+   "kickoff": "2026-12-09T08:30:00Z"
+  },
+  {
    "id": "1090726",
    "slug": "ukr1-obo-kry-2026-10-10",
    "league": {
@@ -1072,6 +1038,57 @@
     "zh": "马塔普拉"
    },
    "kickoff": "2026-12-09T12:00:00Z"
+  },
+  {
+   "id": "1528980",
+   "slug": "idn1-bpi-gar-2026-12-09",
+   "league": {
+    "en": "Indonesia Liga 1",
+    "zh": "印尼甲"
+   },
+   "home": {
+    "en": "Bhayangkara Presisi Lampung FC",
+    "zh": "巴杨卡拉泗水联"
+   },
+   "away": {
+    "en": "Garuda Yaksa",
+    "zh": "迦楼罗夜叉"
+   },
+   "kickoff": "2026-12-09T12:00:00Z"
+  },
+  {
+   "id": "1529022",
+   "slug": "acl2-ark-jaz-2026-12-09",
+   "league": {
+    "en": "AFC Champions League Two",
+    "zh": "亚足联冠军二级联赛"
+   },
+   "home": {
+    "en": "Arkadag FK",
+    "zh": "阿尔卡达格"
+   },
+   "away": {
+    "en": "Al Jazira (UAE",
+    "zh": "阿布扎比半岛俱乐部"
+   },
+   "kickoff": "2026-12-09T13:45:00Z"
+  },
+  {
+   "id": "1529023",
+   "slug": "acl2-ggs-ams-2026-12-09",
+   "league": {
+    "en": "AFC Champions League Two",
+    "zh": "亚足联冠军二级联赛"
+   },
+   "home": {
+    "en": "Gol Gohar Sirjan FC",
+    "zh": "高尔高赫"
+   },
+   "away": {
+    "en": "Al-Muharraq SC",
+    "zh": "艾慕哈瑞克体育俱乐部"
+   },
+   "kickoff": "2026-12-09T13:45:00Z"
   },
   {
    "id": "1460478",
