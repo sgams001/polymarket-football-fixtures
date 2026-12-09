@@ -106,7 +106,9 @@
   "Europa Conference League": "欧足联协会联赛",
   "Azerbaijan First Division": "阿塞拜疆足球甲级联赛",
   "AFC Champions League Two": "亚足联冠军二级联赛",
-  "League One": "英格兰足球甲级联赛"
+  "League One": "英格兰足球甲级联赛",
+  "Women's Super League": "英格兰女子足球超级联赛",
+  "Belgium Pro League": "比利时职业联赛"
  },
  "teams": {
   "Arsenal": "阿森纳",
@@ -1396,6 +1398,18 @@
   "Arkadag FK": "阿尔卡达格",
   "Al Jazira (UAE": "阿布扎比半岛俱乐部",
   "Gol Gohar Sirjan FC": "高尔高赫",
-  "Al-Muharraq SC": "艾慕哈瑞克体育俱乐部"
+  "Al-Muharraq SC": "艾慕哈瑞克体育俱乐部",
+  "AL-Khaldiya SC": "永恒体育会",
+  "Kuwait SC": "科威特竞技俱乐部",
+  "Al Wahda FC (UAE": "阿布扎比统一",
+  "PFC Nasaf": "纳萨夫",
+  "Al Nahda": "复兴",
+  "Al Faisaly (JOR": "阿尔费萨里体育俱乐部",
+  "Al-Taawoun FC": "布赖代合作",
+  "Kawkab AC": "卡卡布体育俱乐部",
+  "Arsenal WFC": "阿森纳女子",
+  "Charlton Athletic": "查尔顿竞技",
+  "KRC Genk": "皇家亨克体育俱乐部",
+  "Oud-Heverlee Leuven": "旧海弗莱鲁汶"
  }
 }
