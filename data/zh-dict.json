@@ -108,7 +108,8 @@
   "AFC Champions League Two": "亚足联冠军二级联赛",
   "League One": "英格兰足球甲级联赛",
   "Women's Super League": "英格兰女子足球超级联赛",
-  "Belgium Pro League": "比利时职业联赛"
+  "Belgium Pro League": "比利时职业联赛",
+  "ASEAN Club Championship": "东盟球会锦标赛"
  },
  "teams": {
   "Arsenal": "阿森纳",
@@ -1413,6 +1414,17 @@
   "Oud-Heverlee Leuven": "旧海弗莱鲁汶",
   "FK Karvan Yevlakh": "叶夫拉赫卡尔万",
   "Shahdag Qusar FK": "沙赫达格-古萨尔",
-  "Auckland FC": "奥克兰"
+  "Auckland FC": "奥克兰",
+  "Lion City Sailors FC": "狮城水手",
+  "Central Coast Mariners FC": "中央海岸水手",
+  "Brisbane Roar FC": "布里斯班狮吼",
+  "Newcastle United Jets FC": "纽卡斯尔联喷气机",
+  "FC Lahti": "拉赫蒂",
+  "JIPPO Joensuu": "约恩苏JIPPO",
+  "KuPS Akatemia": "库奥皮奥足球俱乐部B队",
+  "Pallo-Iirot": "帕洛-伊罗特",
+  "KaaPo": "皇家根特体育俱乐部",
+  "London City Lionesses": "伦敦城雌狮",
+  "Al Taawoun Saudi Club": "布赖代合作"
  }
 }
