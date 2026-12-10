@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-10T04:01:25Z",
- "count": 288,
+ "updatedAt": "2026-12-10T04:52:40Z",
+ "count": 275,
  "matches": [
   {
    "id": "1465503",
@@ -2910,40 +2910,6 @@
    "kickoff": "2026-12-12T14:00:00Z"
   },
   {
-   "id": "1528725",
-   "slug": "cze1-fmb-fkp-2026-12-12",
-   "league": {
-    "en": "Czechia Chance Liga",
-    "zh": "捷甲"
-   },
-   "home": {
-    "en": "FK Mladá Boleslav",
-    "zh": "博莱斯拉夫"
-   },
-   "away": {
-    "en": "FK Pardubice",
-    "zh": "帕杜比采"
-   },
-   "kickoff": "2026-12-12T14:00:00Z"
-  },
-  {
-   "id": "1528726",
-   "slug": "cze1-art-fbo-2026-12-12",
-   "league": {
-    "en": "Czechia Chance Liga",
-    "zh": "捷甲"
-   },
-   "home": {
-    "en": "SK Artis Brno",
-    "zh": "布尔诺 Artis 体育俱乐部"
-   },
-   "away": {
-    "en": "FC Baník Ostrava",
-    "zh": "俄斯特拉发矿工"
-   },
-   "kickoff": "2026-12-12T14:00:00Z"
-  },
-  {
    "id": "1528683",
    "slug": "spl-ett-haz-2026-12-12",
    "league": {
@@ -3025,57 +2991,6 @@
    "away": {
     "en": "SV 07 Elversberg",
     "zh": "埃尔弗斯贝格"
-   },
-   "kickoff": "2026-12-12T14:30:00Z"
-  },
-  {
-   "id": "1528771",
-   "slug": "svk1-tre-zem-2026-12-12",
-   "league": {
-    "en": "Nike Liga",
-    "zh": "耐克联赛"
-   },
-   "home": {
-    "en": "AS Trenčín",
-    "zh": "特伦钦体育协会"
-   },
-   "away": {
-    "en": "MFK Zemplín Michalovce",
-    "zh": "米哈洛夫采"
-   },
-   "kickoff": "2026-12-12T14:30:00Z"
-  },
-  {
-   "id": "1528772",
-   "slug": "svk1-ska-kom-2026-12-12",
-   "league": {
-    "en": "Nike Liga",
-    "zh": "耐克联赛"
-   },
-   "home": {
-    "en": "MFK Skalica",
-    "zh": "斯卡利察"
-   },
-   "away": {
-    "en": "KFC Komárno",
-    "zh": "肯德基科马尔诺店"
-   },
-   "kickoff": "2026-12-12T14:30:00Z"
-  },
-  {
-   "id": "1528773",
-   "slug": "svk1-trn-ruz-2026-12-12",
-   "league": {
-    "en": "Nike Liga",
-    "zh": "耐克联赛"
-   },
-   "home": {
-    "en": "FC Spartak Trnava",
-    "zh": "特尔纳瓦斯巴达克"
-   },
-   "away": {
-    "en": "MFK Ružomberok",
-    "zh": "鲁容贝罗克"
    },
    "kickoff": "2026-12-12T14:30:00Z"
   },
@@ -3556,125 +3471,6 @@
    "kickoff": "2026-12-12T15:00:00Z"
   },
   {
-   "id": "1528958",
-   "slug": "rou1-cor-fcb-2026-12-12",
-   "league": {
-    "en": "Romania SuperLiga",
-    "zh": "罗马尼亚足球甲级联赛"
-   },
-   "home": {
-    "en": "FC Corvinul 1921 Hunedoara",
-    "zh": "胡内多阿拉科尔维努尔 1921"
-   },
-   "away": {
-    "en": "FC Botoşani",
-    "zh": "博托沙尼"
-   },
-   "kickoff": "2026-12-12T15:00:00Z"
-  },
-  {
-   "id": "1528971",
-   "slug": "elc-cha-swa-2026-12-12",
-   "league": {
-    "en": "EFL Championship",
-    "zh": "英冠"
-   },
-   "home": {
-    "en": "Charlton Athletic FC",
-    "zh": "查尔顿竞技"
-   },
-   "away": {
-    "en": "Swansea City AFC",
-    "zh": "斯旺西城"
-   },
-   "kickoff": "2026-12-12T15:00:00Z"
-  },
-  {
-   "id": "1528972",
-   "slug": "elc-car-sot-2026-12-12",
-   "league": {
-    "en": "EFL Championship",
-    "zh": "英冠"
-   },
-   "home": {
-    "en": "Cardiff City FC",
-    "zh": "卡迪夫城"
-   },
-   "away": {
-    "en": "Southampton FC",
-    "zh": "南安普顿"
-   },
-   "kickoff": "2026-12-12T15:00:00Z"
-  },
-  {
-   "id": "1528974",
-   "slug": "elc-she-bur-2026-12-12",
-   "league": {
-    "en": "EFL Championship",
-    "zh": "英冠"
-   },
-   "home": {
-    "en": "Sheffield United FC",
-    "zh": "谢菲尔德联"
-   },
-   "away": {
-    "en": "Burnley FC",
-    "zh": "伯恩利"
-   },
-   "kickoff": "2026-12-12T15:00:00Z"
-  },
-  {
-   "id": "1528975",
-   "slug": "elc-wol-mil-2026-12-12",
-   "league": {
-    "en": "EFL Championship",
-    "zh": "英冠"
-   },
-   "home": {
-    "en": "Wolverhampton Wanderers FC",
-    "zh": "狼队"
-   },
-   "away": {
-    "en": "Millwall FC",
-    "zh": "米尔沃尔"
-   },
-   "kickoff": "2026-12-12T15:00:00Z"
-  },
-  {
-   "id": "1528976",
-   "slug": "elc-bbr-der-2026-12-12",
-   "league": {
-    "en": "EFL Championship",
-    "zh": "英冠"
-   },
-   "home": {
-    "en": "Blackburn Rovers FC",
-    "zh": "布莱克本"
-   },
-   "away": {
-    "en": "Derby County FC",
-    "zh": "德比郡"
-   },
-   "kickoff": "2026-12-12T15:00:00Z"
-  },
-  {
-   "id": "1528977",
-   "slug": "elc-whu-bri-2026-12-12",
-   "league": {
-    "en": "EFL Championship",
-    "zh": "英冠"
-   },
-   "home": {
-    "en": "West Ham United FC",
-    "zh": "西汉姆联"
-   },
-   "away": {
-    "en": "Bristol City FC",
-    "zh": "布里斯托城"
-   },
-   "kickoff": "2026-12-12T15:00:00Z"
-  },
-  {
    "id": "1506763",
    "slug": "lal-vil-ray-2026-12-12",
    "league": {
@@ -3875,23 +3671,6 @@
    "away": {
     "en": "Paris FC",
     "zh": "巴黎"
-   },
-   "kickoff": "2026-12-12T16:15:00Z"
-  },
-  {
-   "id": "1529264",
-   "slug": "itsb-ces-pal-2026-12-12",
-   "league": {
-    "en": "Serie B",
-    "zh": "意大利足球乙级联赛"
-   },
-   "home": {
-    "en": "Cesena FC",
-    "zh": "切塞纳"
-   },
-   "away": {
-    "en": "Palermo FC",
-    "zh": "巴勒莫"
    },
    "kickoff": "2026-12-12T16:15:00Z"
   },
