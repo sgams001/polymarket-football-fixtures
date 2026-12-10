@@ -109,7 +109,8 @@
   "League One": "英格兰足球甲级联赛",
   "Women's Super League": "英格兰女子足球超级联赛",
   "Belgium Pro League": "比利时职业联赛",
-  "ASEAN Club Championship": "东盟球会锦标赛"
+  "ASEAN Club Championship": "东盟球会锦标赛",
+  "Scotland League Cup": "苏格兰足球联赛"
  },
  "teams": {
   "Arsenal": "阿森纳",
@@ -1458,6 +1459,20 @@
   "COD Meknès": "摩洛哥梅克内斯",
   "Raja Club Athletic": "拉贾体育俱乐部",
   "Patro Eisden Maasmechelen": "艾斯登马斯梅赫伦",
-  "Al Shabab Saudi Club": "利雅得青年"
+  "Al Shabab Saudi Club": "利雅得青年",
+  "PSGC Ciamis": "加米斯佩尔西巴",
+  "Persiraja Banda": "班达亚齐佩尔西拉加",
+  "Royal Charleroi SC": "皇家沙勒罗瓦体育俱乐部",
+  "Tampere United": "坦佩雷联合",
+  "FC Haka": "哈卡",
+  "KVC Westerlo": "皇家韦斯特洛",
+  "Glasgow Rangers": "流浪者",
+  "Manchester United WFC": "曼彻斯特联女子",
+  "Brighton and Hove Albion WFC": "布莱顿女子",
+  "Manchester City WFC": "曼城女子",
+  "Aston Villa WFC": "阿斯顿维拉女子",
+  "Birmingham City WFC": "伯明翰女子",
+  "Liverpool LFC": "利物浦女子",
+  "Olympiacos Piraeus": "奥林匹亚科斯体育俱乐部"
  }
 }
