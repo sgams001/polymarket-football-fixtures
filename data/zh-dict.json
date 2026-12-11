@@ -110,7 +110,8 @@
   "Women's Super League": "英格兰女子足球超级联赛",
   "Belgium Pro League": "比利时职业联赛",
   "ASEAN Club Championship": "东盟球会锦标赛",
-  "Scotland League Cup": "苏格兰足球联赛"
+  "Scotland League Cup": "苏格兰足球联赛",
+  "Fifa Friendly": "国际足联俱乐部世界杯"
  },
  "teams": {
   "Arsenal": "阿森纳",
@@ -1480,6 +1481,9 @@
   "Yellow-Red KV Mechelen": "皇家梅赫伦",
   "Union Saint-Gilloise": "皇家圣吉尔联",
   "St. Truidense VV": "皇家圣特赖登",
-  "Club NXT": "俱乐部 NXT"
+  "Club NXT": "俱乐部 NXT",
+  "UE Sant Andreu": "圣安德烈乌体育联盟",
+  "United States": "美国",
+  "Jamaica": "牙买加"
  }
 }
