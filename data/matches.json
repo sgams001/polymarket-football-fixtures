@@ -1,24 +1,7 @@
 {
- "updatedAt": "2026-12-12T03:53:44Z",
- "count": 390,
+ "updatedAt": "2026-12-12T04:01:46Z",
+ "count": 379,
  "matches": [
-  {
-   "id": "1475372",
-   "slug": "aus-auc-syd-2026-12-11",
-   "league": {
-    "en": "Australian A-League",
-    "zh": "澳超"
-   },
-   "home": {
-    "en": "Auckland FC",
-    "zh": "奥克兰"
-   },
-   "away": {
-    "en": "Sydney FC",
-    "zh": "悉尼"
-   },
-   "kickoff": "2026-12-12T04:00:00Z"
-  },
   {
    "id": "1509963",
    "slug": "ja2-ven-bla-2026-12-11",
@@ -358,6 +341,23 @@
     "zh": "纽卡斯尔联喷气机"
    },
    "kickoff": "2026-12-12T08:40:00Z"
+  },
+  {
+   "id": "1545375",
+   "slug": "uzb1-fkt-oli-2026-12-12",
+   "league": {
+    "en": "Superliga (Uzbekistan)",
+    "zh": "乌兹别克斯坦足球超级联赛"
+   },
+   "home": {
+    "en": "FK Termez Surkhon",
+    "zh": "苏尔汉河州特尔梅兹"
+   },
+   "away": {
+    "en": "Olimpik Mobiuz",
+    "zh": "Olimpik Mobiuz"
+   },
+   "kickoff": "2026-12-12T10:00:00Z"
   },
   {
    "id": "1527900",
@@ -1958,142 +1958,6 @@
    "kickoff": "2026-12-12T15:00:00Z"
   },
   {
-   "id": "1528974",
-   "slug": "elc-she-bur-2026-12-12",
-   "league": {
-    "en": "EFL Championship",
-    "zh": "英冠"
-   },
-   "home": {
-    "en": "Sheffield United FC",
-    "zh": "谢菲尔德联"
-   },
-   "away": {
-    "en": "Burnley FC",
-    "zh": "伯恩利"
-   },
-   "kickoff": "2026-12-12T15:00:00Z"
-  },
-  {
-   "id": "1528975",
-   "slug": "elc-wol-mil-2026-12-12",
-   "league": {
-    "en": "EFL Championship",
-    "zh": "英冠"
-   },
-   "home": {
-    "en": "Wolverhampton Wanderers FC",
-    "zh": "狼队"
-   },
-   "away": {
-    "en": "Millwall FC",
-    "zh": "米尔沃尔"
-   },
-   "kickoff": "2026-12-12T15:00:00Z"
-  },
-  {
-   "id": "1528976",
-   "slug": "elc-bbr-der-2026-12-12",
-   "league": {
-    "en": "EFL Championship",
-    "zh": "英冠"
-   },
-   "home": {
-    "en": "Blackburn Rovers FC",
-    "zh": "布莱克本"
-   },
-   "away": {
-    "en": "Derby County FC",
-    "zh": "德比郡"
-   },
-   "kickoff": "2026-12-12T15:00:00Z"
-  },
-  {
-   "id": "1528977",
-   "slug": "elc-whu-bri-2026-12-12",
-   "league": {
-    "en": "EFL Championship",
-    "zh": "英冠"
-   },
-   "home": {
-    "en": "West Ham United FC",
-    "zh": "西汉姆联"
-   },
-   "away": {
-    "en": "Bristol City FC",
-    "zh": "布里斯托城"
-   },
-   "kickoff": "2026-12-12T15:00:00Z"
-  },
-  {
-   "id": "1528978",
-   "slug": "elc-por-bir-2026-12-12",
-   "league": {
-    "en": "EFL Championship",
-    "zh": "英冠"
-   },
-   "home": {
-    "en": "Portsmouth FC",
-    "zh": "朴茨茅斯"
-   },
-   "away": {
-    "en": "Birmingham City FC",
-    "zh": "伯明翰城"
-   },
-   "kickoff": "2026-12-12T15:00:00Z"
-  },
-  {
-   "id": "1529075",
-   "slug": "scop-fal-abe-2026-12-12",
-   "league": {
-    "en": "Scottish Premiership",
-    "zh": "苏超"
-   },
-   "home": {
-    "en": "Falkirk FC",
-    "zh": "法尔柯克"
-   },
-   "away": {
-    "en": "Aberdeen FC",
-    "zh": "阿伯丁"
-   },
-   "kickoff": "2026-12-12T15:00:00Z"
-  },
-  {
-   "id": "1529076",
-   "slug": "scop-dun-stm-2026-12-12",
-   "league": {
-    "en": "Scottish Premiership",
-    "zh": "苏超"
-   },
-   "home": {
-    "en": "Dundee United FC",
-    "zh": "邓迪联队"
-   },
-   "away": {
-    "en": "St Mirren FC",
-    "zh": "圣米伦"
-   },
-   "kickoff": "2026-12-12T15:00:00Z"
-  },
-  {
-   "id": "1529077",
-   "slug": "scop-kil-dfc-2026-12-12",
-   "league": {
-    "en": "Scottish Premiership",
-    "zh": "苏超"
-   },
-   "home": {
-    "en": "Kilmarnock FC",
-    "zh": "基尔马诺克"
-   },
-   "away": {
-    "en": "Dundee FC",
-    "zh": "邓迪"
-   },
-   "kickoff": "2026-12-12T15:00:00Z"
-  },
-  {
    "id": "1506763",
    "slug": "lal-vil-ray-2026-12-12",
    "league": {
@@ -2107,23 +1971,6 @@
    "away": {
     "en": "Rayo Vallecano de Madrid",
     "zh": "马德里巴列卡诺"
-   },
-   "kickoff": "2026-12-12T15:15:00Z"
-  },
-  {
-   "id": "1529013",
-   "slug": "es2-cad-sab-2026-12-12",
-   "league": {
-    "en": "La Liga 2",
-    "zh": "西班牙足球乙级联赛"
-   },
-   "home": {
-    "en": "Cádiz CF",
-    "zh": "加的斯"
-   },
-   "away": {
-    "en": "CE Sabadell FC",
-    "zh": "萨瓦德尔"
    },
    "kickoff": "2026-12-12T15:15:00Z"
   },
@@ -2294,40 +2141,6 @@
    "away": {
     "en": "Igdir FK",
     "zh": "伊格迪尔"
-   },
-   "kickoff": "2026-12-12T16:00:00Z"
-  },
-  {
-   "id": "1529333",
-   "slug": "tur-eyu-gal-2026-12-12",
-   "league": {
-    "en": "Super Lig",
-    "zh": "土超"
-   },
-   "home": {
-    "en": "Eyüpspor",
-    "zh": "艾尤普体育"
-   },
-   "away": {
-    "en": "Galatasaray SK",
-    "zh": "加拉塔萨雷体育俱乐部"
-   },
-   "kickoff": "2026-12-12T16:00:00Z"
-  },
-  {
-   "id": "1529881",
-   "slug": "spl-nsr-sha-2026-12-12",
-   "league": {
-    "en": "Saudi Professional League",
-    "zh": "沙特联"
-   },
-   "home": {
-    "en": "Al Nassr Saudi Club",
-    "zh": "利雅得胜利"
-   },
-   "away": {
-    "en": "Al Shabab Saudi Club",
-    "zh": "利雅得青年"
    },
    "kickoff": "2026-12-12T16:00:00Z"
   },
