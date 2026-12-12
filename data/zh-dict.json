@@ -111,7 +111,8 @@
   "Belgium Pro League": "比利时职业联赛",
   "ASEAN Club Championship": "东盟球会锦标赛",
   "Scotland League Cup": "苏格兰足球联赛",
-  "Fifa Friendly": "国际足联俱乐部世界杯"
+  "Fifa Friendly": "国际足联俱乐部世界杯",
+  "Copa Del Rey": "西班牙国王杯"
  },
  "teams": {
   "Arsenal": "阿森纳",
@@ -1489,6 +1490,8 @@
   "PSPS Pekanbaru": "PSPS 佩干巴鲁",
   "Persela Lamongan": "佩西拉拉蒙岸",
   "Agremiaçao Sportiva Arapiraquense": "阿拉皮拉卡",
-  "Taichung Futuro FC": "台中FUTURO"
+  "Taichung Futuro FC": "台中FUTURO",
+  "Racing Club de Ferrol": "费罗尔竞赛会",
+  "Athletic Bilbao B": "毕尔巴鄂竞技B队"
  }
 }
