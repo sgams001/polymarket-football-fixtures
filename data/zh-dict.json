@@ -114,7 +114,8 @@
   "Fifa Friendly": "国际足联俱乐部世界杯",
   "Copa Del Rey": "西班牙国王杯",
   "EFL Cup": "英格兰足球联赛杯",
-  "Coppa Italia": "意大利杯"
+  "Coppa Italia": "意大利杯",
+  "Taca de Portugal": "葡萄牙杯"
  },
  "teams": {
   "Arsenal": "阿森纳",
@@ -1496,6 +1497,8 @@
   "Racing Club de Ferrol": "费罗尔竞赛会",
   "Athletic Bilbao B": "毕尔巴鄂竞技B队",
   "Hercules de Alicante CF": "埃尔库莱斯",
-  "FC Cartagena": "卡塔赫纳"
+  "FC Cartagena": "卡塔赫纳",
+  "SC Vianense": "维亚嫩塞体育俱乐部",
+  "CD Mafra": "马夫拉体育会"
  }
 }
