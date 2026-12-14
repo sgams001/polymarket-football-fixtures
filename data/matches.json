@@ -1,24 +1,7 @@
 {
- "updatedAt": "2026-12-14T00:20:26Z",
- "count": 93,
+ "updatedAt": "2026-12-14T04:00:48Z",
+ "count": 94,
  "matches": [
-  {
-   "id": "1537501",
-   "slug": "mex-gua-caz-2026-12-13",
-   "league": {
-    "en": "Liga MX",
-    "zh": "墨超"
-   },
-   "home": {
-    "en": "CD Guadalajara",
-    "zh": "瓜达拉哈拉体育俱乐部"
-   },
-   "away": {
-    "en": "CF Cruz Azul",
-    "zh": "蓝十字"
-   },
-   "kickoff": "2026-12-14T02:07:00Z"
-  },
   {
    "id": "1533831",
    "slug": "idn1-yog-are-2026-12-14",
@@ -1582,6 +1565,40 @@
     "zh": "葡萄牙竞技俱乐部"
    },
    "kickoff": "2026-12-16T20:45:00Z"
+  },
+  {
+   "id": "1552349",
+   "slug": "col1-cab-isf-2026-12-16",
+   "league": {
+    "en": "Colombia Primera A",
+    "zh": "哥伦比亚足球甲级联赛"
+   },
+   "home": {
+    "en": "CA Bucaramanga",
+    "zh": "布卡拉曼加竞技"
+   },
+   "away": {
+    "en": "Independiente Santa Fe",
+    "zh": "圣塔菲独立"
+   },
+   "kickoff": "2026-12-17T00:30:00Z"
+  },
+  {
+   "id": "1557487",
+   "slug": "fpd-ala-car-2026-12-16",
+   "league": {
+    "en": "Liga Promerica",
+    "zh": "哥斯达黎加足球甲级联赛"
+   },
+   "home": {
+    "en": "LD Alajuelense",
+    "zh": "阿拉胡埃伦斯体育俱乐部"
+   },
+   "away": {
+    "en": "CS Cartaginés",
+    "zh": "卡达真尼斯体育会"
+   },
+   "kickoff": "2026-12-17T02:00:00Z"
   }
  ]
 }
