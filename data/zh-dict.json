@@ -115,7 +115,9 @@
   "Copa Del Rey": "西班牙国王杯",
   "EFL Cup": "英格兰足球联赛杯",
   "Coppa Italia": "意大利杯",
-  "Taca de Portugal": "葡萄牙杯"
+  "Taca de Portugal": "葡萄牙杯",
+  "KNVB Beker": "荷兰杯",
+  "Women's Champions League": "欧洲女子冠军联赛"
  },
  "teams": {
   "Arsenal": "阿森纳",
@@ -1499,6 +1501,17 @@
   "Hercules de Alicante CF": "埃尔库莱斯",
   "FC Cartagena": "卡塔赫纳",
   "SC Vianense": "维亚嫩塞体育俱乐部",
-  "CD Mafra": "马夫拉体育会"
+  "CD Mafra": "马夫拉体育会",
+  "Reus FC Reddis": "雷乌斯",
+  "HSV Hoek": "胡克体育会",
+  "SBV Vitesse": "维特斯职业足球基金会",
+  "Arosa SC": "阿罗萨体育俱乐部",
+  "Oud-Heverlee Leuven Women": "旧海弗莱鲁汶女子队",
+  "Servette FC Chênois Féminin": "塞尔维特谢努瓦女子",
+  "Real Madrid CF Femenino": "皇家马德里女子",
+  "OL Lyonnes": "奥林匹克里昂女子队",
+  "BK Häcken FF": "赫肯女子",
+  "HB Køge": "克厄",
+  "Atlético CP": "葡萄牙竞技俱乐部"
  }
 }
