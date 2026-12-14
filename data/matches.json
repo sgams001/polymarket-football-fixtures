@@ -1,160 +1,7 @@
 {
- "updatedAt": "2026-12-14T04:00:48Z",
- "count": 94,
+ "updatedAt": "2026-12-14T15:02:33Z",
+ "count": 90,
  "matches": [
-  {
-   "id": "1533831",
-   "slug": "idn1-yog-are-2026-12-14",
-   "league": {
-    "en": "Indonesia Liga 1",
-    "zh": "印尼甲"
-   },
-   "home": {
-    "en": "Psim Yogyakarta",
-    "zh": "日惹 Psim"
-   },
-   "away": {
-    "en": "Arema FC",
-    "zh": "阿雷马"
-   },
-   "kickoff": "2026-12-14T08:30:00Z"
-  },
-  {
-   "id": "1543454",
-   "slug": "idn1-per-bpi-2026-12-14",
-   "league": {
-    "en": "Indonesia Liga 1",
-    "zh": "印尼甲"
-   },
-   "home": {
-    "en": "Persita Tangerang",
-    "zh": "坦格朗佩西塔"
-   },
-   "away": {
-    "en": "Bhayangkara Presisi Lampung FC",
-    "zh": "巴杨卡拉泗水联"
-   },
-   "kickoff": "2026-12-14T08:30:00Z"
-  },
-  {
-   "id": "1499926",
-   "slug": "ukr1-obo-epi-2026-12-14",
-   "league": {
-    "en": "Ukraine Premier Liha",
-    "zh": "乌超"
-   },
-   "home": {
-    "en": "FK Obolon Kyiv",
-    "zh": "基辅奥博隆"
-   },
-   "away": {
-    "en": "FK Epitsentr Dunaivtsi",
-    "zh": "杜纳伊夫齐艾皮森特尔"
-   },
-   "kickoff": "2026-12-14T11:00:00Z"
-  },
-  {
-   "id": "1533832",
-   "slug": "idn1-pba-sle-2026-12-14",
-   "league": {
-    "en": "Indonesia Liga 1",
-    "zh": "印尼甲"
-   },
-   "home": {
-    "en": "Persib Bandung",
-    "zh": "佩西比万隆"
-   },
-   "away": {
-    "en": "PSS Sleman",
-    "zh": "斯勒曼佩尔塞巴亚"
-   },
-   "kickoff": "2026-12-14T12:00:00Z"
-  },
-  {
-   "id": "1543455",
-   "slug": "idn1-pke-pje-2026-12-14",
-   "league": {
-    "en": "Indonesia Liga 1",
-    "zh": "印尼甲"
-   },
-   "home": {
-    "en": "Persik Kediri",
-    "zh": "佩斯克谏义里"
-   },
-   "away": {
-    "en": "Persijap Jepara",
-    "zh": "杰帕拉队"
-   },
-   "kickoff": "2026-12-14T12:00:00Z"
-  },
-  {
-   "id": "1539141",
-   "slug": "aze1-tto-pfk-2026-12-14",
-   "league": {
-    "en": "Azerbaijan Premier League",
-    "zh": "阿塞拜疆足球超级联赛"
-   },
-   "home": {
-    "en": "Turan Tovuz",
-    "zh": "图兰托武兹"
-   },
-   "away": {
-    "en": "Araz Nakhchivan PFK",
-    "zh": "纳希切万阿拉兹"
-   },
-   "kickoff": "2026-12-14T13:00:00Z"
-  },
-  {
-   "id": "1486486",
-   "slug": "isp-ker-pun-2026-12-14",
-   "league": {
-    "en": "Indian Super League",
-    "zh": "印度超"
-   },
-   "home": {
-    "en": "Kerala Blasters FC",
-    "zh": "喀拉拉邦爆裂者"
-   },
-   "away": {
-    "en": "Punjab FC",
-    "zh": "旁遮普"
-   },
-   "kickoff": "2026-12-14T14:00:00Z"
-  },
-  {
-   "id": "1539972",
-   "slug": "egy1-sms-zas-2026-12-14",
-   "league": {
-    "en": "egypt premier league",
-    "zh": "埃及足球甲级联赛"
-   },
-   "home": {
-    "en": "Smouha SC",
-    "zh": "索莫哈競技俱樂部"
-   },
-   "away": {
-    "en": "Zamalek SC",
-    "zh": "扎马莱克体育俱乐部"
-   },
-   "kickoff": "2026-12-14T15:00:00Z"
-  },
-  {
-   "id": "1540757",
-   "slug": "egy1-zef-pet-2026-12-14",
-   "league": {
-    "en": "egypt premier league",
-    "zh": "埃及足球甲级联赛"
-   },
-   "home": {
-    "en": "ZED FC",
-    "zh": "ZED"
-   },
-   "away": {
-    "en": "Montakhab Suez Petrojet",
-    "zh": "蒙塔卡布·苏伊士·佩特罗杰特"
-   },
-   "kickoff": "2026-12-14T15:00:00Z"
-  },
   {
    "id": "1537441",
    "slug": "aze1-neb-imi-2026-12-14",
@@ -1599,6 +1446,91 @@
     "zh": "卡达真尼斯体育会"
    },
    "kickoff": "2026-12-17T02:00:00Z"
+  },
+  {
+   "id": "1559253",
+   "slug": "idn1-mak-gar-2026-12-17",
+   "league": {
+    "en": "Indonesia Liga 1",
+    "zh": "印尼甲"
+   },
+   "home": {
+    "en": "PSM Makassar",
+    "zh": "望加锡"
+   },
+   "away": {
+    "en": "Garuda Yaksa",
+    "zh": "迦楼罗夜叉"
+   },
+   "kickoff": "2026-12-17T08:30:00Z"
+  },
+  {
+   "id": "1502648",
+   "slug": "isp-muc-mob-2026-12-17",
+   "league": {
+    "en": "Indian Super League",
+    "zh": "印度超"
+   },
+   "home": {
+    "en": "Mumbai City FC",
+    "zh": "孟买城"
+   },
+   "away": {
+    "en": "Mohun Bagan Super Giant",
+    "zh": "莫亨巴甘超级巨人"
+   },
+   "kickoff": "2026-12-17T11:30:00Z"
+  },
+  {
+   "id": "1559254",
+   "slug": "idn1-dew-adb-2026-12-17",
+   "league": {
+    "en": "Indonesia Liga 1",
+    "zh": "印尼甲"
+   },
+   "home": {
+    "en": "Dewa United",
+    "zh": "马塔普拉"
+   },
+   "away": {
+    "en": "Isenmulang Kalteng FC",
+    "zh": "中加里曼丹伊斯穆朗"
+   },
+   "kickoff": "2026-12-17T12:00:00Z"
+  },
+  {
+   "id": "1502649",
+   "slug": "isp-ben-ebe-2026-12-17",
+   "league": {
+    "en": "Indian Super League",
+    "zh": "印度超"
+   },
+   "home": {
+    "en": "Bengaluru FC",
+    "zh": "班加罗尔"
+   },
+   "away": {
+    "en": "East Bengal FC",
+    "zh": "东孟加拉"
+   },
+   "kickoff": "2026-12-17T14:00:00Z"
+  },
+  {
+   "id": "1555275",
+   "slug": "spl-riy-ith-2026-12-17",
+   "league": {
+    "en": "Saudi Professional League",
+    "zh": "沙特联"
+   },
+   "home": {
+    "en": "Al Riyadh Saudi Club",
+    "zh": "利雅得新月"
+   },
+   "away": {
+    "en": "Al Ittihad Saudi Club",
+    "zh": "亚历山大联"
+   },
+   "kickoff": "2026-12-17T14:45:00Z"
   }
  ]
 }
