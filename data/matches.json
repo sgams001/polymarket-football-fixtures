@@ -1,24 +1,7 @@
 {
- "updatedAt": "2026-12-15T04:00:56Z",
- "count": 92,
+ "updatedAt": "2026-12-15T12:20:35Z",
+ "count": 99,
  "matches": [
-  {
-   "id": "1491919",
-   "slug": "aus-ade-bri-2026-12-15",
-   "league": {
-    "en": "Australian A-League",
-    "zh": "澳超"
-   },
-   "home": {
-    "en": "Adelaide United FC",
-    "zh": "阿德莱德联"
-   },
-   "away": {
-    "en": "Brisbane Roar FC",
-    "zh": "布里斯班狮吼"
-   },
-   "kickoff": "2026-12-15T08:30:00Z"
-  },
   {
    "id": "1545110",
    "slug": "spl-haz-qad-2026-12-15",
@@ -375,6 +358,40 @@
     "zh": "柏太阳神"
    },
    "kickoff": "2026-12-16T10:00:00Z"
+  },
+  {
+   "id": "1565479",
+   "slug": "aseanc-hcm-kuc-2026-12-16",
+   "league": {
+    "en": "ASEAN Club Championship",
+    "zh": "东盟球会锦标赛"
+   },
+   "home": {
+    "en": "Cong an TP Ho Chi Minh",
+    "zh": "胡志明市公安"
+   },
+   "away": {
+    "en": "Kuching City FC",
+    "zh": "古晋市"
+   },
+   "kickoff": "2026-12-16T11:00:00Z"
+  },
+  {
+   "id": "1565480",
+   "slug": "aseanc-man-bur-2026-12-16",
+   "league": {
+    "en": "ASEAN Club Championship",
+    "zh": "东盟球会锦标赛"
+   },
+   "home": {
+    "en": "Manila Digger FC",
+    "zh": "马尼拉挖掘者"
+   },
+   "away": {
+    "en": "Buriram United",
+    "zh": "武里南联"
+   },
+   "kickoff": "2026-12-16T11:00:00Z"
   },
   {
    "id": "1497337",
@@ -1565,6 +1582,108 @@
     "zh": "市政体育俱乐部"
    },
    "kickoff": "2026-12-17T21:00:00Z"
+  },
+  {
+   "id": "1561778",
+   "slug": "idn1-pke-mal-2026-12-18",
+   "league": {
+    "en": "Indonesia Liga 1",
+    "zh": "印尼甲"
+   },
+   "home": {
+    "en": "Persik Kediri",
+    "zh": "佩斯克谏义里"
+   },
+   "away": {
+    "en": "Java United FC",
+    "zh": "爪哇联队"
+   },
+   "kickoff": "2026-12-18T08:30:00Z"
+  },
+  {
+   "id": "1561779",
+   "slug": "idn1-sle-pje-2026-12-18",
+   "league": {
+    "en": "Indonesia Liga 1",
+    "zh": "印尼甲"
+   },
+   "home": {
+    "en": "PSS Sleman",
+    "zh": "斯勒曼佩尔塞巴亚"
+   },
+   "away": {
+    "en": "Persijap Jepara",
+    "zh": "杰帕拉队"
+   },
+   "kickoff": "2026-12-18T08:30:00Z"
+  },
+  {
+   "id": "1508260",
+   "slug": "aus-syd-per-2026-12-18",
+   "league": {
+    "en": "Australian A-League",
+    "zh": "澳超"
+   },
+   "home": {
+    "en": "Sydney FC",
+    "zh": "悉尼"
+   },
+   "away": {
+    "en": "Perth Glory FC",
+    "zh": "珀斯光荣"
+   },
+   "kickoff": "2026-12-18T08:40:00Z"
+  },
+  {
+   "id": "1544361",
+   "slug": "isr-hap-pet-2026-12-18",
+   "league": {
+    "en": "Israel Premier League",
+    "zh": "以超"
+   },
+   "home": {
+    "en": "Hapoel Jerusalem FC",
+    "zh": "耶路撒冷夏普尔"
+   },
+   "away": {
+    "en": "Hapoel Petah Tikva FC",
+    "zh": "佩塔提克瓦工人"
+   },
+   "kickoff": "2026-12-18T12:00:00Z"
+  },
+  {
+   "id": "1561780",
+   "slug": "idn1-per-ps-2026-12-18",
+   "league": {
+    "en": "Indonesia Liga 1",
+    "zh": "印尼甲"
+   },
+   "home": {
+    "en": "Persita Tangerang",
+    "zh": "坦格朗佩西塔"
+   },
+   "away": {
+    "en": "Persebaya Surabaya",
+    "zh": "泗水柏沙亚"
+   },
+   "kickoff": "2026-12-18T12:00:00Z"
+  },
+  {
+   "id": "1561781",
+   "slug": "idn1-bau-yog-2026-12-18",
+   "league": {
+    "en": "Indonesia Liga 1",
+    "zh": "印尼甲"
+   },
+   "home": {
+    "en": "Bali United",
+    "zh": "巴厘联"
+   },
+   "away": {
+    "en": "Psim Yogyakarta",
+    "zh": "日惹 Psim"
+   },
+   "kickoff": "2026-12-18T12:00:00Z"
   }
  ]
 }
