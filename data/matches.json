@@ -1,466 +1,7 @@
 {
- "updatedAt": "2026-12-16T17:41:35Z",
- "count": 251,
+ "updatedAt": "2026-12-16T23:39:26Z",
+ "count": 243,
  "matches": [
-  {
-   "id": "1500737",
-   "slug": "nlc-gvv-fey-2026-12-16",
-   "league": {
-    "en": "KNVB Beker",
-    "zh": "荷兰杯"
-   },
-   "home": {
-    "en": "GVVV",
-    "zh": "GVVV"
-   },
-   "away": {
-    "en": "Feyenoord Rotterdam",
-    "zh": "费耶诺德"
-   },
-   "kickoff": "2026-12-16T17:45:00Z"
-  },
-  {
-   "id": "1512595",
-   "slug": "cdr-gir-ala-2026-12-16",
-   "league": {
-    "en": "Copa Del Rey",
-    "zh": "西班牙国王杯"
-   },
-   "home": {
-    "en": "Girona FC",
-    "zh": "赫罗纳"
-   },
-   "away": {
-    "en": "Deportivo Alavés",
-    "zh": "阿拉维斯"
-   },
-   "kickoff": "2026-12-16T18:00:00Z"
-  },
-  {
-   "id": "1512596",
-   "slug": "cdr-cd4-alb-2026-12-16",
-   "league": {
-    "en": "Copa Del Rey",
-    "zh": "西班牙国王杯"
-   },
-   "home": {
-    "en": "CD Castellón",
-    "zh": "卡斯特利翁体育俱乐部"
-   },
-   "away": {
-    "en": "Albacete Balompié",
-    "zh": "阿尔瓦塞特"
-   },
-   "kickoff": "2026-12-16T18:00:00Z"
-  },
-  {
-   "id": "1512597",
-   "slug": "cdr-red-rso-2026-12-16",
-   "league": {
-    "en": "Copa Del Rey",
-    "zh": "西班牙国王杯"
-   },
-   "home": {
-    "en": "Reus FC Reddis",
-    "zh": "雷乌斯"
-   },
-   "away": {
-    "en": "Real Sociedad de Fútbol",
-    "zh": "皇家 Sociedad"
-   },
-   "kickoff": "2026-12-16T18:00:00Z"
-  },
-  {
-   "id": "1550591",
-   "slug": "ptc-csm-lus-2026-12-16",
-   "league": {
-    "en": "Taca de Portugal",
-    "zh": "葡萄牙杯"
-   },
-   "home": {
-    "en": "CS Marítimo",
-    "zh": "马里迪莫"
-   },
-   "away": {
-    "en": "Lusitânia FC Lourosa",
-    "zh": "卢罗萨卢西塔尼亚"
-   },
-   "kickoff": "2026-12-16T18:00:00Z"
-  },
-  {
-   "id": "1550626",
-   "slug": "egy1-se-teg-2026-12-16",
-   "league": {
-    "en": "egypt premier league",
-    "zh": "埃及足球甲级联赛"
-   },
-   "home": {
-    "en": "Sharkia ENPPI",
-    "zh": "ENPPI体育会"
-   },
-   "away": {
-    "en": "Tala'ea El Gaish SC",
-    "zh": "陆军先锋体育俱乐部"
-   },
-   "kickoff": "2026-12-16T18:00:00Z"
-  },
-  {
-   "id": "1550628",
-   "slug": "egy1-ems-gem-2026-12-16",
-   "league": {
-    "en": "egypt premier league",
-    "zh": "埃及足球甲级联赛"
-   },
-   "home": {
-    "en": "El Masry SC",
-    "zh": "马斯里体育俱乐部"
-   },
-   "away": {
-    "en": "Ghazl El Mahalla SC",
-    "zh": "加斯马哈拉体育会"
-   },
-   "kickoff": "2026-12-16T18:00:00Z"
-  },
-  {
-   "id": "1500738",
-   "slug": "nlc-hsv-az-2026-12-16",
-   "league": {
-    "en": "KNVB Beker",
-    "zh": "荷兰杯"
-   },
-   "home": {
-    "en": "HSV Hoek",
-    "zh": "胡克体育会"
-   },
-   "away": {
-    "en": "AZ",
-    "zh": "阿尔克马尔"
-   },
-   "kickoff": "2026-12-16T19:00:00Z"
-  },
-  {
-   "id": "1557339",
-   "slug": "bel2-bee-nxt-2026-12-16",
-   "league": {
-    "en": "Belgium Challenger Pro League",
-    "zh": "比乙"
-   },
-   "home": {
-    "en": "K Beerschot VA",
-    "zh": "皇家安特卫普贝尔斯霍特"
-   },
-   "away": {
-    "en": "Club NXT",
-    "zh": "俱乐部 NXT"
-   },
-   "kickoff": "2026-12-16T19:00:00Z"
-  },
-  {
-   "id": "1535940",
-   "slug": "efl-cry-sun-2026-12-16",
-   "league": {
-    "en": "EFL Cup",
-    "zh": "英格兰足球联赛杯"
-   },
-   "home": {
-    "en": "Crystal Palace FC",
-    "zh": "水晶宫"
-   },
-   "away": {
-    "en": "Sunderland AFC",
-    "zh": "桑德兰"
-   },
-   "kickoff": "2026-12-16T19:30:00Z"
-  },
-  {
-   "id": "1500739",
-   "slug": "nlc-psv-vit-2026-12-16",
-   "league": {
-    "en": "KNVB Beker",
-    "zh": "荷兰杯"
-   },
-   "home": {
-    "en": "PSV",
-    "zh": "埃因霍温"
-   },
-   "away": {
-    "en": "SBV Vitesse",
-    "zh": "维特斯职业足球基金会"
-   },
-   "kickoff": "2026-12-16T20:00:00Z"
-  },
-  {
-   "id": "1512598",
-   "slug": "cdr-mir-dep-2026-12-16",
-   "league": {
-    "en": "Copa Del Rey",
-    "zh": "西班牙国王杯"
-   },
-   "home": {
-    "en": "CD Mirandés",
-    "zh": "米兰德斯体育俱乐部"
-   },
-   "away": {
-    "en": "RC Deportivo A Coruña",
-    "zh": "拉科鲁尼亚体育"
-   },
-   "kickoff": "2026-12-16T20:00:00Z"
-  },
-  {
-   "id": "1512599",
-   "slug": "cdr-maj-osa-2026-12-16",
-   "league": {
-    "en": "Copa Del Rey",
-    "zh": "西班牙国王杯"
-   },
-   "home": {
-    "en": "CF Rayo Majadahonda",
-    "zh": "马哈达翁达闪电"
-   },
-   "away": {
-    "en": "CA Osasuna",
-    "zh": "奥萨苏纳"
-   },
-   "kickoff": "2026-12-16T20:00:00Z"
-  },
-  {
-   "id": "1512600",
-   "slug": "cdr-ue1-val-2026-12-16",
-   "league": {
-    "en": "Copa Del Rey",
-    "zh": "西班牙国王杯"
-   },
-   "home": {
-    "en": "UE Sant Andreu",
-    "zh": "圣安德烈乌体育联盟"
-   },
-   "away": {
-    "en": "Valencia CF",
-    "zh": "瓦伦西亚"
-   },
-   "kickoff": "2026-12-16T20:00:00Z"
-  },
-  {
-   "id": "1512601",
-   "slug": "cdr-aro-atm-2026-12-16",
-   "league": {
-    "en": "Copa Del Rey",
-    "zh": "西班牙国王杯"
-   },
-   "home": {
-    "en": "Arosa SC",
-    "zh": "阿罗萨体育俱乐部"
-   },
-   "away": {
-    "en": "Club Atlético de Madrid",
-    "zh": "马德里竞技俱乐部"
-   },
-   "kickoff": "2026-12-16T20:00:00Z"
-  },
-  {
-   "id": "1536300",
-   "slug": "efl-liv-bor-2026-12-16",
-   "league": {
-    "en": "EFL Cup",
-    "zh": "英格兰足球联赛杯"
-   },
-   "home": {
-    "en": "Liverpool FC",
-    "zh": "利物浦"
-   },
-   "away": {
-    "en": "AFC Bournemouth",
-    "zh": "伯恩茅斯"
-   },
-   "kickoff": "2026-12-16T20:00:00Z"
-  },
-  {
-   "id": "1551402",
-   "slug": "uwcl-ohl-che-2026-12-16",
-   "league": {
-    "en": "Women's Champions League",
-    "zh": "欧洲女子冠军联赛"
-   },
-   "home": {
-    "en": "Oud-Heverlee Leuven Women",
-    "zh": "旧海弗莱鲁汶女子队"
-   },
-   "away": {
-    "en": "Chelsea FC",
-    "zh": "切尔西"
-   },
-   "kickoff": "2026-12-16T20:00:00Z"
-  },
-  {
-   "id": "1551403",
-   "slug": "uwcl-bm-fcb-2026-12-16",
-   "league": {
-    "en": "Women's Champions League",
-    "zh": "欧洲女子冠军联赛"
-   },
-   "home": {
-    "en": "FC Bayern München",
-    "zh": "拜仁慕尼黑"
-   },
-   "away": {
-    "en": "FC Barcelona",
-    "zh": "巴塞罗那"
-   },
-   "kickoff": "2026-12-16T20:00:00Z"
-  },
-  {
-   "id": "1551404",
-   "slug": "uwcl-psg-juv-2026-12-16",
-   "league": {
-    "en": "Women's Champions League",
-    "zh": "欧洲女子冠军联赛"
-   },
-   "home": {
-    "en": "Paris Saint-Germain FC",
-    "zh": "巴黎圣日耳曼"
-   },
-   "away": {
-    "en": "Juventus FC",
-    "zh": "尤文图斯"
-   },
-   "kickoff": "2026-12-16T20:00:00Z"
-  },
-  {
-   "id": "1551405",
-   "slug": "uwcl-ser-pfc-2026-12-16",
-   "league": {
-    "en": "Women's Champions League",
-    "zh": "欧洲女子冠军联赛"
-   },
-   "home": {
-    "en": "Servette FC Chênois Féminin",
-    "zh": "塞尔维特谢努瓦女子"
-   },
-   "away": {
-    "en": "Paris FC",
-    "zh": "巴黎"
-   },
-   "kickoff": "2026-12-16T20:00:00Z"
-  },
-  {
-   "id": "1551406",
-   "slug": "uwcl-asr-rma-2026-12-16",
-   "league": {
-    "en": "Women's Champions League",
-    "zh": "欧洲女子冠军联赛"
-   },
-   "home": {
-    "en": "AS Roma",
-    "zh": "罗马"
-   },
-   "away": {
-    "en": "Real Madrid CF Femenino",
-    "zh": "皇家马德里女子"
-   },
-   "kickoff": "2026-12-16T20:00:00Z"
-  },
-  {
-   "id": "1551407",
-   "slug": "uwcl-im-ars-2026-12-16",
-   "league": {
-    "en": "Women's Champions League",
-    "zh": "欧洲女子冠军联赛"
-   },
-   "home": {
-    "en": "FC Internazionale Milano",
-    "zh": "国际米兰"
-   },
-   "away": {
-    "en": "Arsenal WFC",
-    "zh": "阿森纳女子"
-   },
-   "kickoff": "2026-12-16T20:00:00Z"
-  },
-  {
-   "id": "1551408",
-   "slug": "uwcl-mci-faw-2026-12-16",
-   "league": {
-    "en": "Women's Champions League",
-    "zh": "欧洲女子冠军联赛"
-   },
-   "home": {
-    "en": "Manchester City WFC",
-    "zh": "曼城女子"
-   },
-   "away": {
-    "en": "FK Austria Wien",
-    "zh": "奥地利维也纳"
-   },
-   "kickoff": "2026-12-16T20:00:00Z"
-  },
-  {
-   "id": "1551409",
-   "slug": "uwcl-oly-bhf-2026-12-16",
-   "league": {
-    "en": "Women's Champions League",
-    "zh": "欧洲女子冠军联赛"
-   },
-   "home": {
-    "en": "OL Lyonnes",
-    "zh": "奥林匹克里昂女子队"
-   },
-   "away": {
-    "en": "BK Häcken FF",
-    "zh": "赫肯女子"
-   },
-   "kickoff": "2026-12-16T20:00:00Z"
-  },
-  {
-   "id": "1551410",
-   "slug": "uwcl-hbk-slb-2026-12-16",
-   "league": {
-    "en": "Women's Champions League",
-    "zh": "欧洲女子冠军联赛"
-   },
-   "home": {
-    "en": "HB Køge",
-    "zh": "克厄"
-   },
-   "away": {
-    "en": "Sport Lisboa e Benfica",
-    "zh": "里斯本本菲卡体育俱乐部"
-   },
-   "kickoff": "2026-12-16T20:00:00Z"
-  },
-  {
-   "id": "1551420",
-   "slug": "itc-nap-fio-2026-12-16",
-   "league": {
-    "en": "Coppa Italia",
-    "zh": "意大利杯"
-   },
-   "home": {
-    "en": "SSC Napoli",
-    "zh": "那不勒斯"
-   },
-   "away": {
-    "en": "ACF Fiorentina",
-    "zh": "佛罗伦萨"
-   },
-   "kickoff": "2026-12-16T20:00:00Z"
-  },
-  {
-   "id": "1551491",
-   "slug": "ptc-scp-acp-2026-12-16",
-   "league": {
-    "en": "Taca de Portugal",
-    "zh": "葡萄牙杯"
-   },
-   "home": {
-    "en": "Sporting CP",
-    "zh": "葡萄牙体育"
-   },
-   "away": {
-    "en": "Atlético CP",
-    "zh": "葡萄牙竞技俱乐部"
-   },
-   "kickoff": "2026-12-16T20:45:00Z"
-  },
   {
    "id": "1552349",
    "slug": "col1-cab-isf-2026-12-16",
@@ -511,6 +52,23 @@
     "zh": "迦楼罗夜叉"
    },
    "kickoff": "2026-12-17T08:30:00Z"
+  },
+  {
+   "id": "1572599",
+   "slug": "aze2-zaq-kev-2026-12-17",
+   "league": {
+    "en": "Azerbaijan First Division",
+    "zh": "阿塞拜疆足球甲级联赛"
+   },
+   "home": {
+    "en": "Zaqatala FK",
+    "zh": "扎加塔拉"
+   },
+   "away": {
+    "en": "FK Karvan Yevlakh",
+    "zh": "叶夫拉赫卡尔万"
+   },
+   "kickoff": "2026-12-17T10:00:00Z"
   },
   {
    "id": "1567418",
@@ -4268,6 +3826,312 @@
     "zh": "费伦茨城体育俱乐部"
    },
    "kickoff": "2026-12-19T17:30:00Z"
+  },
+  {
+   "id": "1567020",
+   "slug": "ere-sit-spa-2026-12-19",
+   "league": {
+    "en": "Eredivisie",
+    "zh": "荷甲"
+   },
+   "home": {
+    "en": "Fortuna Sittard",
+    "zh": "锡塔德幸运"
+   },
+   "away": {
+    "en": "Sparta Rotterdam",
+    "zh": "鹿特丹斯巴达"
+   },
+   "kickoff": "2026-12-19T17:45:00Z"
+  },
+  {
+   "id": "1545787",
+   "slug": "por-alv-gil-2026-12-19",
+   "league": {
+    "en": "Primeira Liga",
+    "zh": "葡超"
+   },
+   "home": {
+    "en": "FC Alverca",
+    "zh": "阿尔韦尔卡"
+   },
+   "away": {
+    "en": "Gil Vicente FC",
+    "zh": "吉尔维森特"
+   },
+   "kickoff": "2026-12-19T18:00:00Z"
+  },
+  {
+   "id": "1550627",
+   "slug": "gre1-kif-atr-2026-12-19",
+   "league": {
+    "en": "Greece Super League",
+    "zh": "希超"
+   },
+   "home": {
+    "en": "AE Kifisia FC",
+    "zh": "基菲西亚竞技"
+   },
+   "away": {
+    "en": "Atromitos Athinon",
+    "zh": "阿特罗米托斯"
+   },
+   "kickoff": "2026-12-19T18:00:00Z"
+  },
+  {
+   "id": "1567417",
+   "slug": "itsb-asc-mod-2026-12-19",
+   "league": {
+    "en": "Serie B",
+    "zh": "意大利足球乙级联赛"
+   },
+   "home": {
+    "en": "Ascoli Calcio 1898 FC",
+    "zh": "阿斯科利"
+   },
+   "away": {
+    "en": "Modena FC 2018",
+    "zh": "摩德纳"
+   },
+   "kickoff": "2026-12-19T18:30:00Z"
+  },
+  {
+   "id": "1559143",
+   "slug": "ned2-alm-vit-2026-12-19",
+   "league": {
+    "en": "Netherlands Eerste Divisie",
+    "zh": "荷乙"
+   },
+   "home": {
+    "en": "Almere City FC",
+    "zh": "阿尔梅勒城"
+   },
+   "away": {
+    "en": "Vitesse Arnhem",
+    "zh": "维特斯职业足球基金会"
+   },
+   "kickoff": "2026-12-19T19:00:00Z"
+  },
+  {
+   "id": "1573420",
+   "slug": "bel2-nxt-rfb-2026-12-19",
+   "league": {
+    "en": "Belgium Challenger Pro League",
+    "zh": "比乙"
+   },
+   "home": {
+    "en": "Club NXT",
+    "zh": "俱乐部 NXT"
+   },
+   "away": {
+    "en": "Royal Francs Borains",
+    "zh": "皇家弗朗斯博兰"
+   },
+   "kickoff": "2026-12-19T19:00:00Z"
+  },
+  {
+   "id": "1551291",
+   "slug": "bl2-boc-fcm-2026-12-19",
+   "league": {
+    "en": "Bundesliga 2",
+    "zh": "德乙"
+   },
+   "home": {
+    "en": "VfL Bochum",
+    "zh": "波鸿"
+   },
+   "away": {
+    "en": "1. FC Magdeburg",
+    "zh": "马格德堡"
+   },
+   "kickoff": "2026-12-19T19:30:00Z"
+  },
+  {
+   "id": "1556909",
+   "slug": "sui-fcb-fcz-2026-12-19",
+   "league": {
+    "en": "Switzerland Super League",
+    "zh": "瑞士超"
+   },
+   "home": {
+    "en": "FC Basel 1893",
+    "zh": "巴塞尔"
+   },
+   "away": {
+    "en": "FC Zurich",
+    "zh": "苏黎世"
+   },
+   "kickoff": "2026-12-19T19:30:00Z"
+  },
+  {
+   "id": "1546280",
+   "slug": "sea-rom-juv-2026-12-19",
+   "league": {
+    "en": "Serie A",
+    "zh": "意甲"
+   },
+   "home": {
+    "en": "AS Roma",
+    "zh": "罗马"
+   },
+   "away": {
+    "en": "Juventus FC",
+    "zh": "尤文图斯"
+   },
+   "kickoff": "2026-12-19T19:45:00Z"
+  },
+  {
+   "id": "1551281",
+   "slug": "enl-tam-har-2026-12-19",
+   "league": {
+    "en": "National League",
+    "zh": "英议联"
+   },
+   "home": {
+    "en": "Tamworth FC",
+    "zh": "塔姆沃思"
+   },
+   "away": {
+    "en": "Hartlepool United FC",
+    "zh": "哈特尔普尔联"
+   },
+   "kickoff": "2026-12-19T19:45:00Z"
+  },
+  {
+   "id": "1551599",
+   "slug": "bel1-lom-raal-2026-12-19",
+   "league": {
+    "en": "Belgium Pro League",
+    "zh": "比利时职业联赛"
+   },
+   "home": {
+    "en": "Lommel SK",
+    "zh": "洛默尔体育俱乐部"
+   },
+   "away": {
+    "en": "RAAL La Louviere",
+    "zh": "RAAL拉卢维耶尔"
+   },
+   "kickoff": "2026-12-19T19:45:00Z"
+  },
+  {
+   "id": "1554875",
+   "slug": "bel1-rch-gen-2026-12-19",
+   "league": {
+    "en": "Belgium Pro League",
+    "zh": "比利时职业联赛"
+   },
+   "home": {
+    "en": "Royal Charleroi SC",
+    "zh": "皇家沙勒罗瓦体育俱乐部"
+   },
+   "away": {
+    "en": "KRC Genk",
+    "zh": "皇家亨克体育俱乐部"
+   },
+   "kickoff": "2026-12-19T19:45:00Z"
+  },
+  {
+   "id": "1518381",
+   "slug": "cde-sai2-psg-2026-12-19",
+   "league": {
+    "en": "Coupe de France",
+    "zh": "法国杯"
+   },
+   "home": {
+    "en": "Saint-Pierre Milizac",
+    "zh": "圣皮埃尔-米利扎克"
+   },
+   "away": {
+    "en": "Paris Saint-Germain FC",
+    "zh": "巴黎圣日耳曼"
+   },
+   "kickoff": "2026-12-19T20:00:00Z"
+  },
+  {
+   "id": "1546194",
+   "slug": "lal-bar-rso-2026-12-19",
+   "league": {
+    "en": "La Liga",
+    "zh": "西甲"
+   },
+   "home": {
+    "en": "FC Barcelona",
+    "zh": "巴塞罗那"
+   },
+   "away": {
+    "en": "Real Sociedad de Fútbol",
+    "zh": "皇家 Sociedad"
+   },
+   "kickoff": "2026-12-19T20:00:00Z"
+  },
+  {
+   "id": "1567787",
+   "slug": "es2-alm-vld-2026-12-19",
+   "league": {
+    "en": "La Liga 2",
+    "zh": "西班牙足球乙级联赛"
+   },
+   "home": {
+    "en": "UD Almería",
+    "zh": "阿尔梅里亚体育联盟"
+   },
+   "away": {
+    "en": "Real Valladolid CF",
+    "zh": "皇家巴利亚多利德"
+   },
+   "kickoff": "2026-12-19T20:00:00Z"
+  },
+  {
+   "id": "1567937",
+   "slug": "ere-utr-her1-2026-12-19",
+   "league": {
+    "en": "Eredivisie",
+    "zh": "荷甲"
+   },
+   "home": {
+    "en": "FC Utrecht",
+    "zh": "乌得勒支"
+   },
+   "away": {
+    "en": "SC Heerenveen",
+    "zh": "海伦芬体育俱乐部"
+   },
+   "kickoff": "2026-12-19T20:00:00Z"
+  },
+  {
+   "id": "1546294",
+   "slug": "por-aro-cas-2026-12-19",
+   "league": {
+    "en": "Primeira Liga",
+    "zh": "葡超"
+   },
+   "home": {
+    "en": "FC Arouca",
+    "zh": "阿鲁卡"
+   },
+   "away": {
+    "en": "Casa Pia AC",
+    "zh": "卡萨皮亚"
+   },
+   "kickoff": "2026-12-19T20:30:00Z"
+  },
+  {
+   "id": "1564332",
+   "slug": "argpn-dma-col-2026-12-19",
+   "league": {
+    "en": "Primera Nacional",
+    "zh": "阿根廷足球全国联赛"
+   },
+   "home": {
+    "en": "Deportivo Madryn",
+    "zh": "马德林体育"
+   },
+   "away": {
+    "en": "Colon de Santa Fe",
+    "zh": "圣菲科隆"
+   },
+   "kickoff": "2026-12-19T20:30:00Z"
   }
  ]
 }
