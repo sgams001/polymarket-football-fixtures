@@ -117,7 +117,8 @@
   "Coppa Italia": "意大利杯",
   "Taca de Portugal": "葡萄牙杯",
   "KNVB Beker": "荷兰杯",
-  "Women's Champions League": "欧洲女子冠军联赛"
+  "Women's Champions League": "欧洲女子冠军联赛",
+  "Coupe de France": "法国杯"
  },
  "teams": {
   "Arsenal": "阿森纳",
@@ -1518,6 +1519,14 @@
   "Cong an TP Ho Chi Minh": "胡志明市公安",
   "Kuching City FC": "古晋市",
   "Manila Digger FC": "马尼拉挖掘者",
-  "Buriram United": "武里南联"
+  "Buriram United": "武里南联",
+  "Aviron Bayonnais FC": "拜埃讷",
+  "Stade Bordelais": "波尔多体育会",
+  "FC Versailles 78": "凡尔赛 78",
+  "US Oberlauterbach-Eberbach": "斯特拉斯堡",
+  "CA Pontarlier": "蓬塔利耶法院",
+  "Nîmes Olympique": "尼姆奥林匹克",
+  "AS Cannes": "戛纳体育俱乐部",
+  "FC Rouen": "鲁昂"
  }
 }
