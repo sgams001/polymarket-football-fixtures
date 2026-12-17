@@ -118,7 +118,8 @@
   "Taca de Portugal": "葡萄牙杯",
   "KNVB Beker": "荷兰杯",
   "Women's Champions League": "欧洲女子冠军联赛",
-  "Coupe de France": "法国杯"
+  "Coupe de France": "法国杯",
+  "Women's Super League 2": "英格兰女子足球超级联赛"
  },
  "teams": {
   "Arsenal": "阿森纳",
@@ -1548,6 +1549,17 @@
   "Saint-Pierre Milizac": "圣皮埃尔-米利扎克",
   "Moik Baku": "巴库莫伊克",
   "Khankendi FK": "卡拉巴赫",
-  "Carrick Rangers": "卡域克流浪"
+  "Carrick Rangers": "卡域克流浪",
+  "US Castanet": "美国卡斯塔内",
+  "Valenciennes FC": "瓦朗谢讷",
+  "Sablé FC": "萨布莱",
+  "Durham LFC": "达勒姆女子",
+  "Ipswich Town Lfc": "伊普斯维奇城女子",
+  "Wolverhampton Wanderers WFC": "狼队",
+  "Sheffield United LFC": "谢菲尔德联",
+  "Newcastle United WFC": "纽卡斯尔联",
+  "Watford LFC": "沃特福德女足俱乐部",
+  "Leicester City WFC": "莱斯特城女子",
+  "Burnley FC Women": "伯恩利"
  }
 }
