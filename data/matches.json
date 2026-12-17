@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-17T16:01:55Z",
- "count": 330,
+ "updatedAt": "2026-12-17T17:01:06Z",
+ "count": 344,
  "matches": [
   {
    "id": "1506060",
@@ -3420,23 +3420,6 @@
    "kickoff": "2026-12-19T16:00:00Z"
   },
   {
-   "id": "1566571",
-   "slug": "tur-gal-ala-2026-12-19",
-   "league": {
-    "en": "Super Lig",
-    "zh": "土超"
-   },
-   "home": {
-    "en": "Galatasaray SK",
-    "zh": "加拉塔萨雷体育俱乐部"
-   },
-   "away": {
-    "en": "Alanyaspor",
-    "zh": "阿拉尼亚体育"
-   },
-   "kickoff": "2026-12-19T16:00:00Z"
-  },
-  {
    "id": "1566504",
    "slug": "itsb-emp-sam-2026-12-19",
    "league": {
@@ -5611,6 +5594,261 @@
     "zh": "里泽体育"
    },
    "kickoff": "2026-12-20T16:00:00Z"
+  },
+  {
+   "id": "1572172",
+   "slug": "itsb-pal-ent-2026-12-20",
+   "league": {
+    "en": "Serie B",
+    "zh": "意大利足球乙级联赛"
+   },
+   "home": {
+    "en": "Palermo FC",
+    "zh": "巴勒莫"
+   },
+   "away": {
+    "en": "Virtus Entella",
+    "zh": "恩特拉"
+   },
+   "kickoff": "2026-12-20T16:15:00Z"
+  },
+  {
+   "id": "1518387",
+   "slug": "cde-rfc-asm-2026-12-20",
+   "league": {
+    "en": "Coupe de France",
+    "zh": "法国杯"
+   },
+   "home": {
+    "en": "Riviera FC",
+    "zh": "里维埃拉"
+   },
+   "away": {
+    "en": "AS Monaco FC",
+    "zh": "摩纳哥"
+   },
+   "kickoff": "2026-12-20T16:30:00Z"
+  },
+  {
+   "id": "1518388",
+   "slug": "cde-som-bes-2026-12-20",
+   "league": {
+    "en": "Coupe de France",
+    "zh": "法国杯"
+   },
+   "home": {
+    "en": "US Pays de Saint-Omer",
+    "zh": "圣奥梅尔联队"
+   },
+   "away": {
+    "en": "Racing Besançon",
+    "zh": "贝桑松竞赛"
+   },
+   "kickoff": "2026-12-20T16:30:00Z"
+  },
+  {
+   "id": "1518389",
+   "slug": "cde-end-fbb-2026-12-20",
+   "league": {
+    "en": "Coupe de France",
+    "zh": "法国杯"
+   },
+   "home": {
+    "en": "USM Endoume Catalans",
+    "zh": "马赛大学体育俱乐部恩杜姆-加泰罗尼亚队"
+   },
+   "away": {
+    "en": "Football Bourg en Bresse Péronnas 01",
+    "zh": "布尔格"
+   },
+   "kickoff": "2026-12-20T16:30:00Z"
+  },
+  {
+   "id": "1518390",
+   "slug": "cde-f91-con-2026-12-20",
+   "league": {
+    "en": "Coupe de France",
+    "zh": "法国杯"
+   },
+   "home": {
+    "en": "FC Fleury 91",
+    "zh": "弗勒里 91"
+   },
+   "away": {
+    "en": "US Concarneau",
+    "zh": "康卡尔诺"
+   },
+   "kickoff": "2026-12-20T16:30:00Z"
+  },
+  {
+   "id": "1518391",
+   "slug": "cde-bres-lgd-2026-12-20",
+   "league": {
+    "en": "Coupe de France",
+    "zh": "法国杯"
+   },
+   "home": {
+    "en": "FC Bressuire",
+    "zh": "布雷叙尔"
+   },
+   "away": {
+    "en": "Les Genêts d'Anglet Football",
+    "zh": "昂格莱特金雀花"
+   },
+   "kickoff": "2026-12-20T16:30:00Z"
+  },
+  {
+   "id": "1550282",
+   "slug": "epl-ars-mun-2026-12-20",
+   "league": {
+    "en": "Premier League",
+    "zh": "英超"
+   },
+   "home": {
+    "en": "Arsenal FC",
+    "zh": "阿森纳"
+   },
+   "away": {
+    "en": "Manchester United FC",
+    "zh": "曼联"
+   },
+   "kickoff": "2026-12-20T16:30:00Z"
+  },
+  {
+   "id": "1550306",
+   "slug": "bun-uni-hof-2026-12-20",
+   "league": {
+    "en": "Bundesliga",
+    "zh": "德甲"
+   },
+   "home": {
+    "en": "1. FC Union Berlin",
+    "zh": "1. 柏林联合"
+   },
+   "away": {
+    "en": "TSG 1899 Hoffenheim",
+    "zh": "霍芬海姆"
+   },
+   "kickoff": "2026-12-20T16:30:00Z"
+  },
+  {
+   "id": "1555722",
+   "slug": "serc-lec-acr-2026-12-20",
+   "league": {
+    "en": "Serie C",
+    "zh": "意丙"
+   },
+   "home": {
+    "en": "Calcio Lecco 1912",
+    "zh": "莱科 1912"
+   },
+   "away": {
+    "en": "AC Renate",
+    "zh": "雷纳泰"
+   },
+   "kickoff": "2026-12-20T16:30:00Z"
+  },
+  {
+   "id": "1555723",
+   "slug": "serc-tre-acc-2026-12-20",
+   "league": {
+    "en": "Serie C",
+    "zh": "意丙"
+   },
+   "home": {
+    "en": "Treviso FBC 1993",
+    "zh": "特雷维索"
+   },
+   "away": {
+    "en": "AC Carpi",
+    "zh": "卡尔皮1909"
+   },
+   "kickoff": "2026-12-20T16:30:00Z"
+  },
+  {
+   "id": "1555724",
+   "slug": "serc-mon-rav-2026-12-20",
+   "league": {
+    "en": "Serie C",
+    "zh": "意丙"
+   },
+   "home": {
+    "en": "Guidonia Montecelio 1937 FC",
+    "zh": "圭多尼亚蒙特切利奥 1937"
+   },
+   "away": {
+    "en": "Ravenna FC 1913",
+    "zh": "拉文纳 1913"
+   },
+   "kickoff": "2026-12-20T16:30:00Z"
+  },
+  {
+   "id": "1555725",
+   "slug": "serc-giu-cav-2026-12-20",
+   "league": {
+    "en": "Serie C",
+    "zh": "意丙"
+   },
+   "home": {
+    "en": "Giugliano Calcio 1928",
+    "zh": "朱利亚诺卡尔乔 1928"
+   },
+   "away": {
+    "en": "Cavese 1919",
+    "zh": "卡维斯 1919"
+   },
+   "kickoff": "2026-12-20T16:30:00Z"
+  },
+  {
+   "id": "1559705",
+   "slug": "gre1-ofi-kal-2026-12-20",
+   "league": {
+    "en": "Greece Super League",
+    "zh": "希超"
+   },
+   "home": {
+    "en": "OFI Crete",
+    "zh": "OFI克里特"
+   },
+   "away": {
+    "en": "PAE PS Kalamata",
+    "zh": "卡拉马塔"
+   },
+   "kickoff": "2026-12-20T16:30:00Z"
+  },
+  {
+   "id": "1562134",
+   "slug": "hun-pus-zal-2026-12-20",
+   "league": {
+    "en": "Hungary NB I",
+    "zh": "匈甲"
+   },
+   "home": {
+    "en": "Puskas Akademia FC Felcsut",
+    "zh": "普斯卡什学院"
+   },
+   "away": {
+    "en": "Zalaegerszeg TE",
+    "zh": "佐洛埃格塞格体育俱乐部"
+   },
+   "kickoff": "2026-12-20T16:30:00Z"
+  },
+  {
+   "id": "1550474",
+   "slug": "sea-gen-udi-2026-12-20",
+   "league": {
+    "en": "Serie A",
+    "zh": "意甲"
+   },
+   "home": {
+    "en": "Genoa CFC",
+    "zh": "热那亚板球与"
+   },
+   "away": {
+    "en": "Udinese Calcio",
+    "zh": "乌迪内斯"
+   },
+   "kickoff": "2026-12-20T17:00:00Z"
   }
  ]
 }
