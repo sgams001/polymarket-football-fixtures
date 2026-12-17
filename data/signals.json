@@ -1,27 +1,47 @@
 {
- "updatedAt": "2026-12-16T17:41:39Z",
+ "updatedAt": "2026-12-17T03:55:26Z",
  "version": "v2",
- "count": 1,
+ "count": 2,
  "signals": {
-  "2026-12-16T20:00:00Z|KNVB Beker|PSV|SBV Vitesse": {
+  "2026-12-17T20:00:00Z|Europa Conference League|Atalanta BC|Mjällby AIF": {
    "tier": "core",
    "rules": [
     {
      "tier": "core",
      "name": "4+ 核心",
      "odds": {
-      "s4": 4.3,
-      "s5": 4.8,
-      "s6": 6.25,
-      "s7": 4.75
+      "s4": 4.1,
+      "s5": 5.4,
+      "s6": 7.7,
+      "s7": 7.25
      }
     }
    ],
-   "market_p4p": 0.6468,
-   "model_p4p": 0.6563,
-   "xg_total": 4.492,
-   "ttg4_match_id": "2026-12-16_周三007",
-   "link": "http://43.139.17.37/ttg4/match/2026-12-16_周三007"
+   "market_p4p": 0.5559,
+   "model_p4p": 0.6899,
+   "xg_total": 4.697,
+   "ttg4_match_id": "2026-12-17_周四004",
+   "link": "http://43.139.17.37/ttg4/match/2026-12-17_周四004"
+  },
+  "2026-12-17T20:00:00Z|Europa Conference League|FC Nordsjælland|Kuopion PS": {
+   "tier": "core",
+   "rules": [
+    {
+     "tier": "core",
+     "name": "4+ 核心",
+     "odds": {
+      "s4": 4.1,
+      "s5": 5.7,
+      "s6": 8.5,
+      "s7": 9.0
+     }
+    }
+   ],
+   "market_p4p": 0.5172,
+   "model_p4p": 0.6587,
+   "xg_total": 4.506,
+   "ttg4_match_id": "2026-12-17_周四005",
+   "link": "http://43.139.17.37/ttg4/match/2026-12-17_周四005"
   }
  }
 }
