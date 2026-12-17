@@ -1,58 +1,7 @@
 {
- "updatedAt": "2026-12-17T04:01:08Z",
- "count": 260,
+ "updatedAt": "2026-12-17T10:42:20Z",
+ "count": 261,
  "matches": [
-  {
-   "id": "1559253",
-   "slug": "idn1-mak-gar-2026-12-17",
-   "league": {
-    "en": "Indonesia Liga 1",
-    "zh": "印尼甲"
-   },
-   "home": {
-    "en": "PSM Makassar",
-    "zh": "望加锡"
-   },
-   "away": {
-    "en": "Garuda Yaksa",
-    "zh": "迦楼罗夜叉"
-   },
-   "kickoff": "2026-12-17T08:30:00Z"
-  },
-  {
-   "id": "1572599",
-   "slug": "aze2-zaq-kev-2026-12-17",
-   "league": {
-    "en": "Azerbaijan First Division",
-    "zh": "阿塞拜疆足球甲级联赛"
-   },
-   "home": {
-    "en": "Zaqatala FK",
-    "zh": "扎加塔拉"
-   },
-   "away": {
-    "en": "FK Karvan Yevlakh",
-    "zh": "叶夫拉赫卡尔万"
-   },
-   "kickoff": "2026-12-17T10:00:00Z"
-  },
-  {
-   "id": "1574905",
-   "slug": "aze2-mba-kha-2026-12-17",
-   "league": {
-    "en": "Azerbaijan First Division",
-    "zh": "阿塞拜疆足球甲级联赛"
-   },
-   "home": {
-    "en": "Moik Baku",
-    "zh": "巴库莫伊克"
-   },
-   "away": {
-    "en": "Khankendi FK",
-    "zh": "卡拉巴赫"
-   },
-   "kickoff": "2026-12-17T10:00:00Z"
-  },
   {
    "id": "1567418",
    "slug": "aze1-sbh-sum-2026-12-17",
@@ -3590,23 +3539,6 @@
    "kickoff": "2026-12-19T16:00:00Z"
   },
   {
-   "id": "1566571",
-   "slug": "tur-gal-ala-2026-12-19",
-   "league": {
-    "en": "Super Lig",
-    "zh": "土超"
-   },
-   "home": {
-    "en": "Galatasaray SK",
-    "zh": "加拉塔萨雷体育俱乐部"
-   },
-   "away": {
-    "en": "Alanyaspor",
-    "zh": "阿拉尼亚体育"
-   },
-   "kickoff": "2026-12-19T16:00:00Z"
-  },
-  {
    "id": "1566504",
    "slug": "itsb-emp-sam-2026-12-19",
    "league": {
@@ -4421,6 +4353,91 @@
     "zh": "阿拉胡埃伦斯体育俱乐部"
    },
    "kickoff": "2026-12-20T02:00:00Z"
+  },
+  {
+   "id": "1519413",
+   "slug": "aus-ade-new-2026-12-20",
+   "league": {
+    "en": "Australian A-League",
+    "zh": "澳超"
+   },
+   "home": {
+    "en": "Adelaide United FC",
+    "zh": "阿德莱德联"
+   },
+   "away": {
+    "en": "Newcastle United Jets FC",
+    "zh": "纽卡斯尔联喷气机"
+   },
+   "kickoff": "2026-12-20T08:00:00Z"
+  },
+  {
+   "id": "1561782",
+   "slug": "idn1-bpi-sam-2026-12-20",
+   "league": {
+    "en": "Indonesia Liga 1",
+    "zh": "印尼甲"
+   },
+   "home": {
+    "en": "Bhayangkara Presisi Lampung FC",
+    "zh": "巴杨卡拉泗水联"
+   },
+   "away": {
+    "en": "Borneo Samarinda",
+    "zh": "婆罗洲三马林达"
+   },
+   "kickoff": "2026-12-20T08:30:00Z"
+  },
+  {
+   "id": "1561783",
+   "slug": "idn1-are-pba-2026-12-20",
+   "league": {
+    "en": "Indonesia Liga 1",
+    "zh": "印尼甲"
+   },
+   "home": {
+    "en": "Arema FC",
+    "zh": "阿雷马"
+   },
+   "away": {
+    "en": "Persib Bandung",
+    "zh": "佩西比万隆"
+   },
+   "kickoff": "2026-12-20T08:30:00Z"
+  },
+  {
+   "id": "1561896",
+   "slug": "tur2-ias-siv-2026-12-20",
+   "league": {
+    "en": "Turkey 1. Lig",
+    "zh": "土甲"
+   },
+   "home": {
+    "en": "Istanbulspor AS",
+    "zh": "伊斯坦布尔体育"
+   },
+   "away": {
+    "en": "Sivasspor",
+    "zh": "锡瓦斯体育俱乐部"
+   },
+   "kickoff": "2026-12-20T10:30:00Z"
+  },
+  {
+   "id": "1570864",
+   "slug": "tur-gen-cf-2026-12-20",
+   "league": {
+    "en": "Super Lig",
+    "zh": "土超"
+   },
+   "home": {
+    "en": "Gençlerbirliği SK",
+    "zh": "青年联合体育俱乐部"
+   },
+   "away": {
+    "en": "Çorum FK",
+    "zh": "乔鲁姆体育"
+   },
+   "kickoff": "2026-12-20T10:30:00Z"
   }
  ]
 }
