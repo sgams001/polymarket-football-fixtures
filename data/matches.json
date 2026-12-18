@@ -1,58 +1,7 @@
 {
- "updatedAt": "2026-12-18T13:30:57Z",
- "count": 346,
+ "updatedAt": "2026-12-18T16:01:23Z",
+ "count": 341,
  "matches": [
-  {
-   "id": "1561496",
-   "slug": "spl-taa-fai-2026-12-18",
-   "league": {
-    "en": "Saudi Professional League",
-    "zh": "沙特联"
-   },
-   "home": {
-    "en": "Al Taawoun Saudi Club",
-    "zh": "布赖代合作"
-   },
-   "away": {
-    "en": "Al Faisaly Saudi Club",
-    "zh": "费萨里"
-   },
-   "kickoff": "2026-12-18T14:45:00Z"
-  },
-  {
-   "id": "1560697",
-   "slug": "rou1-ffc-fap-2026-12-18",
-   "league": {
-    "en": "Romania SuperLiga",
-    "zh": "罗马尼亚足球甲级联赛"
-   },
-   "home": {
-    "en": "FCV Farul Constanţa",
-    "zh": "康斯坦察灯塔"
-   },
-   "away": {
-    "en": "FC Argeș Pitești",
-    "zh": "阿尔杰什皮特什蒂"
-   },
-   "kickoff": "2026-12-18T15:00:00Z"
-  },
-  {
-   "id": "1577842",
-   "slug": "cafcl-pyr-hil-2026-12-18",
-   "league": {
-    "en": "CAF Champions League",
-    "zh": "非洲足球冠军联赛"
-   },
-   "home": {
-    "en": "Pyramids FC",
-    "zh": "金字塔"
-   },
-   "away": {
-    "en": "AL Hilal (SDN",
-    "zh": "阿尔希拉尔球会 (恩图曼)"
-   },
-   "kickoff": "2026-12-18T16:00:00Z"
-  },
   {
    "id": "1512750",
    "slug": "cde-ogc-tou-2026-12-18",
@@ -1159,23 +1108,6 @@
    "kickoff": "2026-12-19T10:30:00Z"
   },
   {
-   "id": "1581883",
-   "slug": "tha1-ray-bgk-2026-12-19",
-   "league": {
-    "en": "Thai League 1",
-    "zh": "泰国足球甲级联赛"
-   },
-   "home": {
-    "en": "Rayong FC",
-    "zh": "罗勇联队"
-   },
-   "away": {
-    "en": "Bangkok United FC",
-    "zh": "曼谷联"
-   },
-   "kickoff": "2026-12-19T11:00:00Z"
-  },
-  {
    "id": "1549278",
    "slug": "hr1-rud-gor-2026-12-19",
    "league": {
@@ -1276,23 +1208,6 @@
     "zh": "德累斯顿迪纳摩"
    },
    "kickoff": "2026-12-19T12:00:00Z"
-  },
-  {
-   "id": "1581713",
-   "slug": "clf-lah-kot-2026-12-19",
-   "league": {
-    "en": "Club Friendlies",
-    "zh": "按竞技荣誉排列的足球俱乐部列表"
-   },
-   "home": {
-    "en": "FC Lahti",
-    "zh": "拉赫蒂"
-   },
-   "away": {
-    "en": "KTP",
-    "zh": "KTP"
-   },
-   "kickoff": "2026-12-19T12:15:00Z"
   },
   {
    "id": "1544457",
@@ -2774,108 +2689,6 @@
    "kickoff": "2026-12-19T15:00:00Z"
   },
   {
-   "id": "1567289",
-   "slug": "nirl1-col-ban-2026-12-19",
-   "league": {
-    "en": "NIFL Premiership",
-    "zh": "北爱超"
-   },
-   "home": {
-    "en": "Coleraine FC",
-    "zh": "科尔雷恩"
-   },
-   "away": {
-    "en": "Bangor FC",
-    "zh": "班戈"
-   },
-   "kickoff": "2026-12-19T15:00:00Z"
-  },
-  {
-   "id": "1567290",
-   "slug": "nirl1-cru-gle-2026-12-19",
-   "league": {
-    "en": "NIFL Premiership",
-    "zh": "北爱超"
-   },
-   "home": {
-    "en": "Crusaders FC",
-    "zh": "十字军"
-   },
-   "away": {
-    "en": "Glentoran FC",
-    "zh": "格伦杜兰"
-   },
-   "kickoff": "2026-12-19T15:00:00Z"
-  },
-  {
-   "id": "1567291",
-   "slug": "nirl1-dus-bal-2026-12-19",
-   "league": {
-    "en": "NIFL Premiership",
-    "zh": "北爱超"
-   },
-   "home": {
-    "en": "Dungannon Swifts",
-    "zh": "邓根伦"
-   },
-   "away": {
-    "en": "Ballymena United",
-    "zh": "巴利米纳联"
-   },
-   "kickoff": "2026-12-19T15:00:00Z"
-  },
-  {
-   "id": "1567292",
-   "slug": "nirl1-lim-lar-2026-12-19",
-   "league": {
-    "en": "NIFL Premiership",
-    "zh": "北爱超"
-   },
-   "home": {
-    "en": "Limavady United FC",
-    "zh": "利马瓦迪联"
-   },
-   "away": {
-    "en": "Larne FC",
-    "zh": "拉恩"
-   },
-   "kickoff": "2026-12-19T15:00:00Z"
-  },
-  {
-   "id": "1567293",
-   "slug": "nirl1-lin-cli-2026-12-19",
-   "league": {
-    "en": "NIFL Premiership",
-    "zh": "北爱超"
-   },
-   "home": {
-    "en": "Linfield FC",
-    "zh": "林菲尔德"
-   },
-   "away": {
-    "en": "Cliftonville FC",
-    "zh": "克里夫顿维尔"
-   },
-   "kickoff": "2026-12-19T15:00:00Z"
-  },
-  {
-   "id": "1567294",
-   "slug": "nirl1-por-car-2026-12-19",
-   "league": {
-    "en": "NIFL Premiership",
-    "zh": "北爱超"
-   },
-   "home": {
-    "en": "Portadown FC",
-    "zh": "波塔当"
-   },
-   "away": {
-    "en": "Carrick Rangers",
-    "zh": "卡域克流浪"
-   },
-   "kickoff": "2026-12-19T15:00:00Z"
-  },
-  {
    "id": "1545287",
    "slug": "lal-val-esp-2026-12-19",
    "league": {
@@ -3620,6 +3433,57 @@
    "away": {
     "en": "Vitesse Arnhem",
     "zh": "维特斯职业足球基金会"
+   },
+   "kickoff": "2026-12-19T19:00:00Z"
+  },
+  {
+   "id": "1573420",
+   "slug": "bel2-nxt-rfb-2026-12-19",
+   "league": {
+    "en": "Belgium Challenger Pro League",
+    "zh": "比乙"
+   },
+   "home": {
+    "en": "Club NXT",
+    "zh": "俱乐部 NXT"
+   },
+   "away": {
+    "en": "Royal Francs Borains",
+    "zh": "皇家弗朗斯博兰"
+   },
+   "kickoff": "2026-12-19T19:00:00Z"
+  },
+  {
+   "id": "1582022",
+   "slug": "cafcl-rsb-sim-2026-12-19",
+   "league": {
+    "en": "CAF Champions League",
+    "zh": "非洲足球冠军联赛"
+   },
+   "home": {
+    "en": "Rs Berkane",
+    "zh": "贝尔卡尼"
+   },
+   "away": {
+    "en": "Simba SC",
+    "zh": "狮子体育会"
+   },
+   "kickoff": "2026-12-19T19:00:00Z"
+  },
+  {
+   "id": "1582023",
+   "slug": "cafcl-mag-hor-2026-12-19",
+   "league": {
+    "en": "CAF Champions League",
+    "zh": "非洲足球冠军联赛"
+   },
+   "home": {
+    "en": "Maghreb AS de Fes",
+    "zh": "菲斯体育协会"
+   },
+   "away": {
+    "en": "Horoya AC",
+    "zh": "自由竞技俱乐部"
    },
    "kickoff": "2026-12-19T19:00:00Z"
   },
@@ -5883,6 +5747,57 @@
     "zh": "望加锡"
    },
    "kickoff": "2026-12-21T08:30:00Z"
+  },
+  {
+   "id": "1525122",
+   "slug": "isp-muc-kas-2026-12-21",
+   "league": {
+    "en": "Indian Super League",
+    "zh": "印度超"
+   },
+   "home": {
+    "en": "Mumbai City FC",
+    "zh": "孟买城"
+   },
+   "away": {
+    "en": "Inter Kashi FC",
+    "zh": "卡希国际"
+   },
+   "kickoff": "2026-12-21T14:00:00Z"
+  },
+  {
+   "id": "1580316",
+   "slug": "tur2-mar-pen-2026-12-21",
+   "league": {
+    "en": "Turkey 1. Lig",
+    "zh": "土甲"
+   },
+   "home": {
+    "en": "Mardin 1969 Spor",
+    "zh": "马尔丁 1969 体育俱乐部"
+   },
+   "away": {
+    "en": "Pendikspor",
+    "zh": "彭迪克体育"
+   },
+   "kickoff": "2026-12-21T14:00:00Z"
+  },
+  {
+   "id": "1120570",
+   "slug": "spl-riy-hil-2026-10-16",
+   "league": {
+    "en": "Saudi Professional League",
+    "zh": "沙特联"
+   },
+   "home": {
+    "en": "Al Riyadh Saudi Club",
+    "zh": "利雅得新月"
+   },
+   "away": {
+    "en": "Al Hilal Saudi Club",
+    "zh": "利雅得新月"
+   },
+   "kickoff": "2026-12-21T14:45:00Z"
   }
  ]
 }
