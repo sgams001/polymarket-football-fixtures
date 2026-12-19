@@ -119,7 +119,8 @@
   "KNVB Beker": "荷兰杯",
   "Women's Champions League": "欧洲女子冠军联赛",
   "Coupe de France": "法国杯",
-  "Women's Super League 2": "英格兰女子足球超级联赛"
+  "Women's Super League 2": "英格兰女子足球超级联赛",
+  "Supercoppa Italiana": "意大利超级杯"
  },
  "teams": {
   "Arsenal": "阿森纳",
@@ -1585,6 +1586,9 @@
   "Bristol City WFC": "布里斯托城",
   "Nottingham Forest Lfc": "诺丁汉森林队",
   "Club Tigres de la Universidad Autónoma de Nuevo León": "老虎UANL",
-  "FC Juarez": "华雷斯"
+  "FC Juarez": "华雷斯",
+  "CD Teruel": "特鲁埃尔体育俱乐部",
+  "Inter Milano": "国际米兰",
+  "Lazio Rome": "拉齐奥体育俱乐部"
  }
 }
