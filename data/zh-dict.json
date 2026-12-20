@@ -120,7 +120,8 @@
   "Women's Champions League": "欧洲女子冠军联赛",
   "Coupe de France": "法国杯",
   "Women's Super League 2": "英格兰女子足球超级联赛",
-  "Supercoppa Italiana": "意大利超级杯"
+  "Supercoppa Italiana": "意大利超级杯",
+  "Greek Cup": "希腊足球杯"
  },
  "teams": {
   "Arsenal": "阿森纳",
@@ -1589,6 +1590,8 @@
   "FC Juarez": "华雷斯",
   "CD Teruel": "特鲁埃尔体育俱乐部",
   "Inter Milano": "国际米兰",
-  "Lazio Rome": "拉齐奥体育俱乐部"
+  "Lazio Rome": "拉齐奥体育俱乐部",
+  "AS Áris Thessaloníkis": "塞萨洛尼基阿瑞斯",
+  "GS Níki Vólou": "尼基沃洛斯"
  }
 }
