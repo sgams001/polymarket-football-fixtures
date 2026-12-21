@@ -1,24 +1,7 @@
 {
- "updatedAt": "2026-12-20T22:57:21Z",
- "count": 55,
+ "updatedAt": "2026-12-21T01:47:53Z",
+ "count": 54,
  "matches": [
-  {
-   "id": "1574426",
-   "slug": "gtm-mun-xel-2026-12-20",
-   "league": {
-    "en": "Liga Nacional Guatemala",
-    "zh": "危地马拉国家足球联赛"
-   },
-   "home": {
-    "en": "CSD Municipal",
-    "zh": "市政体育俱乐部"
-   },
-   "away": {
-    "en": "CSD Xelajú MC",
-    "zh": "塞拉胡竞技俱乐部"
-   },
-   "kickoff": "2026-12-21T00:00:00Z"
-  },
   {
    "id": "1525185",
    "slug": "aus-mac-ccm-2026-12-21",
