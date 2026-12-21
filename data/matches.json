@@ -1,24 +1,7 @@
 {
- "updatedAt": "2026-12-21T04:00:58Z",
- "count": 54,
+ "updatedAt": "2026-12-21T08:05:28Z",
+ "count": 53,
  "matches": [
-  {
-   "id": "1525185",
-   "slug": "aus-mac-ccm-2026-12-21",
-   "league": {
-    "en": "Australian A-League",
-    "zh": "澳超"
-   },
-   "home": {
-    "en": "Macarthur FC",
-    "zh": "麦克阿瑟"
-   },
-   "away": {
-    "en": "Central Coast Mariners FC",
-    "zh": "中央海岸水手"
-   },
-   "kickoff": "2026-12-21T08:00:00Z"
-  },
   {
    "id": "1582162",
    "slug": "idn1-adb-mak-2026-12-21",
