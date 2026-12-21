@@ -1,92 +1,7 @@
 {
- "updatedAt": "2026-12-21T16:01:04Z",
- "count": 54,
+ "updatedAt": "2026-12-21T18:24:15Z",
+ "count": 52,
  "matches": [
-  {
-   "id": "1120571",
-   "slug": "spl-ith-sha-2026-10-16",
-   "league": {
-    "en": "Saudi Professional League",
-    "zh": "沙特联"
-   },
-   "home": {
-    "en": "Al Ittihad Saudi Club",
-    "zh": "亚历山大联"
-   },
-   "away": {
-    "en": "Al Shabab Saudi Club",
-    "zh": "利雅得青年"
-   },
-   "kickoff": "2026-12-21T17:00:00Z"
-  },
-  {
-   "id": "1561147",
-   "slug": "wsl2-brc-nfo-2026-12-21",
-   "league": {
-    "en": "Women's Super League 2",
-    "zh": "英格兰女子足球超级联赛"
-   },
-   "home": {
-    "en": "Bristol City WFC",
-    "zh": "布里斯托城"
-   },
-   "away": {
-    "en": "Nottingham Forest Lfc",
-    "zh": "诺丁汉森林队"
-   },
-   "kickoff": "2026-12-21T17:00:00Z"
-  },
-  {
-   "id": "1578034",
-   "slug": "tur-tra-koc-2026-12-21",
-   "league": {
-    "en": "Super Lig",
-    "zh": "土超"
-   },
-   "home": {
-    "en": "Trabzonspor",
-    "zh": "特拉布宗体育"
-   },
-   "away": {
-    "en": "Kocaelispor",
-    "zh": "科贾埃利体育"
-   },
-   "kickoff": "2026-12-21T17:00:00Z"
-  },
-  {
-   "id": "1580317",
-   "slug": "tur2-man-sar-2026-12-21",
-   "league": {
-    "en": "Turkey 1. Lig",
-    "zh": "土甲"
-   },
-   "home": {
-    "en": "Manisa Futbol Kulubu",
-    "zh": "马尼萨"
-   },
-   "away": {
-    "en": "Sariyer SK",
-    "zh": "萨里耶尔体育俱乐部"
-   },
-   "kickoff": "2026-12-21T17:00:00Z"
-  },
-  {
-   "id": "1578278",
-   "slug": "rou1-ucc-aog-2026-12-21",
-   "league": {
-    "en": "Romania SuperLiga",
-    "zh": "罗马尼亚足球甲级联赛"
-   },
-   "home": {
-    "en": "Universitatea Craiova CS",
-    "zh": "克拉约瓦大学体育俱乐部"
-   },
-   "away": {
-    "en": "ASC Oțelul Galați",
-    "zh": "加拉茨"
-   },
-   "kickoff": "2026-12-21T18:00:00Z"
-  },
   {
    "id": "1561709",
    "slug": "isr-mah-mta-2026-12-21",
@@ -919,6 +834,57 @@
     "zh": "艾因"
    },
    "kickoff": "2026-12-24T15:35:00Z"
+  },
+  {
+   "id": "1578236",
+   "slug": "mar1-rca-wac-2026-12-24",
+   "league": {
+    "en": "Morocco Botola Pro",
+    "zh": "摩洛哥甲"
+   },
+   "home": {
+    "en": "Raja Club Athletic",
+    "zh": "拉贾体育俱乐部"
+   },
+   "away": {
+    "en": "Wydad Athletic Club",
+    "zh": "卡萨布兰卡维达德竞技俱乐部"
+   },
+   "kickoff": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "1592878",
+   "slug": "egy1-pet-mos-2026-12-24",
+   "league": {
+    "en": "egypt premier league",
+    "zh": "埃及足球甲级联赛"
+   },
+   "home": {
+    "en": "Montakhab Suez Petrojet",
+    "zh": "蒙塔卡布·苏伊士·佩特罗杰特"
+   },
+   "away": {
+    "en": "Modern SC",
+    "zh": "德累斯顿体育俱乐部"
+   },
+   "kickoff": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "1592879",
+   "slug": "egy1-ccc-eas-2026-12-24",
+   "league": {
+    "en": "egypt premier league",
+    "zh": "埃及足球甲级联赛"
+   },
+   "home": {
+    "en": "Ceramica Cleopatra Club",
+    "zh": "克娄巴特拉陶瓷俱乐部"
+   },
+   "away": {
+    "en": "El Ahly SC",
+    "zh": "国民体育俱乐部 (埃及)"
+   },
+   "kickoff": "2026-12-24T18:00:00Z"
   }
  ]
 }
