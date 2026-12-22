@@ -1,143 +1,7 @@
 {
- "updatedAt": "2026-12-22T16:20:08Z",
- "count": 39,
+ "updatedAt": "2026-12-22T21:44:29Z",
+ "count": 34,
  "matches": [
-  {
-   "id": "1567513",
-   "slug": "pt2-ul-fel-2026-12-22",
-   "league": {
-    "en": "Liga Portugal 2",
-    "zh": "葡乙"
-   },
-   "home": {
-    "en": "UD Leiria",
-    "zh": "莱里亚体育"
-   },
-   "away": {
-    "en": "FC Felgueiras 1932",
-    "zh": "费尔盖拉斯 1932"
-   },
-   "kickoff": "2026-12-22T18:00:00Z"
-  },
-  {
-   "id": "1567514",
-   "slug": "pt2-fcp-spo-2026-12-22",
-   "league": {
-    "en": "Liga Portugal 2",
-    "zh": "葡乙"
-   },
-   "home": {
-    "en": "FC Porto B",
-    "zh": "波尔图足球俱乐部B队"
-   },
-   "away": {
-    "en": "Sporting CP B",
-    "zh": "葡萄牙体育俱乐部B队"
-   },
-   "kickoff": "2026-12-22T18:00:00Z"
-  },
-  {
-   "id": "1583049",
-   "slug": "egy1-nbo-elq-2026-12-22",
-   "league": {
-    "en": "egypt premier league",
-    "zh": "埃及足球甲级联赛"
-   },
-   "home": {
-    "en": "National Bank of Egypt Club",
-    "zh": "埃及国民银行俱乐部"
-   },
-   "away": {
-    "en": "El Qanah SC",
-    "zh": "伊斯梅利亚运河俱乐部"
-   },
-   "kickoff": "2026-12-22T18:00:00Z"
-  },
-  {
-   "id": "1583050",
-   "slug": "egy1-gem-eme-2026-12-22",
-   "league": {
-    "en": "egypt premier league",
-    "zh": "埃及足球甲级联赛"
-   },
-   "home": {
-    "en": "Ghazl El Mahalla SC",
-    "zh": "加斯马哈拉体育会"
-   },
-   "away": {
-    "en": "El Mokawloon El Arab SC",
-    "zh": "阿拉伯承包商体育俱乐部"
-   },
-   "kickoff": "2026-12-22T18:00:00Z"
-  },
-  {
-   "id": "1561550",
-   "slug": "por-scb-acv-2026-12-22",
-   "league": {
-    "en": "Primeira Liga",
-    "zh": "葡超"
-   },
-   "home": {
-    "en": "SC Braga",
-    "zh": "布拉加体育俱乐部"
-   },
-   "away": {
-    "en": "Académico de Viseu FC",
-    "zh": "维塞乌大学体育俱乐部"
-   },
-   "kickoff": "2026-12-22T18:45:00Z"
-  },
-  {
-   "id": "1015533",
-   "slug": "el1-man-ley-2026-09-26",
-   "league": {
-    "en": "League One",
-    "zh": "英格兰足球甲级联赛"
-   },
-   "home": {
-    "en": "Mansfield Town FC",
-    "zh": "曼斯菲尔德城"
-   },
-   "away": {
-    "en": "Leyton Orient FC",
-    "zh": "莱顿东方"
-   },
-   "kickoff": "2026-12-22T19:45:00Z"
-  },
-  {
-   "id": "1567667",
-   "slug": "isc-int-laz-2026-12-22",
-   "league": {
-    "en": "Supercoppa Italiana",
-    "zh": "意大利超级杯"
-   },
-   "home": {
-    "en": "Inter Milano",
-    "zh": "国际米兰"
-   },
-   "away": {
-    "en": "Lazio Rome",
-    "zh": "拉齐奥体育俱乐部"
-   },
-   "kickoff": "2026-12-22T20:00:00Z"
-  },
-  {
-   "id": "1562201",
-   "slug": "por-spo-est-2026-12-22",
-   "league": {
-    "en": "Primeira Liga",
-    "zh": "葡超"
-   },
-   "home": {
-    "en": "Sporting CP",
-    "zh": "葡萄牙体育"
-   },
-   "away": {
-    "en": "Estoril Praia",
-    "zh": "埃斯托里尔普拉亚"
-   },
-   "kickoff": "2026-12-22T20:45:00Z"
-  },
   {
    "id": "1583078",
    "slug": "idn1-mau-per-2026-12-23",
@@ -496,6 +360,23 @@
    "kickoff": "2026-12-23T20:00:00Z"
   },
   {
+   "id": "1602752",
+   "slug": "clf-seb-mag-2026-12-23",
+   "league": {
+    "en": "Club Friendlies",
+    "zh": "按竞技荣誉排列的足球俱乐部列表"
+   },
+   "home": {
+    "en": "Serra Branca EC",
+    "zh": "塞拉布兰卡体育俱乐部"
+   },
+   "away": {
+    "en": "Maguary",
+    "zh": "马瓜里"
+   },
+   "kickoff": "2026-12-23T20:00:00Z"
+  },
+  {
    "id": "1574238",
    "slug": "pt2-ton-ben-2026-12-23",
    "league": {
@@ -511,6 +392,23 @@
     "zh": "本菲卡B队"
    },
    "kickoff": "2026-12-23T20:15:00Z"
+  },
+  {
+   "id": "1603654",
+   "slug": "clf-vena-cfa-2026-12-23",
+   "league": {
+    "en": "Club Friendlies",
+    "zh": "按竞技荣誉排列的足球俱乐部列表"
+   },
+   "home": {
+    "en": "Venados",
+    "zh": "贝纳多斯"
+   },
+   "away": {
+    "en": "Club America",
+    "zh": "美洲足球俱乐部 (墨西哥)"
+   },
+   "kickoff": "2026-12-24T01:00:00Z"
   },
   {
    "id": "1591873",
@@ -664,6 +562,23 @@
     "zh": "阿布扎比统一"
    },
    "kickoff": "2026-12-25T15:35:00Z"
+  },
+  {
+   "id": "1583647",
+   "slug": "mar1-kaa-fus-2026-12-25",
+   "league": {
+    "en": "Morocco Botola Pro",
+    "zh": "摩洛哥甲"
+   },
+   "home": {
+    "en": "Kawkab AC",
+    "zh": "卡卡布体育俱乐部"
+   },
+   "away": {
+    "en": "Fath Union Sport",
+    "zh": "法斯联盟体育俱乐部"
+   },
+   "kickoff": "2026-12-25T20:00:00Z"
   }
  ]
 }
