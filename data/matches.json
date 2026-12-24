@@ -1,24 +1,7 @@
 {
- "updatedAt": "2026-12-23T21:43:30Z",
- "count": 108,
+ "updatedAt": "2026-12-24T02:03:48Z",
+ "count": 107,
  "matches": [
-  {
-   "id": "1603654",
-   "slug": "clf-vena-cfa-2026-12-23",
-   "league": {
-    "en": "Club Friendlies",
-    "zh": "按竞技荣誉排列的足球俱乐部列表"
-   },
-   "home": {
-    "en": "Venados",
-    "zh": "贝纳多斯"
-   },
-   "away": {
-    "en": "Club America",
-    "zh": "美洲足球俱乐部 (墨西哥)"
-   },
-   "kickoff": "2026-12-24T01:00:00Z"
-  },
   {
    "id": "1591873",
    "slug": "idn1-sam-are-2026-12-24",
