@@ -1,24 +1,7 @@
 {
- "updatedAt": "2026-12-24T04:01:07Z",
- "count": 107,
+ "updatedAt": "2026-12-24T09:38:48Z",
+ "count": 109,
  "matches": [
-  {
-   "id": "1591873",
-   "slug": "idn1-sam-are-2026-12-24",
-   "league": {
-    "en": "Indonesia Liga 1",
-    "zh": "印尼甲"
-   },
-   "home": {
-    "en": "Borneo Samarinda",
-    "zh": "婆罗洲三马林达"
-   },
-   "away": {
-    "en": "Arema FC",
-    "zh": "阿雷马"
-   },
-   "kickoff": "2026-12-24T08:30:00Z"
-  },
   {
    "id": "1607798",
    "slug": "aze2-kev-sab-2026-12-24",
@@ -1820,6 +1803,57 @@
     "zh": "菲斯体育协会"
    },
    "kickoff": "2026-12-26T20:00:00Z"
+  },
+  {
+   "id": "1557045",
+   "slug": "aus-mct-auc-2026-12-27",
+   "league": {
+    "en": "Australian A-League",
+    "zh": "澳超"
+   },
+   "home": {
+    "en": "Melbourne City FC",
+    "zh": "墨尔本城"
+   },
+   "away": {
+    "en": "Auckland FC",
+    "zh": "奥克兰"
+   },
+   "kickoff": "2026-12-27T07:00:00Z"
+  },
+  {
+   "id": "1609179",
+   "slug": "idn1-bpi-pke-2026-12-27",
+   "league": {
+    "en": "Indonesia Liga 1",
+    "zh": "印尼甲"
+   },
+   "home": {
+    "en": "Bhayangkara Presisi Lampung FC",
+    "zh": "巴杨卡拉泗水联"
+   },
+   "away": {
+    "en": "Persik Kediri",
+    "zh": "佩斯克谏义里"
+   },
+   "kickoff": "2026-12-27T08:30:00Z"
+  },
+  {
+   "id": "1557046",
+   "slug": "aus-ade-ccm-2026-12-27",
+   "league": {
+    "en": "Australian A-League",
+    "zh": "澳超"
+   },
+   "home": {
+    "en": "Adelaide United FC",
+    "zh": "阿德莱德联"
+   },
+   "away": {
+    "en": "Central Coast Mariners FC",
+    "zh": "中央海岸水手"
+   },
+   "kickoff": "2026-12-27T09:00:00Z"
   }
  ]
 }
