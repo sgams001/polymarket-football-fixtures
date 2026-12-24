@@ -1,58 +1,7 @@
 {
- "updatedAt": "2026-12-24T16:55:43Z",
- "count": 121,
+ "updatedAt": "2026-12-24T21:45:14Z",
+ "count": 129,
  "matches": [
-  {
-   "id": "1578236",
-   "slug": "mar1-rca-wac-2026-12-24",
-   "league": {
-    "en": "Morocco Botola Pro",
-    "zh": "摩洛哥甲"
-   },
-   "home": {
-    "en": "Raja Club Athletic",
-    "zh": "拉贾体育俱乐部"
-   },
-   "away": {
-    "en": "Wydad Athletic Club",
-    "zh": "卡萨布兰卡维达德竞技俱乐部"
-   },
-   "kickoff": "2026-12-24T18:00:00Z"
-  },
-  {
-   "id": "1592878",
-   "slug": "egy1-pet-mos-2026-12-24",
-   "league": {
-    "en": "egypt premier league",
-    "zh": "埃及足球甲级联赛"
-   },
-   "home": {
-    "en": "Montakhab Suez Petrojet",
-    "zh": "蒙塔卡布·苏伊士·佩特罗杰特"
-   },
-   "away": {
-    "en": "Modern SC",
-    "zh": "德累斯顿体育俱乐部"
-   },
-   "kickoff": "2026-12-24T18:00:00Z"
-  },
-  {
-   "id": "1592879",
-   "slug": "egy1-ccc-eas-2026-12-24",
-   "league": {
-    "en": "egypt premier league",
-    "zh": "埃及足球甲级联赛"
-   },
-   "home": {
-    "en": "Ceramica Cleopatra Club",
-    "zh": "克娄巴特拉陶瓷俱乐部"
-   },
-   "away": {
-    "en": "El Ahly SC",
-    "zh": "国民体育俱乐部 (埃及)"
-   },
-   "kickoff": "2026-12-24T18:00:00Z"
-  },
   {
    "id": "1583073",
    "slug": "uae1-jaz-ald-2026-12-25",
@@ -2058,6 +2007,193 @@
     "zh": "诺丁汉森林"
    },
    "kickoff": "2026-12-27T16:30:00Z"
+  },
+  {
+   "id": "1593243",
+   "slug": "bel1-kaa-rafc-2026-12-27",
+   "league": {
+    "en": "Belgium Pro League",
+    "zh": "比利时职业联赛"
+   },
+   "home": {
+    "en": "KAA Gent",
+    "zh": "皇家根特体育俱乐部"
+   },
+   "away": {
+    "en": "Royal Antwerp FC",
+    "zh": "皇家安特卫普"
+   },
+   "kickoff": "2026-12-27T17:30:00Z"
+  },
+  {
+   "id": "1592841",
+   "slug": "mar1-wac-hua-2026-12-27",
+   "league": {
+    "en": "Morocco Botola Pro",
+    "zh": "摩洛哥甲"
+   },
+   "home": {
+    "en": "Wydad Athletic Club",
+    "zh": "卡萨布兰卡维达德竞技俱乐部"
+   },
+   "away": {
+    "en": "HUS Agadir",
+    "zh": "阿加迪尔大学医院"
+   },
+   "kickoff": "2026-12-27T18:00:00Z"
+  },
+  {
+   "id": "1592842",
+   "slug": "mar1-wst-irt-2026-12-27",
+   "league": {
+    "en": "Morocco Botola Pro",
+    "zh": "摩洛哥甲"
+   },
+   "home": {
+    "en": "Wydad Sportif Témara",
+    "zh": "泰马拉维达德体育"
+   },
+   "away": {
+    "en": "IR Tanger",
+    "zh": "坦吉尔皇家体育俱乐部"
+   },
+   "kickoff": "2026-12-27T18:00:00Z"
+  },
+  {
+   "id": "1608398",
+   "slug": "egy1-pyf-zas-2026-12-27",
+   "league": {
+    "en": "egypt premier league",
+    "zh": "埃及足球甲级联赛"
+   },
+   "home": {
+    "en": "Pyramids FC",
+    "zh": "金字塔"
+   },
+   "away": {
+    "en": "Zamalek SC",
+    "zh": "扎马莱克体育俱乐部"
+   },
+   "kickoff": "2026-12-27T18:00:00Z"
+  },
+  {
+   "id": "1608475",
+   "slug": "pt2-fel-aac-2026-12-27",
+   "league": {
+    "en": "Liga Portugal 2",
+    "zh": "葡乙"
+   },
+   "home": {
+    "en": "FC Felgueiras 1932",
+    "zh": "费尔盖拉斯 1932"
+   },
+   "away": {
+    "en": "Academica de Coimbra",
+    "zh": "科英布拉大学"
+   },
+   "kickoff": "2026-12-27T18:00:00Z"
+  },
+  {
+   "id": "1593244",
+   "slug": "bel1-yrm-zul-2026-12-27",
+   "league": {
+    "en": "Belgium Pro League",
+    "zh": "比利时职业联赛"
+   },
+   "home": {
+    "en": "Yellow-Red KV Mechelen",
+    "zh": "皇家梅赫伦"
+   },
+   "away": {
+    "en": "SV Zulte Waregem",
+    "zh": "瓦勒海姆聚尔特体育俱乐部"
+   },
+   "kickoff": "2026-12-27T18:15:00Z"
+  },
+  {
+   "id": "1608586",
+   "slug": "itsb-sam-ver-2026-12-27",
+   "league": {
+    "en": "Serie B",
+    "zh": "意大利足球乙级联赛"
+   },
+   "home": {
+    "en": "UC Sampdoria",
+    "zh": "桑普多利亚"
+   },
+   "away": {
+    "en": "Hellas Verona FC",
+    "zh": "赫拉斯维罗纳"
+   },
+   "kickoff": "2026-12-27T18:30:00Z"
+  },
+  {
+   "id": "1609424",
+   "slug": "clf-sru-mag-2026-12-27",
+   "league": {
+    "en": "Club Friendlies",
+    "zh": "按竞技荣誉排列的足球俱乐部列表"
+   },
+   "home": {
+    "en": "Sport Recife U20",
+    "zh": "Sport Recife U20"
+   },
+   "away": {
+    "en": "Maguary",
+    "zh": "马瓜里"
+   },
+   "kickoff": "2026-12-27T18:30:00Z"
+  },
+  {
+   "id": "1588108",
+   "slug": "epl-cry-ars-2026-12-27",
+   "league": {
+    "en": "Premier League",
+    "zh": "英超"
+   },
+   "home": {
+    "en": "Crystal Palace FC",
+    "zh": "水晶宫"
+   },
+   "away": {
+    "en": "Arsenal FC",
+    "zh": "阿森纳"
+   },
+   "kickoff": "2026-12-27T19:00:00Z"
+  },
+  {
+   "id": "1593359",
+   "slug": "mar1-dhe-rsb-2026-12-27",
+   "league": {
+    "en": "Morocco Botola Pro",
+    "zh": "摩洛哥甲"
+   },
+   "home": {
+    "en": "Difaâ Hassani El Jadida",
+    "zh": "贾迪达哈桑尼防卫队"
+   },
+   "away": {
+    "en": "RS Berkane",
+    "zh": "贝尔卡尼"
+   },
+   "kickoff": "2026-12-27T20:00:00Z"
+  },
+  {
+   "id": "1609699",
+   "slug": "pt2-far-por-2026-12-27",
+   "league": {
+    "en": "Liga Portugal 2",
+    "zh": "葡乙"
+   },
+   "home": {
+    "en": "SC Farense",
+    "zh": "法鲁人体育俱乐部"
+   },
+   "away": {
+    "en": "Portimonense SAD",
+    "zh": "波蒂莫嫩塞"
+   },
+   "kickoff": "2026-12-27T20:30:00Z"
   }
  ]
 }
