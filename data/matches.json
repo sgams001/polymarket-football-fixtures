@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-25T16:06:36Z",
- "count": 143,
+ "updatedAt": "2026-12-25T21:45:24Z",
+ "count": 148,
  "matches": [
   {
    "id": "1604194",
@@ -2432,6 +2432,91 @@
     "zh": "阿布基尔塞马德体育俱乐部"
    },
    "kickoff": "2026-12-28T15:00:00Z"
+  },
+  {
+   "id": "1592953",
+   "slug": "por-csm-scb-2026-12-28",
+   "league": {
+    "en": "Primeira Liga",
+    "zh": "葡超"
+   },
+   "home": {
+    "en": "CS Marítimo",
+    "zh": "马里迪莫"
+   },
+   "away": {
+    "en": "SC Braga",
+    "zh": "布拉加体育俱乐部"
+   },
+   "kickoff": "2026-12-28T18:00:00Z"
+  },
+  {
+   "id": "1612698",
+   "slug": "egy1-elq-pet-2026-12-28",
+   "league": {
+    "en": "egypt premier league",
+    "zh": "埃及足球甲级联赛"
+   },
+   "home": {
+    "en": "El Qanah SC",
+    "zh": "伊斯梅利亚运河俱乐部"
+   },
+   "away": {
+    "en": "Montakhab Suez Petrojet",
+    "zh": "蒙塔卡布·苏伊士·佩特罗杰特"
+   },
+   "kickoff": "2026-12-28T18:00:00Z"
+  },
+  {
+   "id": "1612699",
+   "slug": "egy1-eas-eis-2026-12-28",
+   "league": {
+    "en": "egypt premier league",
+    "zh": "埃及足球甲级联赛"
+   },
+   "home": {
+    "en": "El Ahly SC",
+    "zh": "国民体育俱乐部 (埃及)"
+   },
+   "away": {
+    "en": "El Ittihad SC El Iskandary",
+    "zh": "亚历山大国民俱乐部"
+   },
+   "kickoff": "2026-12-28T18:00:00Z"
+  },
+  {
+   "id": "1592954",
+   "slug": "por-gil-aro-2026-12-28",
+   "league": {
+    "en": "Primeira Liga",
+    "zh": "葡超"
+   },
+   "home": {
+    "en": "Gil Vicente FC",
+    "zh": "吉尔维森特"
+   },
+   "away": {
+    "en": "FC Arouca",
+    "zh": "阿鲁卡"
+   },
+   "kickoff": "2026-12-28T18:45:00Z"
+  },
+  {
+   "id": "1593470",
+   "slug": "por-por-nac-2026-12-28",
+   "league": {
+    "en": "Primeira Liga",
+    "zh": "葡超"
+   },
+   "home": {
+    "en": "FC Porto",
+    "zh": "波尔图"
+   },
+   "away": {
+    "en": "CD Nacional",
+    "zh": "国民队"
+   },
+   "kickoff": "2026-12-28T20:45:00Z"
   }
  ]
 }
