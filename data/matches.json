@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-25T04:01:08Z",
- "count": 130,
+ "updatedAt": "2026-12-25T08:40:06Z",
+ "count": 132,
  "matches": [
   {
    "id": "1613730",
@@ -2211,6 +2211,40 @@
     "zh": "波蒂莫嫩塞"
    },
    "kickoff": "2026-12-27T20:30:00Z"
+  },
+  {
+   "id": "1562583",
+   "slug": "aus-syd-mac-2026-12-28",
+   "league": {
+    "en": "Australian A-League",
+    "zh": "澳超"
+   },
+   "home": {
+    "en": "Sydney FC",
+    "zh": "悉尼"
+   },
+   "away": {
+    "en": "Macarthur FC",
+    "zh": "麦克阿瑟"
+   },
+   "kickoff": "2026-12-28T08:00:00Z"
+  },
+  {
+   "id": "1613485",
+   "slug": "idn1-are-per-2026-12-28",
+   "league": {
+    "en": "Indonesia Liga 1",
+    "zh": "印尼甲"
+   },
+   "home": {
+    "en": "Arema FC",
+    "zh": "阿雷马"
+   },
+   "away": {
+    "en": "Persita Tangerang",
+    "zh": "坦格朗佩西塔"
+   },
+   "kickoff": "2026-12-28T08:30:00Z"
   }
  ]
 }
