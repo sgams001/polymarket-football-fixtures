@@ -1,92 +1,7 @@
 {
- "updatedAt": "2026-12-26T16:01:14Z",
- "count": 67,
+ "updatedAt": "2026-12-26T19:13:01Z",
+ "count": 74,
  "matches": [
-  {
-   "id": "1602601",
-   "slug": "itsb-ave-sta-2026-12-26",
-   "league": {
-    "en": "Serie B",
-    "zh": "意大利足球乙级联赛"
-   },
-   "home": {
-    "en": "US Avellino 1912",
-    "zh": "阿韦利诺1912体育联盟"
-   },
-   "away": {
-    "en": "SS Juve Stabia",
-    "zh": "尤韦斯塔比亚体育俱乐部"
-   },
-   "kickoff": "2026-12-26T16:15:00Z"
-  },
-  {
-   "id": "1593240",
-   "slug": "bel1-ohl-wes-2026-12-26",
-   "league": {
-    "en": "Belgium Pro League",
-    "zh": "比利时职业联赛"
-   },
-   "home": {
-    "en": "Oud-Heverlee Leuven",
-    "zh": "旧海弗莱鲁汶"
-   },
-   "away": {
-    "en": "KVC Westerlo",
-    "zh": "皇家韦斯特洛"
-   },
-   "kickoff": "2026-12-26T17:15:00Z"
-  },
-  {
-   "id": "1582964",
-   "slug": "epl-hul-liv-2026-12-26",
-   "league": {
-    "en": "Premier League",
-    "zh": "英超"
-   },
-   "home": {
-    "en": "Hull City AFC",
-    "zh": "赫尔城"
-   },
-   "away": {
-    "en": "Liverpool FC",
-    "zh": "利物浦"
-   },
-   "kickoff": "2026-12-26T17:30:00Z"
-  },
-  {
-   "id": "1602987",
-   "slug": "scop-kil-ran-2026-12-26",
-   "league": {
-    "en": "Scottish Premiership",
-    "zh": "苏超"
-   },
-   "home": {
-    "en": "Kilmarnock FC",
-    "zh": "基尔马诺克"
-   },
-   "away": {
-    "en": "Rangers FC",
-    "zh": "流浪者"
-   },
-   "kickoff": "2026-12-26T17:45:00Z"
-  },
-  {
-   "id": "1587787",
-   "slug": "mar1-mat-asf-2026-12-26",
-   "league": {
-    "en": "Morocco Botola Pro",
-    "zh": "摩洛哥甲"
-   },
-   "home": {
-    "en": "Moghreb Athletic Tétouan",
-    "zh": "泰特汪体育"
-   },
-   "away": {
-    "en": "AS FAR",
-    "zh": "皇家武装部队体育俱乐部"
-   },
-   "kickoff": "2026-12-26T18:00:00Z"
-  },
   {
    "id": "1588712",
    "slug": "bel1-raal-bev-2026-12-26",
@@ -220,6 +135,40 @@
    "away": {
     "en": "SCU Torreense",
     "zh": "杜连斯联盟体育会"
+   },
+   "kickoff": "2026-12-27T11:00:00Z"
+  },
+  {
+   "id": "1621286",
+   "slug": "tha1-cho-suk-2026-12-27",
+   "league": {
+    "en": "Thai League 1",
+    "zh": "泰国足球甲级联赛"
+   },
+   "home": {
+    "en": "Chonburi FC",
+    "zh": "春武里"
+   },
+   "away": {
+    "en": "Sukhothai FC",
+    "zh": "素可泰"
+   },
+   "kickoff": "2026-12-27T11:00:00Z"
+  },
+  {
+   "id": "1621287",
+   "slug": "tha1-rat-ras-2026-12-27",
+   "league": {
+    "en": "Thai League 1",
+    "zh": "泰国足球甲级联赛"
+   },
+   "home": {
+    "en": "Ratchaburi FC",
+    "zh": "拉查布里"
+   },
+   "away": {
+    "en": "Rasisalai United",
+    "zh": "拉西萨莱联队"
    },
    "kickoff": "2026-12-27T11:00:00Z"
   },
@@ -1140,6 +1089,176 @@
     "zh": "艾斯尤特石油"
    },
    "kickoff": "2026-12-29T15:00:00Z"
+  },
+  {
+   "id": "1603100",
+   "slug": "isr-iti-mpt-2026-12-29",
+   "league": {
+    "en": "Israel Premier League",
+    "zh": "以超"
+   },
+   "home": {
+    "en": "Ironi Tiberias",
+    "zh": "泰比利亚伊旺尼"
+   },
+   "away": {
+    "en": "Maccabi Petah Tikva FC",
+    "zh": "佩塔提克瓦马卡比"
+   },
+   "kickoff": "2026-12-29T17:30:00Z"
+  },
+  {
+   "id": "1603101",
+   "slug": "isr-iks-hap-2026-12-29",
+   "league": {
+    "en": "Israel Premier League",
+    "zh": "以超"
+   },
+   "home": {
+    "en": "Hapoel Ironi Kiryat Shmona FC",
+    "zh": "谢莫纳城钢铁工人"
+   },
+   "away": {
+    "en": "Hapoel Jerusalem FC",
+    "zh": "耶路撒冷夏普尔"
+   },
+   "kickoff": "2026-12-29T17:30:00Z"
+  },
+  {
+   "id": "1603102",
+   "slug": "isr-pet-mah-2026-12-29",
+   "league": {
+    "en": "Israel Premier League",
+    "zh": "以超"
+   },
+   "home": {
+    "en": "Hapoel Petah Tikva FC",
+    "zh": "佩塔提克瓦工人"
+   },
+   "away": {
+    "en": "Maccabi Haifa FC",
+    "zh": "海法马卡比"
+   },
+   "kickoff": "2026-12-29T17:45:00Z"
+  },
+  {
+   "id": "1603103",
+   "slug": "isr-bei-bns-2026-12-29",
+   "league": {
+    "en": "Israel Premier League",
+    "zh": "以超"
+   },
+   "home": {
+    "en": "Beitar Jerusalem FC",
+    "zh": "耶路撒冷贝塔尔"
+   },
+   "away": {
+    "en": "Bnei Sakhnin FC",
+    "zh": "萨赫宁队"
+   },
+   "kickoff": "2026-12-29T18:00:00Z"
+  },
+  {
+   "id": "1609700",
+   "slug": "pt2-pen-ama-2026-12-29",
+   "league": {
+    "en": "Liga Portugal 2",
+    "zh": "葡乙"
+   },
+   "home": {
+    "en": "FC Penafiel",
+    "zh": "佩纳菲耶尔"
+   },
+   "away": {
+    "en": "Amarante FC",
+    "zh": "阿马兰特"
+   },
+   "kickoff": "2026-12-29T18:00:00Z"
+  },
+  {
+   "id": "1617118",
+   "slug": "egy1-mos-ems-2026-12-29",
+   "league": {
+    "en": "egypt premier league",
+    "zh": "埃及足球甲级联赛"
+   },
+   "home": {
+    "en": "Modern SC",
+    "zh": "德累斯顿体育俱乐部"
+   },
+   "away": {
+    "en": "El Masry SC",
+    "zh": "马斯里体育俱乐部"
+   },
+   "kickoff": "2026-12-29T18:00:00Z"
+  },
+  {
+   "id": "1617119",
+   "slug": "egy1-zef-sms-2026-12-29",
+   "league": {
+    "en": "egypt premier league",
+    "zh": "埃及足球甲级联赛"
+   },
+   "home": {
+    "en": "ZED FC",
+    "zh": "ZED"
+   },
+   "away": {
+    "en": "Smouha SC",
+    "zh": "索莫哈競技俱樂部"
+   },
+   "kickoff": "2026-12-29T18:00:00Z"
+  },
+  {
+   "id": "1617137",
+   "slug": "elc-wre-bbr-2026-12-29",
+   "league": {
+    "en": "EFL Championship",
+    "zh": "英冠"
+   },
+   "home": {
+    "en": "Wrexham AFC",
+    "zh": "雷克瑟姆"
+   },
+   "away": {
+    "en": "Blackburn Rovers FC",
+    "zh": "布莱克本"
+   },
+   "kickoff": "2026-12-29T18:00:00Z"
+  },
+  {
+   "id": "1598000",
+   "slug": "por-cas-fam-2026-12-29",
+   "league": {
+    "en": "Primeira Liga",
+    "zh": "葡超"
+   },
+   "home": {
+    "en": "Casa Pia AC",
+    "zh": "卡萨皮亚"
+   },
+   "away": {
+    "en": "FC Famalicão",
+    "zh": "法马利康"
+   },
+   "kickoff": "2026-12-29T18:45:00Z"
+  },
+  {
+   "id": "1603351",
+   "slug": "enl-fgr-sol-2026-12-29",
+   "league": {
+    "en": "National League",
+    "zh": "英议联"
+   },
+   "home": {
+    "en": "Forest Green Rovers FC",
+    "zh": "森林绿流浪"
+   },
+   "away": {
+    "en": "Solihull Moors FC",
+    "zh": "索利赫尔摩尔"
+   },
+   "kickoff": "2026-12-29T19:00:00Z"
   }
  ]
 }
