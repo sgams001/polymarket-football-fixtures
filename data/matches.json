@@ -1,194 +1,7 @@
 {
- "updatedAt": "2026-12-27T17:12:18Z",
- "count": 101,
+ "updatedAt": "2026-12-27T21:41:58Z",
+ "count": 111,
  "matches": [
-  {
-   "id": "1593243",
-   "slug": "bel1-kaa-rafc-2026-12-27",
-   "league": {
-    "en": "Belgium Pro League",
-    "zh": "比利时职业联赛"
-   },
-   "home": {
-    "en": "KAA Gent",
-    "zh": "皇家根特体育俱乐部"
-   },
-   "away": {
-    "en": "Royal Antwerp FC",
-    "zh": "皇家安特卫普"
-   },
-   "kickoff": "2026-12-27T17:30:00Z"
-  },
-  {
-   "id": "1592841",
-   "slug": "mar1-wac-hua-2026-12-27",
-   "league": {
-    "en": "Morocco Botola Pro",
-    "zh": "摩洛哥甲"
-   },
-   "home": {
-    "en": "Wydad Athletic Club",
-    "zh": "卡萨布兰卡维达德竞技俱乐部"
-   },
-   "away": {
-    "en": "HUS Agadir",
-    "zh": "阿加迪尔大学医院"
-   },
-   "kickoff": "2026-12-27T18:00:00Z"
-  },
-  {
-   "id": "1592842",
-   "slug": "mar1-wst-irt-2026-12-27",
-   "league": {
-    "en": "Morocco Botola Pro",
-    "zh": "摩洛哥甲"
-   },
-   "home": {
-    "en": "Wydad Sportif Témara",
-    "zh": "泰马拉维达德体育"
-   },
-   "away": {
-    "en": "IR Tanger",
-    "zh": "坦吉尔皇家体育俱乐部"
-   },
-   "kickoff": "2026-12-27T18:00:00Z"
-  },
-  {
-   "id": "1608398",
-   "slug": "egy1-pyf-zas-2026-12-27",
-   "league": {
-    "en": "egypt premier league",
-    "zh": "埃及足球甲级联赛"
-   },
-   "home": {
-    "en": "Pyramids FC",
-    "zh": "金字塔"
-   },
-   "away": {
-    "en": "Zamalek SC",
-    "zh": "扎马莱克体育俱乐部"
-   },
-   "kickoff": "2026-12-27T18:00:00Z"
-  },
-  {
-   "id": "1608475",
-   "slug": "pt2-fel-aac-2026-12-27",
-   "league": {
-    "en": "Liga Portugal 2",
-    "zh": "葡乙"
-   },
-   "home": {
-    "en": "FC Felgueiras 1932",
-    "zh": "费尔盖拉斯 1932"
-   },
-   "away": {
-    "en": "Academica de Coimbra",
-    "zh": "科英布拉大学"
-   },
-   "kickoff": "2026-12-27T18:00:00Z"
-  },
-  {
-   "id": "1593244",
-   "slug": "bel1-yrm-zul-2026-12-27",
-   "league": {
-    "en": "Belgium Pro League",
-    "zh": "比利时职业联赛"
-   },
-   "home": {
-    "en": "Yellow-Red KV Mechelen",
-    "zh": "皇家梅赫伦"
-   },
-   "away": {
-    "en": "SV Zulte Waregem",
-    "zh": "瓦勒海姆聚尔特体育俱乐部"
-   },
-   "kickoff": "2026-12-27T18:15:00Z"
-  },
-  {
-   "id": "1608586",
-   "slug": "itsb-sam-ver-2026-12-27",
-   "league": {
-    "en": "Serie B",
-    "zh": "意大利足球乙级联赛"
-   },
-   "home": {
-    "en": "UC Sampdoria",
-    "zh": "桑普多利亚"
-   },
-   "away": {
-    "en": "Hellas Verona FC",
-    "zh": "赫拉斯维罗纳"
-   },
-   "kickoff": "2026-12-27T18:30:00Z"
-  },
-  {
-   "id": "1609424",
-   "slug": "clf-sru-mag-2026-12-27",
-   "league": {
-    "en": "Club Friendlies",
-    "zh": "按竞技荣誉排列的足球俱乐部列表"
-   },
-   "home": {
-    "en": "Sport Recife U20",
-    "zh": "累西腓体育 U20"
-   },
-   "away": {
-    "en": "Maguary",
-    "zh": "马瓜里"
-   },
-   "kickoff": "2026-12-27T18:30:00Z"
-  },
-  {
-   "id": "1588108",
-   "slug": "epl-cry-ars-2026-12-27",
-   "league": {
-    "en": "Premier League",
-    "zh": "英超"
-   },
-   "home": {
-    "en": "Crystal Palace FC",
-    "zh": "水晶宫"
-   },
-   "away": {
-    "en": "Arsenal FC",
-    "zh": "阿森纳"
-   },
-   "kickoff": "2026-12-27T19:00:00Z"
-  },
-  {
-   "id": "1593359",
-   "slug": "mar1-dhe-rsb-2026-12-27",
-   "league": {
-    "en": "Morocco Botola Pro",
-    "zh": "摩洛哥甲"
-   },
-   "home": {
-    "en": "Difaâ Hassani El Jadida",
-    "zh": "贾迪达哈桑尼防卫队"
-   },
-   "away": {
-    "en": "RS Berkane",
-    "zh": "贝尔卡尼"
-   },
-   "kickoff": "2026-12-27T20:00:00Z"
-  },
-  {
-   "id": "1609699",
-   "slug": "pt2-far-por-2026-12-27",
-   "league": {
-    "en": "Liga Portugal 2",
-    "zh": "葡乙"
-   },
-   "home": {
-    "en": "SC Farense",
-    "zh": "法鲁人体育俱乐部"
-   },
-   "away": {
-    "en": "Portimonense SAD",
-    "zh": "波蒂莫嫩塞"
-   },
-   "kickoff": "2026-12-27T20:30:00Z"
-  },
   {
    "id": "1562583",
    "slug": "aus-syd-mac-2026-12-28",
@@ -1718,6 +1531,363 @@
     "zh": "班尼亚斯俱乐部"
    },
    "kickoff": "2026-12-30T15:45:00Z"
+  },
+  {
+   "id": "1608374",
+   "slug": "isr-hh-mne-2026-12-30",
+   "league": {
+    "en": "Israel Premier League",
+    "zh": "以超"
+   },
+   "home": {
+    "en": "Hapoel Haifa FC",
+    "zh": "海法工人"
+   },
+   "away": {
+    "en": "Maccabi Netanya FC",
+    "zh": "内坦亚马加比"
+   },
+   "kickoff": "2026-12-30T17:45:00Z"
+  },
+  {
+   "id": "1608375",
+   "slug": "isr-rgg-hta-2026-12-30",
+   "league": {
+    "en": "Israel Premier League",
+    "zh": "以超"
+   },
+   "home": {
+    "en": "Hapoel Ramat Gan Givatayim FC",
+    "zh": "拉马特甘吉夫阿塔伊姆哈普尔"
+   },
+   "away": {
+    "en": "Hapoel Tel Aviv FC",
+    "zh": "特拉维夫哈普尔"
+   },
+   "kickoff": "2026-12-30T18:00:00Z"
+  },
+  {
+   "id": "1608935",
+   "slug": "clf-ctj-fcj-2026-12-30",
+   "league": {
+    "en": "Club Friendlies",
+    "zh": "按竞技荣誉排列的足球俱乐部列表"
+   },
+   "home": {
+    "en": "Club Tijuana",
+    "zh": "蒂华纳"
+   },
+   "away": {
+    "en": "FC Juarez",
+    "zh": "华雷斯"
+   },
+   "kickoff": "2026-12-30T18:00:00Z"
+  },
+  {
+   "id": "1609701",
+   "slug": "pt2-ben-spo-2026-12-30",
+   "league": {
+    "en": "Liga Portugal 2",
+    "zh": "葡乙"
+   },
+   "home": {
+    "en": "SL Benfica B",
+    "zh": "本菲卡B队"
+   },
+   "away": {
+    "en": "Sporting CP B",
+    "zh": "葡萄牙体育俱乐部B队"
+   },
+   "kickoff": "2026-12-30T18:00:00Z"
+  },
+  {
+   "id": "1609702",
+   "slug": "pt2-fei-ton-2026-12-30",
+   "league": {
+    "en": "Liga Portugal 2",
+    "zh": "葡乙"
+   },
+   "home": {
+    "en": "CD Feirense",
+    "zh": "费拉人体育俱乐部"
+   },
+   "away": {
+    "en": "CD Tondela",
+    "zh": "通德拉体育俱乐部"
+   },
+   "kickoff": "2026-12-30T18:00:00Z"
+  },
+  {
+   "id": "1608555",
+   "slug": "isr-mta-hbs-2026-12-30",
+   "league": {
+    "en": "Israel Premier League",
+    "zh": "以超"
+   },
+   "home": {
+    "en": "Maccabi Tel Aviv FC",
+    "zh": "特拉维夫马加比"
+   },
+   "away": {
+    "en": "Hapoel Be`er Sheva FC",
+    "zh": "贝尔谢巴工人"
+   },
+   "kickoff": "2026-12-30T18:30:00Z"
+  },
+  {
+   "id": "1603510",
+   "slug": "epl-ful-ars-2026-12-30",
+   "league": {
+    "en": "Premier League",
+    "zh": "英超"
+   },
+   "home": {
+    "en": "Fulham FC",
+    "zh": "富勒姆"
+   },
+   "away": {
+    "en": "Arsenal FC",
+    "zh": "阿森纳"
+   },
+   "kickoff": "2026-12-30T19:30:00Z"
+  },
+  {
+   "id": "1603511",
+   "slug": "epl-cry-bou-2026-12-30",
+   "league": {
+    "en": "Premier League",
+    "zh": "英超"
+   },
+   "home": {
+    "en": "Crystal Palace FC",
+    "zh": "水晶宫"
+   },
+   "away": {
+    "en": "AFC Bournemouth",
+    "zh": "伯恩茅斯"
+   },
+   "kickoff": "2026-12-30T19:30:00Z"
+  },
+  {
+   "id": "1603512",
+   "slug": "epl-mun-sun-2026-12-30",
+   "league": {
+    "en": "Premier League",
+    "zh": "英超"
+   },
+   "home": {
+    "en": "Manchester United FC",
+    "zh": "曼联"
+   },
+   "away": {
+    "en": "Sunderland AFC",
+    "zh": "桑德兰"
+   },
+   "kickoff": "2026-12-30T19:30:00Z"
+  },
+  {
+   "id": "1603513",
+   "slug": "epl-cov-bre-2026-12-30",
+   "league": {
+    "en": "Premier League",
+    "zh": "英超"
+   },
+   "home": {
+    "en": "Coventry City FC",
+    "zh": "考文垂城"
+   },
+   "away": {
+    "en": "Brentford FC",
+    "zh": "布伦特福德"
+   },
+   "kickoff": "2026-12-30T19:30:00Z"
+  },
+  {
+   "id": "1603514",
+   "slug": "epl-new-not-2026-12-30",
+   "league": {
+    "en": "Premier League",
+    "zh": "英超"
+   },
+   "home": {
+    "en": "Newcastle United FC",
+    "zh": "纽卡斯尔联"
+   },
+   "away": {
+    "en": "Nottingham Forest FC",
+    "zh": "诺丁汉森林"
+   },
+   "kickoff": "2026-12-30T19:30:00Z"
+  },
+  {
+   "id": "1622063",
+   "slug": "scop-abe-mot-2026-12-30",
+   "league": {
+    "en": "Scottish Premiership",
+    "zh": "苏超"
+   },
+   "home": {
+    "en": "Aberdeen FC",
+    "zh": "阿伯丁"
+   },
+   "away": {
+    "en": "Motherwell FC",
+    "zh": "莫瑟威尔"
+   },
+   "kickoff": "2026-12-30T19:45:00Z"
+  },
+  {
+   "id": "1622064",
+   "slug": "scop-dun-cel-2026-12-30",
+   "league": {
+    "en": "Scottish Premiership",
+    "zh": "苏超"
+   },
+   "home": {
+    "en": "Dundee United FC",
+    "zh": "邓迪联队"
+   },
+   "away": {
+    "en": "Celtic FC",
+    "zh": "凯尔特人"
+   },
+   "kickoff": "2026-12-30T19:45:00Z"
+  },
+  {
+   "id": "1622073",
+   "slug": "scop-joh-hmi-2026-12-30",
+   "league": {
+    "en": "Scottish Premiership",
+    "zh": "苏超"
+   },
+   "home": {
+    "en": "St Johnstone FC",
+    "zh": "圣约翰斯通"
+   },
+   "away": {
+    "en": "Heart of Midlothian FC",
+    "zh": "哈茨"
+   },
+   "kickoff": "2026-12-30T19:45:00Z"
+  },
+  {
+   "id": "1622074",
+   "slug": "scop-kil-fal-2026-12-30",
+   "league": {
+    "en": "Scottish Premiership",
+    "zh": "苏超"
+   },
+   "home": {
+    "en": "Kilmarnock FC",
+    "zh": "基尔马诺克"
+   },
+   "away": {
+    "en": "Falkirk FC",
+    "zh": "法尔柯克"
+   },
+   "kickoff": "2026-12-30T19:45:00Z"
+  },
+  {
+   "id": "1622075",
+   "slug": "scop-hib-stm-2026-12-30",
+   "league": {
+    "en": "Scottish Premiership",
+    "zh": "苏超"
+   },
+   "home": {
+    "en": "Hibernian FC",
+    "zh": "希伯尼安"
+   },
+   "away": {
+    "en": "St Mirren FC",
+    "zh": "圣米伦"
+   },
+   "kickoff": "2026-12-30T19:45:00Z"
+  },
+  {
+   "id": "1622076",
+   "slug": "scop-ran-dfc-2026-12-30",
+   "league": {
+    "en": "Scottish Premiership",
+    "zh": "苏超"
+   },
+   "home": {
+    "en": "Rangers FC",
+    "zh": "流浪者"
+   },
+   "away": {
+    "en": "Dundee FC",
+    "zh": "邓迪"
+   },
+   "kickoff": "2026-12-30T19:45:00Z"
+  },
+  {
+   "id": "1603890",
+   "slug": "por-est-alv-2026-12-30",
+   "league": {
+    "en": "Primeira Liga",
+    "zh": "葡超"
+   },
+   "home": {
+    "en": "Estoril Praia",
+    "zh": "埃斯托里尔普拉亚"
+   },
+   "away": {
+    "en": "FC Alverca",
+    "zh": "阿尔韦尔卡"
+   },
+   "kickoff": "2026-12-30T20:15:00Z"
+  },
+  {
+   "id": "1603915",
+   "slug": "epl-ast-liv-2026-12-30",
+   "league": {
+    "en": "Premier League",
+    "zh": "英超"
+   },
+   "home": {
+    "en": "Aston Villa FC",
+    "zh": "阿斯顿维拉"
+   },
+   "away": {
+    "en": "Liverpool FC",
+    "zh": "利物浦"
+   },
+   "kickoff": "2026-12-30T20:15:00Z"
+  },
+  {
+   "id": "1603916",
+   "slug": "epl-ips-che-2026-12-30",
+   "league": {
+    "en": "Premier League",
+    "zh": "英超"
+   },
+   "home": {
+    "en": "Ipswich Town FC",
+    "zh": "伊普斯维奇"
+   },
+   "away": {
+    "en": "Chelsea FC",
+    "zh": "切尔西"
+   },
+   "kickoff": "2026-12-30T20:15:00Z"
+  },
+  {
+   "id": "1609703",
+   "slug": "pt2-lfc-ul-2026-12-30",
+   "league": {
+    "en": "Liga Portugal 2",
+    "zh": "葡乙"
+   },
+   "home": {
+    "en": "Lusitania FC Lourosa",
+    "zh": "卢罗萨卢西塔尼亚"
+   },
+   "away": {
+    "en": "UD Leiria",
+    "zh": "莱里亚体育"
+   },
+   "kickoff": "2026-12-30T20:15:00Z"
   }
  ]
 }
