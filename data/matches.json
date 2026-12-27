@@ -1,41 +1,7 @@
 {
- "updatedAt": "2026-12-27T16:01:06Z",
- "count": 102,
+ "updatedAt": "2026-12-27T17:12:18Z",
+ "count": 101,
  "matches": [
-  {
-   "id": "1607918",
-   "slug": "itsb-ces-pis-2026-12-27",
-   "league": {
-    "en": "Serie B",
-    "zh": "意大利足球乙级联赛"
-   },
-   "home": {
-    "en": "Cesena FC",
-    "zh": "切塞纳"
-   },
-   "away": {
-    "en": "Pisa SC",
-    "zh": "比萨体育俱乐部"
-   },
-   "kickoff": "2026-12-27T16:15:00Z"
-  },
-  {
-   "id": "1587419",
-   "slug": "epl-mun-not-2026-12-27",
-   "league": {
-    "en": "Premier League",
-    "zh": "英超"
-   },
-   "home": {
-    "en": "Manchester United FC",
-    "zh": "曼联"
-   },
-   "away": {
-    "en": "Nottingham Forest FC",
-    "zh": "诺丁汉森林"
-   },
-   "kickoff": "2026-12-27T16:30:00Z"
-  },
   {
    "id": "1593243",
    "slug": "bel1-kaa-rafc-2026-12-27",
@@ -256,6 +222,23 @@
     "zh": "坦格朗佩西塔"
    },
    "kickoff": "2026-12-28T08:30:00Z"
+  },
+  {
+   "id": "1626346",
+   "slug": "idn1-sam-mau-2026-12-28",
+   "league": {
+    "en": "Indonesia Liga 1",
+    "zh": "印尼甲"
+   },
+   "home": {
+    "en": "Borneo Samarinda",
+    "zh": "婆罗洲三马林达"
+   },
+   "away": {
+    "en": "Madura United",
+    "zh": "马都拉联"
+   },
+   "kickoff": "2026-12-28T12:00:00Z"
   },
   {
    "id": "1597111",
