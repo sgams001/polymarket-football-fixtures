@@ -1,58 +1,7 @@
 {
- "updatedAt": "2026-12-27T04:01:01Z",
- "count": 111,
+ "updatedAt": "2026-12-27T10:50:18Z",
+ "count": 109,
  "matches": [
-  {
-   "id": "1557045",
-   "slug": "aus-mct-auc-2026-12-27",
-   "league": {
-    "en": "Australian A-League",
-    "zh": "澳超"
-   },
-   "home": {
-    "en": "Melbourne City FC",
-    "zh": "墨尔本城"
-   },
-   "away": {
-    "en": "Auckland FC",
-    "zh": "奥克兰"
-   },
-   "kickoff": "2026-12-27T07:00:00Z"
-  },
-  {
-   "id": "1609179",
-   "slug": "idn1-bpi-pke-2026-12-27",
-   "league": {
-    "en": "Indonesia Liga 1",
-    "zh": "印尼甲"
-   },
-   "home": {
-    "en": "Bhayangkara Presisi Lampung FC",
-    "zh": "巴杨卡拉泗水联"
-   },
-   "away": {
-    "en": "Persik Kediri",
-    "zh": "佩斯克谏义里"
-   },
-   "kickoff": "2026-12-27T08:30:00Z"
-  },
-  {
-   "id": "1557046",
-   "slug": "aus-ade-ccm-2026-12-27",
-   "league": {
-    "en": "Australian A-League",
-    "zh": "澳超"
-   },
-   "home": {
-    "en": "Adelaide United FC",
-    "zh": "阿德莱德联"
-   },
-   "away": {
-    "en": "Central Coast Mariners FC",
-    "zh": "中央海岸水手"
-   },
-   "kickoff": "2026-12-27T09:00:00Z"
-  },
   {
    "id": "1594258",
    "slug": "pt2-cha-tor-2026-12-27",
@@ -1888,6 +1837,23 @@
     "zh": "葡萄牙体育"
    },
    "kickoff": "2026-12-29T20:45:00Z"
+  },
+  {
+   "id": "1573793",
+   "slug": "aus-bri-per-2026-12-30",
+   "league": {
+    "en": "Australian A-League",
+    "zh": "澳超"
+   },
+   "home": {
+    "en": "Brisbane Roar FC",
+    "zh": "布里斯班狮吼"
+   },
+   "away": {
+    "en": "Perth Glory FC",
+    "zh": "珀斯光荣"
+   },
+   "kickoff": "2026-12-30T08:40:00Z"
   }
  ]
 }
