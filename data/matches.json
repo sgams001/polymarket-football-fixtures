@@ -1,41 +1,7 @@
 {
- "updatedAt": "2026-12-28T04:01:06Z",
- "count": 111,
+ "updatedAt": "2026-12-28T09:01:44Z",
+ "count": 110,
  "matches": [
-  {
-   "id": "1562583",
-   "slug": "aus-syd-mac-2026-12-28",
-   "league": {
-    "en": "Australian A-League",
-    "zh": "澳超"
-   },
-   "home": {
-    "en": "Sydney FC",
-    "zh": "悉尼"
-   },
-   "away": {
-    "en": "Macarthur FC",
-    "zh": "麦克阿瑟"
-   },
-   "kickoff": "2026-12-28T08:00:00Z"
-  },
-  {
-   "id": "1613485",
-   "slug": "idn1-are-per-2026-12-28",
-   "league": {
-    "en": "Indonesia Liga 1",
-    "zh": "印尼甲"
-   },
-   "home": {
-    "en": "Arema FC",
-    "zh": "阿雷马"
-   },
-   "away": {
-    "en": "Persita Tangerang",
-    "zh": "坦格朗佩西塔"
-   },
-   "kickoff": "2026-12-28T08:30:00Z"
-  },
   {
    "id": "1626346",
    "slug": "idn1-sam-mau-2026-12-28",
@@ -1888,6 +1854,23 @@
     "zh": "莱里亚体育"
    },
    "kickoff": "2026-12-30T20:15:00Z"
+  },
+  {
+   "id": "1579397",
+   "slug": "aus-ccm-mct-2026-12-31",
+   "league": {
+    "en": "Australian A-League",
+    "zh": "澳超"
+   },
+   "home": {
+    "en": "Central Coast Mariners FC",
+    "zh": "中央海岸水手"
+   },
+   "away": {
+    "en": "Melbourne City FC",
+    "zh": "墨尔本城"
+   },
+   "kickoff": "2026-12-31T08:00:00Z"
   }
  ]
 }
