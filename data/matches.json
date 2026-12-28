@@ -1,75 +1,7 @@
 {
- "updatedAt": "2026-12-28T16:01:03Z",
- "count": 89,
+ "updatedAt": "2026-12-28T20:28:01Z",
+ "count": 92,
  "matches": [
-  {
-   "id": "1592953",
-   "slug": "por-csm-scb-2026-12-28",
-   "league": {
-    "en": "Primeira Liga",
-    "zh": "葡超"
-   },
-   "home": {
-    "en": "CS Marítimo",
-    "zh": "马里迪莫"
-   },
-   "away": {
-    "en": "SC Braga",
-    "zh": "布拉加体育俱乐部"
-   },
-   "kickoff": "2026-12-28T18:00:00Z"
-  },
-  {
-   "id": "1612698",
-   "slug": "egy1-elq-pet-2026-12-28",
-   "league": {
-    "en": "egypt premier league",
-    "zh": "埃及足球甲级联赛"
-   },
-   "home": {
-    "en": "El Qanah SC",
-    "zh": "伊斯梅利亚运河俱乐部"
-   },
-   "away": {
-    "en": "Montakhab Suez Petrojet",
-    "zh": "蒙塔卡布·苏伊士·佩特罗杰特"
-   },
-   "kickoff": "2026-12-28T18:00:00Z"
-  },
-  {
-   "id": "1612699",
-   "slug": "egy1-eas-eis-2026-12-28",
-   "league": {
-    "en": "egypt premier league",
-    "zh": "埃及足球甲级联赛"
-   },
-   "home": {
-    "en": "El Ahly SC",
-    "zh": "国民体育俱乐部 (埃及)"
-   },
-   "away": {
-    "en": "El Ittihad SC El Iskandary",
-    "zh": "亚历山大国民俱乐部"
-   },
-   "kickoff": "2026-12-28T18:00:00Z"
-  },
-  {
-   "id": "1592954",
-   "slug": "por-gil-aro-2026-12-28",
-   "league": {
-    "en": "Primeira Liga",
-    "zh": "葡超"
-   },
-   "home": {
-    "en": "Gil Vicente FC",
-    "zh": "吉尔维森特"
-   },
-   "away": {
-    "en": "FC Arouca",
-    "zh": "阿鲁卡"
-   },
-   "kickoff": "2026-12-28T18:45:00Z"
-  },
   {
    "id": "1593470",
    "slug": "por-por-nac-2026-12-28",
@@ -955,6 +887,91 @@
    "kickoff": "2026-12-29T19:45:00Z"
   },
   {
+   "id": "1631739",
+   "slug": "nirl1-bal-ban-2026-12-29",
+   "league": {
+    "en": "NIFL Premiership",
+    "zh": "北爱超"
+   },
+   "home": {
+    "en": "Ballymena United",
+    "zh": "巴利米纳联"
+   },
+   "away": {
+    "en": "Bangor FC",
+    "zh": "班戈"
+   },
+   "kickoff": "2026-12-29T19:45:00Z"
+  },
+  {
+   "id": "1631752",
+   "slug": "nirl1-cli-dus-2026-12-29",
+   "league": {
+    "en": "NIFL Premiership",
+    "zh": "北爱超"
+   },
+   "home": {
+    "en": "Cliftonville FC",
+    "zh": "克里夫顿维尔"
+   },
+   "away": {
+    "en": "Dungannon Swifts",
+    "zh": "邓根伦"
+   },
+   "kickoff": "2026-12-29T19:45:00Z"
+  },
+  {
+   "id": "1631759",
+   "slug": "nirl1-lim-cru-2026-12-29",
+   "league": {
+    "en": "NIFL Premiership",
+    "zh": "北爱超"
+   },
+   "home": {
+    "en": "Limavady United FC",
+    "zh": "利马瓦迪联"
+   },
+   "away": {
+    "en": "Crusaders FC",
+    "zh": "十字军"
+   },
+   "kickoff": "2026-12-29T19:45:00Z"
+  },
+  {
+   "id": "1631760",
+   "slug": "nirl1-lin-col-2026-12-29",
+   "league": {
+    "en": "NIFL Premiership",
+    "zh": "北爱超"
+   },
+   "home": {
+    "en": "Linfield FC",
+    "zh": "林菲尔德"
+   },
+   "away": {
+    "en": "Coleraine FC",
+    "zh": "科尔雷恩"
+   },
+   "kickoff": "2026-12-29T19:45:00Z"
+  },
+  {
+   "id": "1631761",
+   "slug": "nirl1-por-lar-2026-12-29",
+   "league": {
+    "en": "NIFL Premiership",
+    "zh": "北爱超"
+   },
+   "home": {
+    "en": "Portadown FC",
+    "zh": "波塔当"
+   },
+   "away": {
+    "en": "Larne FC",
+    "zh": "拉恩"
+   },
+   "kickoff": "2026-12-29T19:45:00Z"
+  },
+  {
    "id": "1603858",
    "slug": "el1-rea-pet-2026-12-29",
    "league": {
@@ -1380,6 +1397,23 @@
    "kickoff": "2026-12-30T19:45:00Z"
   },
   {
+   "id": "1631762",
+   "slug": "nirl1-car-gle-2026-12-30",
+   "league": {
+    "en": "NIFL Premiership",
+    "zh": "北爱超"
+   },
+   "home": {
+    "en": "Carrick Rangers",
+    "zh": "卡域克流浪"
+   },
+   "away": {
+    "en": "Glentoran FC",
+    "zh": "格伦杜兰"
+   },
+   "kickoff": "2026-12-30T19:45:00Z"
+  },
+  {
    "id": "1603890",
    "slug": "por-est-alv-2026-12-30",
    "league": {
@@ -1514,6 +1548,23 @@
     "zh": "卡塔尔体育会"
    },
    "kickoff": "2026-12-31T15:10:00Z"
+  },
+  {
+   "id": "1626642",
+   "slug": "spl-ith-taa-2026-12-31",
+   "league": {
+    "en": "Saudi Professional League",
+    "zh": "沙特联"
+   },
+   "home": {
+    "en": "Al Ittihad Saudi Club",
+    "zh": "亚历山大联"
+   },
+   "away": {
+    "en": "Al Taawoun Saudi Club",
+    "zh": "布赖代合作"
+   },
+   "kickoff": "2026-12-31T17:00:00Z"
   }
  ]
 }
