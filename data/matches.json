@@ -1,415 +1,7 @@
 {
- "updatedAt": "2026-12-28T09:01:44Z",
- "count": 110,
+ "updatedAt": "2026-12-28T16:01:03Z",
+ "count": 89,
  "matches": [
-  {
-   "id": "1626346",
-   "slug": "idn1-sam-mau-2026-12-28",
-   "league": {
-    "en": "Indonesia Liga 1",
-    "zh": "印尼甲"
-   },
-   "home": {
-    "en": "Borneo Samarinda",
-    "zh": "婆罗洲三马林达"
-   },
-   "away": {
-    "en": "Madura United",
-    "zh": "马都拉联"
-   },
-   "kickoff": "2026-12-28T12:00:00Z"
-  },
-  {
-   "id": "1597111",
-   "slug": "enl-fyl-gat-2026-12-28",
-   "league": {
-    "en": "National League",
-    "zh": "英议联"
-   },
-   "home": {
-    "en": "AFC Fylde",
-    "zh": "法尔德"
-   },
-   "away": {
-    "en": "Gateshead FC",
-    "zh": "盖茨黑德"
-   },
-   "kickoff": "2026-12-28T15:00:00Z"
-  },
-  {
-   "id": "1597112",
-   "slug": "enl-alt-bar-2026-12-28",
-   "league": {
-    "en": "National League",
-    "zh": "英议联"
-   },
-   "home": {
-    "en": "Altrincham FC",
-    "zh": "奥特林查姆"
-   },
-   "away": {
-    "en": "Barrow AFC",
-    "zh": "巴罗"
-   },
-   "kickoff": "2026-12-28T15:00:00Z"
-  },
-  {
-   "id": "1597113",
-   "slug": "enl-hor-bor-2026-12-28",
-   "league": {
-    "en": "National League",
-    "zh": "英议联"
-   },
-   "home": {
-    "en": "Hornchurch FC",
-    "zh": "霍恩彻奇"
-   },
-   "away": {
-    "en": "Boreham Wood FC",
-    "zh": "博勒姆伍德"
-   },
-   "kickoff": "2026-12-28T15:00:00Z"
-  },
-  {
-   "id": "1597122",
-   "slug": "enl-wor-ald-2026-12-28",
-   "league": {
-    "en": "National League",
-    "zh": "英议联"
-   },
-   "home": {
-    "en": "Worthing FC",
-    "zh": "沃辛"
-   },
-   "away": {
-    "en": "Aldershot Town FC",
-    "zh": "艾迪索特镇"
-   },
-   "kickoff": "2026-12-28T15:00:00Z"
-  },
-  {
-   "id": "1597123",
-   "slug": "enl-wok-yeo-2026-12-28",
-   "league": {
-    "en": "National League",
-    "zh": "英议联"
-   },
-   "home": {
-    "en": "Woking FC",
-    "zh": "沃金"
-   },
-   "away": {
-    "en": "Yeovil Town FC",
-    "zh": "约维尔"
-   },
-   "kickoff": "2026-12-28T15:00:00Z"
-  },
-  {
-   "id": "1597124",
-   "slug": "enl-hal-scu-2026-12-28",
-   "league": {
-    "en": "National League",
-    "zh": "英议联"
-   },
-   "home": {
-    "en": "FC Halifax Town",
-    "zh": "哈利法克斯镇"
-   },
-   "away": {
-    "en": "Scunthorpe United FC",
-    "zh": "斯坎索普联"
-   },
-   "kickoff": "2026-12-28T15:00:00Z"
-  },
-  {
-   "id": "1597125",
-   "slug": "enl-sut-sou-2026-12-28",
-   "league": {
-    "en": "National League",
-    "zh": "英议联"
-   },
-   "home": {
-    "en": "Sutton United FC",
-    "zh": "萨顿联"
-   },
-   "away": {
-    "en": "Southend United FC",
-    "zh": "绍森德"
-   },
-   "kickoff": "2026-12-28T15:00:00Z"
-  },
-  {
-   "id": "1597126",
-   "slug": "enl-tam-kid-2026-12-28",
-   "league": {
-    "en": "National League",
-    "zh": "英议联"
-   },
-   "home": {
-    "en": "Tamworth FC",
-    "zh": "塔姆沃思"
-   },
-   "away": {
-    "en": "Kidderminster Harriers FC",
-    "zh": "基德明斯特鹞鹰"
-   },
-   "kickoff": "2026-12-28T15:00:00Z"
-  },
-  {
-   "id": "1597127",
-   "slug": "enl-car-har-2026-12-28",
-   "league": {
-    "en": "National League",
-    "zh": "英议联"
-   },
-   "home": {
-    "en": "Carlisle United FC",
-    "zh": "卡莱尔联"
-   },
-   "away": {
-    "en": "Hartlepool United FC",
-    "zh": "哈特尔普尔联"
-   },
-   "kickoff": "2026-12-28T15:00:00Z"
-  },
-  {
-   "id": "1612201",
-   "slug": "egy1-egs-gem-2026-12-28",
-   "league": {
-    "en": "egypt premier league",
-    "zh": "埃及足球甲级联赛"
-   },
-   "home": {
-    "en": "El Gouna SC",
-    "zh": "国民体育俱乐部 (埃及)"
-   },
-   "away": {
-    "en": "Ghazl El Mahalla SC",
-    "zh": "加斯马哈拉体育会"
-   },
-   "kickoff": "2026-12-28T15:00:00Z"
-  },
-  {
-   "id": "1612202",
-   "slug": "egy1-eme-aqs-2026-12-28",
-   "league": {
-    "en": "egypt premier league",
-    "zh": "埃及足球甲级联赛"
-   },
-   "home": {
-    "en": "El Mokawloon El Arab SC",
-    "zh": "阿拉伯承包商体育俱乐部"
-   },
-   "away": {
-    "en": "Abo Qir Semad SC",
-    "zh": "阿布基尔塞马德体育俱乐部"
-   },
-   "kickoff": "2026-12-28T15:00:00Z"
-  },
-  {
-   "id": "1625275",
-   "slug": "nls-tot-far-2026-12-28",
-   "league": {
-    "en": "National League South",
-    "zh": "英格兰全国联赛南"
-   },
-   "home": {
-    "en": "AFC Totton",
-    "zh": "托顿"
-   },
-   "away": {
-    "en": "Farnborough FC",
-    "zh": "法恩堡"
-   },
-   "kickoff": "2026-12-28T15:00:00Z"
-  },
-  {
-   "id": "1625276",
-   "slug": "nls-bil-cc-2026-12-28",
-   "league": {
-    "en": "National League South",
-    "zh": "英格兰全国联赛南"
-   },
-   "home": {
-    "en": "Billericay Town",
-    "zh": "比勒里基"
-   },
-   "away": {
-    "en": "Chelmsford City",
-    "zh": "灿斯福特城"
-   },
-   "kickoff": "2026-12-28T15:00:00Z"
-  },
-  {
-   "id": "1625277",
-   "slug": "nls-bra-fol-2026-12-28",
-   "league": {
-    "en": "National League South",
-    "zh": "英格兰全国联赛南"
-   },
-   "home": {
-    "en": "Braintree Town FC",
-    "zh": "布伦特里镇"
-   },
-   "away": {
-    "en": "Folkestone Invicta",
-    "zh": "福克斯通英维克塔"
-   },
-   "kickoff": "2026-12-28T15:00:00Z"
-  },
-  {
-   "id": "1625278",
-   "slug": "nls-che-slo-2026-12-28",
-   "league": {
-    "en": "National League South",
-    "zh": "英格兰全国联赛南"
-   },
-   "home": {
-    "en": "Chesham United",
-    "zh": "切舍姆联"
-   },
-   "away": {
-    "en": "Slough Town",
-    "zh": "斯劳镇"
-   },
-   "kickoff": "2026-12-28T15:00:00Z"
-  },
-  {
-   "id": "1625279",
-   "slug": "nls-dag-mai-2026-12-28",
-   "league": {
-    "en": "National League South",
-    "zh": "英格兰全国联赛南"
-   },
-   "home": {
-    "en": "Dagenham and Redbridge FC",
-    "zh": "达根汉姆和雷德布里奇"
-   },
-   "away": {
-    "en": "Maidstone United FC",
-    "zh": "梅德斯通联"
-   },
-   "kickoff": "2026-12-28T15:00:00Z"
-  },
-  {
-   "id": "1625280",
-   "slug": "nls-dov-ebb-2026-12-28",
-   "league": {
-    "en": "National League South",
-    "zh": "英格兰全国联赛南"
-   },
-   "home": {
-    "en": "Dover Athletic FC",
-    "zh": "多佛竞技"
-   },
-   "away": {
-    "en": "Ebbsfleet United FC",
-    "zh": "埃布斯弗利特联"
-   },
-   "kickoff": "2026-12-28T15:00:00Z"
-  },
-  {
-   "id": "1625281",
-   "slug": "nls-ft-dor-2026-12-28",
-   "league": {
-    "en": "National League South",
-    "zh": "英格兰全国联赛南"
-   },
-   "home": {
-    "en": "Farnham Town",
-    "zh": "法纳姆镇"
-   },
-   "away": {
-    "en": "Dorking Wanderers",
-    "zh": "多金流浪者"
-   },
-   "kickoff": "2026-12-28T15:00:00Z"
-  },
-  {
-   "id": "1625282",
-   "slug": "nls-ham-hht-2026-12-28",
-   "league": {
-    "en": "National League South",
-    "zh": "英格兰全国联赛南"
-   },
-   "home": {
-    "en": "Hampton & Richmond Borough",
-    "zh": "汉普顿列治蒙堡"
-   },
-   "away": {
-    "en": "Hemel Hempstead Town",
-    "zh": "亨默亨普斯特德"
-   },
-   "kickoff": "2026-12-28T15:00:00Z"
-  },
-  {
-   "id": "1625283",
-   "slug": "nls-hfc-ton-2026-12-28",
-   "league": {
-    "en": "National League South",
-    "zh": "英格兰全国联赛南"
-   },
-   "home": {
-    "en": "Horsham FC",
-    "zh": "霍舍姆"
-   },
-   "away": {
-    "en": "Tonbridge Angels",
-    "zh": "汤布里奇天使"
-   },
-   "kickoff": "2026-12-28T15:00:00Z"
-  },
-  {
-   "id": "1625284",
-   "slug": "nls-mu-wal-2026-12-28",
-   "league": {
-    "en": "National League South",
-    "zh": "英格兰全国联赛南"
-   },
-   "home": {
-    "en": "Maidenhead United FC",
-    "zh": "梅登黑德联"
-   },
-   "away": {
-    "en": "Walton and Hersham FC",
-    "zh": "沃尔顿和赫舍姆"
-   },
-   "kickoff": "2026-12-28T15:00:00Z"
-  },
-  {
-   "id": "1625285",
-   "slug": "nls-tor-sal-2026-12-28",
-   "league": {
-    "en": "National League South",
-    "zh": "英格兰全国联赛南"
-   },
-   "home": {
-    "en": "Torquay United",
-    "zh": "托奎联"
-   },
-   "away": {
-    "en": "Salisbury FC",
-    "zh": "索尔兹伯里"
-   },
-   "kickoff": "2026-12-28T15:00:00Z"
-  },
-  {
-   "id": "1625286",
-   "slug": "nls-wsm-tru-2026-12-28",
-   "league": {
-    "en": "National League South",
-    "zh": "英格兰全国联赛南"
-   },
-   "home": {
-    "en": "Weston-super-Mare",
-    "zh": "滨海韦斯顿"
-   },
-   "away": {
-    "en": "Truro City",
-    "zh": "特鲁罗城"
-   },
-   "kickoff": "2026-12-28T15:00:00Z"
-  },
   {
    "id": "1592953",
    "slug": "por-csm-scb-2026-12-28",
@@ -1871,6 +1463,57 @@
     "zh": "墨尔本城"
    },
    "kickoff": "2026-12-31T08:00:00Z"
+  },
+  {
+   "id": "1625244",
+   "slug": "ptc-fel-eda-2026-12-31",
+   "league": {
+    "en": "Taca de Portugal",
+    "zh": "葡萄牙杯"
+   },
+   "home": {
+    "en": "FC Felgueiras",
+    "zh": "费尔盖拉斯"
+   },
+   "away": {
+    "en": "CF Estrela da Amadora",
+    "zh": "阿马多拉之星"
+   },
+   "kickoff": "2026-12-31T11:00:00Z"
+  },
+  {
+   "id": "1625700",
+   "slug": "spl-ett-fay-2026-12-31",
+   "league": {
+    "en": "Saudi Professional League",
+    "zh": "沙特联"
+   },
+   "home": {
+    "en": "Al Ettifaq Saudi Club",
+    "zh": "达曼协定"
+   },
+   "away": {
+    "en": "Al Fayha Saudi Club",
+    "zh": "费哈"
+   },
+   "kickoff": "2026-12-31T13:10:00Z"
+  },
+  {
+   "id": "1626118",
+   "slug": "spl-kho-haz-2026-12-31",
+   "league": {
+    "en": "Saudi Professional League",
+    "zh": "沙特联"
+   },
+   "home": {
+    "en": "Al Kholood Saudi Club",
+    "zh": "拉斯永恒"
+   },
+   "away": {
+    "en": "Al Hazem SC",
+    "zh": "卡塔尔体育会"
+   },
+   "kickoff": "2026-12-31T15:10:00Z"
   }
  ]
 }
