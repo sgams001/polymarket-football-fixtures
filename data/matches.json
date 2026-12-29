@@ -1,24 +1,7 @@
 {
- "updatedAt": "2026-12-29T04:01:09Z",
+ "updatedAt": "2026-12-29T11:50:52Z",
  "count": 96,
  "matches": [
-  {
-   "id": "1568215",
-   "slug": "aus-vic-wel-2026-12-29",
-   "league": {
-    "en": "Australian A-League",
-    "zh": "澳超"
-   },
-   "home": {
-    "en": "Melbourne Victory FC",
-    "zh": "墨尔本胜利"
-   },
-   "away": {
-    "en": "Wellington Phoenix FC",
-    "zh": "惠灵顿凤凰"
-   },
-   "kickoff": "2026-12-29T08:45:00Z"
-  },
   {
    "id": "1613483",
    "slug": "uae1-dub-khf-2026-12-29",
@@ -1633,6 +1616,23 @@
     "zh": "阿德莱德联"
    },
    "kickoff": "2027-01-01T04:00:00Z"
+  },
+  {
+   "id": "1583900",
+   "slug": "aus-wsw-mac-2027-01-01",
+   "league": {
+    "en": "Australian A-League",
+    "zh": "澳超"
+   },
+   "home": {
+    "en": "Western Sydney Wanderers FC",
+    "zh": "西悉尼流浪者"
+   },
+   "away": {
+    "en": "Macarthur FC",
+    "zh": "麦克阿瑟"
+   },
+   "kickoff": "2027-01-01T08:00:00Z"
   }
  ]
 }
