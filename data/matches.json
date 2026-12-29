@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-29T03:19:09Z",
- "count": 95,
+ "updatedAt": "2026-12-29T04:01:09Z",
+ "count": 96,
  "matches": [
   {
    "id": "1568215",
@@ -1616,6 +1616,23 @@
     "zh": "布赖代合作"
    },
    "kickoff": "2026-12-31T17:00:00Z"
+  },
+  {
+   "id": "1583899",
+   "slug": "aus-auc-ade-2026-12-31",
+   "league": {
+    "en": "Australian A-League",
+    "zh": "澳超"
+   },
+   "home": {
+    "en": "Auckland FC",
+    "zh": "奥克兰"
+   },
+   "away": {
+    "en": "Adelaide United FC",
+    "zh": "阿德莱德联"
+   },
+   "kickoff": "2027-01-01T04:00:00Z"
   }
  ]
 }
