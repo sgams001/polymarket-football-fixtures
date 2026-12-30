@@ -1,24 +1,7 @@
 {
- "updatedAt": "2026-12-30T04:00:54Z",
+ "updatedAt": "2026-12-30T08:49:14Z",
  "count": 74,
  "matches": [
-  {
-   "id": "1573793",
-   "slug": "aus-bri-per-2026-12-30",
-   "league": {
-    "en": "Australian A-League",
-    "zh": "澳超"
-   },
-   "home": {
-    "en": "Brisbane Roar FC",
-    "zh": "布里斯班狮吼"
-   },
-   "away": {
-    "en": "Perth Glory FC",
-    "zh": "珀斯光荣"
-   },
-   "kickoff": "2026-12-30T08:40:00Z"
-  },
   {
    "id": "1635980",
    "slug": "tha1-bur-pau-2026-12-30",
@@ -1259,6 +1242,23 @@
     "zh": "纽卡斯尔联喷气机"
    },
    "kickoff": "2027-01-02T04:00:00Z"
+  },
+  {
+   "id": "1588677",
+   "slug": "aus-syd-bri-2027-01-02",
+   "league": {
+    "en": "Australian A-League",
+    "zh": "澳超"
+   },
+   "home": {
+    "en": "Sydney FC",
+    "zh": "悉尼"
+   },
+   "away": {
+    "en": "Brisbane Roar FC",
+    "zh": "布里斯班狮吼"
+   },
+   "kickoff": "2027-01-02T08:40:00Z"
   }
  ]
 }
