@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-30T01:00:25Z",
- "count": 73,
+ "updatedAt": "2026-12-30T04:00:54Z",
+ "count": 74,
  "matches": [
   {
    "id": "1573793",
@@ -1242,6 +1242,23 @@
     "zh": "埃弗顿"
    },
    "kickoff": "2027-01-01T20:00:00Z"
+  },
+  {
+   "id": "1588676",
+   "slug": "aus-wel-new-2027-01-01",
+   "league": {
+    "en": "Australian A-League",
+    "zh": "澳超"
+   },
+   "home": {
+    "en": "Wellington Phoenix FC",
+    "zh": "惠灵顿凤凰"
+   },
+   "away": {
+    "en": "Newcastle United Jets FC",
+    "zh": "纽卡斯尔联喷气机"
+   },
+   "kickoff": "2027-01-02T04:00:00Z"
   }
  ]
 }
