@@ -1,24 +1,7 @@
 {
- "updatedAt": "2026-12-30T22:34:54Z",
- "count": 133,
+ "updatedAt": "2026-12-31T03:15:49Z",
+ "count": 132,
  "matches": [
-  {
-   "id": "1641016",
-   "slug": "fpd-car-sap-2026-12-30",
-   "league": {
-    "en": "Liga Promerica",
-    "zh": "哥斯达黎加足球甲级联赛"
-   },
-   "home": {
-    "en": "CS Cartaginés",
-    "zh": "卡达真尼斯体育会"
-   },
-   "away": {
-    "en": "Deportivo Saprissa",
-    "zh": "萨普里萨体育俱乐部"
-   },
-   "kickoff": "2026-12-31T02:00:00Z"
-  },
   {
    "id": "1579397",
    "slug": "aus-ccm-mct-2026-12-31",
