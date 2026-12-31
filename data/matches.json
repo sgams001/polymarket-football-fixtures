@@ -1,24 +1,7 @@
 {
- "updatedAt": "2026-12-31T16:01:09Z",
- "count": 162,
+ "updatedAt": "2026-12-31T19:15:09Z",
+ "count": 178,
  "matches": [
-  {
-   "id": "1626642",
-   "slug": "spl-ith-taa-2026-12-31",
-   "league": {
-    "en": "Saudi Professional League",
-    "zh": "沙特联"
-   },
-   "home": {
-    "en": "Al Ittihad Saudi Club",
-    "zh": "亚历山大联"
-   },
-   "away": {
-    "en": "Al Taawoun Saudi Club",
-    "zh": "布赖代合作"
-   },
-   "kickoff": "2026-12-31T17:00:00Z"
-  },
   {
    "id": "1583899",
    "slug": "aus-auc-ade-2026-12-31",
@@ -2755,6 +2738,295 @@
     "zh": "图尔加体育联盟"
    },
    "kickoff": "2027-01-03T16:00:00Z"
+  },
+  {
+   "id": "1621354",
+   "slug": "fl1-pfc-hac-2027-01-03",
+   "league": {
+    "en": "Ligue 1",
+    "zh": "法甲"
+   },
+   "home": {
+    "en": "Paris FC",
+    "zh": "巴黎"
+   },
+   "away": {
+    "en": "Le Havre AC",
+    "zh": "勒阿弗尔"
+   },
+   "kickoff": "2027-01-03T16:15:00Z"
+  },
+  {
+   "id": "1621363",
+   "slug": "fl1-lil-str-2027-01-03",
+   "league": {
+    "en": "Ligue 1",
+    "zh": "法甲"
+   },
+   "home": {
+    "en": "Lille OSC",
+    "zh": "里尔"
+   },
+   "away": {
+    "en": "RC Strasbourg Alsace",
+    "zh": "斯特拉斯堡"
+   },
+   "kickoff": "2027-01-03T16:15:00Z"
+  },
+  {
+   "id": "1621455",
+   "slug": "epl-mac-tot-2027-01-03",
+   "league": {
+    "en": "Premier League",
+    "zh": "英超"
+   },
+   "home": {
+    "en": "Manchester City FC",
+    "zh": "曼城"
+   },
+   "away": {
+    "en": "Tottenham Hotspur FC",
+    "zh": "托特纳姆热刺"
+   },
+   "kickoff": "2027-01-03T16:30:00Z"
+  },
+  {
+   "id": "1626553",
+   "slug": "serc-acr-alc-2027-01-03",
+   "league": {
+    "en": "Serie C",
+    "zh": "意丙"
+   },
+   "home": {
+    "en": "AC Renate",
+    "zh": "雷纳泰"
+   },
+   "away": {
+    "en": "Alcione Milano",
+    "zh": "米兰阿尔西奥内"
+   },
+   "kickoff": "2027-01-03T16:30:00Z"
+  },
+  {
+   "id": "1626554",
+   "slug": "serc-per-cit-2027-01-03",
+   "league": {
+    "en": "Serie C",
+    "zh": "意丙"
+   },
+   "home": {
+    "en": "US Pergolettese Crema",
+    "zh": "美国佩尔戈莱泰塞克雷马"
+   },
+   "away": {
+    "en": "AS Cittadella",
+    "zh": "奇塔代拉体育俱乐部"
+   },
+   "kickoff": "2027-01-03T16:30:00Z"
+  },
+  {
+   "id": "1626555",
+   "slug": "serc-des-ver-2027-01-03",
+   "league": {
+    "en": "Serie C",
+    "zh": "意丙"
+   },
+   "home": {
+    "en": "Calcio Desenzano",
+    "zh": "登泽扎诺"
+   },
+   "away": {
+    "en": "Pro Vercelli 1892",
+    "zh": "普罗韦尔切利"
+   },
+   "kickoff": "2027-01-03T16:30:00Z"
+  },
+  {
+   "id": "1626556",
+   "slug": "serc-tre-tren-2027-01-03",
+   "league": {
+    "en": "Serie C",
+    "zh": "意丙"
+   },
+   "home": {
+    "en": "Treviso FBC 1993",
+    "zh": "特雷维索"
+   },
+   "away": {
+    "en": "AC Trento",
+    "zh": "特伦托"
+   },
+   "kickoff": "2027-01-03T16:30:00Z"
+  },
+  {
+   "id": "1626557",
+   "slug": "serc-acc-uni-2027-01-03",
+   "league": {
+    "en": "Serie C",
+    "zh": "意丙"
+   },
+   "home": {
+    "en": "AC Carpi",
+    "zh": "卡尔皮1909"
+   },
+   "away": {
+    "en": "Union Brescia",
+    "zh": "布雷西亚联队"
+   },
+   "kickoff": "2027-01-03T16:30:00Z"
+  },
+  {
+   "id": "1626558",
+   "slug": "serc-rav-reg-2027-01-03",
+   "league": {
+    "en": "Serie C",
+    "zh": "意丙"
+   },
+   "home": {
+    "en": "Ravenna FC 1913",
+    "zh": "拉文纳 1913"
+   },
+   "away": {
+    "en": "Reggiana 1919",
+    "zh": "雷吉亚纳"
+   },
+   "kickoff": "2027-01-03T16:30:00Z"
+  },
+  {
+   "id": "1621621",
+   "slug": "sea-par-nap-2027-01-03",
+   "league": {
+    "en": "Serie A",
+    "zh": "意甲"
+   },
+   "home": {
+    "en": "Parma Calcio 1913",
+    "zh": "帕尔马1913"
+   },
+   "away": {
+    "en": "SSC Napoli",
+    "zh": "那不勒斯"
+   },
+   "kickoff": "2027-01-03T17:00:00Z"
+  },
+  {
+   "id": "1621719",
+   "slug": "lal-rrc-bil-2027-01-03",
+   "league": {
+    "en": "La Liga",
+    "zh": "西甲"
+   },
+   "home": {
+    "en": "Real Racing Club",
+    "zh": "桑坦德竞技"
+   },
+   "away": {
+    "en": "Athletic Club",
+    "zh": "毕尔巴鄂竞技"
+   },
+   "kickoff": "2027-01-03T17:30:00Z"
+  },
+  {
+   "id": "1621720",
+   "slug": "lal-mala-elc-2027-01-03",
+   "league": {
+    "en": "La Liga",
+    "zh": "西甲"
+   },
+   "home": {
+    "en": "Málaga CF",
+    "zh": "马拉加"
+   },
+   "away": {
+    "en": "Elche CF",
+    "zh": "埃尔切"
+   },
+   "kickoff": "2027-01-03T17:30:00Z"
+  },
+  {
+   "id": "1642510",
+   "slug": "es2-lpm-cdt-2027-01-03",
+   "league": {
+    "en": "La Liga 2",
+    "zh": "西班牙足球乙级联赛"
+   },
+   "home": {
+    "en": "UD Las Palmas",
+    "zh": "拉斯帕尔马斯"
+   },
+   "away": {
+    "en": "CD Tenerife",
+    "zh": "特内里费体育俱乐部"
+   },
+   "kickoff": "2027-01-03T17:30:00Z"
+  },
+  {
+   "id": "1642511",
+   "slug": "es2-ovi-cas-2027-01-03",
+   "league": {
+    "en": "La Liga 2",
+    "zh": "西班牙足球乙级联赛"
+   },
+   "home": {
+    "en": "Real Oviedo",
+    "zh": "皇家奥维耶多"
+   },
+   "away": {
+    "en": "CD Castellón",
+    "zh": "卡斯特利翁体育俱乐部"
+   },
+   "kickoff": "2027-01-03T17:30:00Z"
+  },
+  {
+   "id": "1628655",
+   "slug": "mar1-rca-kaa-2027-01-03",
+   "league": {
+    "en": "Morocco Botola Pro",
+    "zh": "摩洛哥甲"
+   },
+   "home": {
+    "en": "Raja Club Athletic",
+    "zh": "拉贾体育俱乐部"
+   },
+   "away": {
+    "en": "Kawkab AC",
+    "zh": "卡卡布体育俱乐部"
+   },
+   "kickoff": "2027-01-03T18:00:00Z"
+  },
+  {
+   "id": "1642646",
+   "slug": "ptc-gil-scb-2027-01-03",
+   "league": {
+    "en": "Taca de Portugal",
+    "zh": "葡萄牙杯"
+   },
+   "home": {
+    "en": "Gil Vicente FC",
+    "zh": "吉尔维森特"
+   },
+   "away": {
+    "en": "SC Braga",
+    "zh": "布拉加体育俱乐部"
+   },
+   "kickoff": "2027-01-03T18:00:00Z"
+  },
+  {
+   "id": "1627176",
+   "slug": "isr-hbs-pet-2027-01-03",
+   "league": {
+    "en": "Israel Premier League",
+    "zh": "以超"
+   },
+   "home": {
+    "en": "Hapoel Be`er Sheva FC",
+    "zh": "贝尔谢巴工人"
+   },
+   "away": {
+    "en": "Hapoel Petah Tikva FC",
+    "zh": "佩塔提克瓦工人"
+   },
+   "kickoff": "2027-01-03T18:15:00Z"
   }
  ]
 }
