@@ -1,41 +1,7 @@
 {
- "updatedAt": "2026-12-31T11:45:22Z",
- "count": 138,
+ "updatedAt": "2026-12-31T16:01:09Z",
+ "count": 162,
  "matches": [
-  {
-   "id": "1625700",
-   "slug": "spl-ett-fay-2026-12-31",
-   "league": {
-    "en": "Saudi Professional League",
-    "zh": "沙特联"
-   },
-   "home": {
-    "en": "Al Ettifaq Saudi Club",
-    "zh": "达曼协定"
-   },
-   "away": {
-    "en": "Al Fayha Saudi Club",
-    "zh": "费哈"
-   },
-   "kickoff": "2026-12-31T13:10:00Z"
-  },
-  {
-   "id": "1626118",
-   "slug": "spl-kho-haz-2026-12-31",
-   "league": {
-    "en": "Saudi Professional League",
-    "zh": "沙特联"
-   },
-   "home": {
-    "en": "Al Kholood Saudi Club",
-    "zh": "拉斯永恒"
-   },
-   "away": {
-    "en": "Al Hazem SC",
-    "zh": "卡塔尔体育会"
-   },
-   "kickoff": "2026-12-31T15:10:00Z"
-  },
   {
    "id": "1626642",
    "slug": "spl-ith-taa-2026-12-31",
@@ -2347,6 +2313,448 @@
     "zh": "克罗托内"
    },
    "kickoff": "2027-01-03T11:30:00Z"
+  },
+  {
+   "id": "1641348",
+   "slug": "scop-ran-cel-2027-01-03",
+   "league": {
+    "en": "Scottish Premiership",
+    "zh": "苏超"
+   },
+   "home": {
+    "en": "Rangers FC",
+    "zh": "流浪者"
+   },
+   "away": {
+    "en": "Celtic FC",
+    "zh": "凯尔特人"
+   },
+   "kickoff": "2027-01-03T12:00:00Z"
+  },
+  {
+   "id": "1642182",
+   "slug": "uae1-khf-itt-2027-01-03",
+   "league": {
+    "en": "UAE Pro League",
+    "zh": "阿联酋超"
+   },
+   "home": {
+    "en": "Khor Fakkan Club",
+    "zh": "豪尔费坎俱乐部"
+   },
+   "away": {
+    "en": "Ittihad Kalba FC",
+    "zh": "哈利卜联队"
+   },
+   "kickoff": "2027-01-03T12:55:00Z"
+  },
+  {
+   "id": "1642716",
+   "slug": "uae1-bny-shj-2027-01-03",
+   "league": {
+    "en": "UAE Pro League",
+    "zh": "阿联酋超"
+   },
+   "home": {
+    "en": "Baniyas Club",
+    "zh": "班尼亚斯俱乐部"
+   },
+   "away": {
+    "en": "Sharjah FC",
+    "zh": "沙迦"
+   },
+   "kickoff": "2027-01-03T12:55:00Z"
+  },
+  {
+   "id": "1620740",
+   "slug": "lal-vil-sev-2027-01-03",
+   "league": {
+    "en": "La Liga",
+    "zh": "西甲"
+   },
+   "home": {
+    "en": "Villarreal CF",
+    "zh": "比利亚雷亚尔"
+   },
+   "away": {
+    "en": "Sevilla FC",
+    "zh": "塞维利亚"
+   },
+   "kickoff": "2027-01-03T13:00:00Z"
+  },
+  {
+   "id": "1641539",
+   "slug": "es2-cor-and-2027-01-03",
+   "league": {
+    "en": "La Liga 2",
+    "zh": "西班牙足球乙级联赛"
+   },
+   "home": {
+    "en": "Córdoba CF",
+    "zh": "科尔多瓦"
+   },
+   "away": {
+    "en": "FC Andorra",
+    "zh": "安道尔"
+   },
+   "kickoff": "2027-01-03T13:00:00Z"
+  },
+  {
+   "id": "1625817",
+   "slug": "serc-acd-fol-2027-01-03",
+   "league": {
+    "en": "Serie C",
+    "zh": "意丙"
+   },
+   "home": {
+    "en": "Dolomiti Bellunesi",
+    "zh": "貝盧諾多洛米蒂国家公园"
+   },
+   "away": {
+    "en": "US Folgore Caratese",
+    "zh": "卡拉泰塞闪电"
+   },
+   "kickoff": "2027-01-03T13:30:00Z"
+  },
+  {
+   "id": "1625818",
+   "slug": "serc-alb-gie-2027-01-03",
+   "league": {
+    "en": "Serie C",
+    "zh": "意丙"
+   },
+   "home": {
+    "en": "US Albinoleffe",
+    "zh": "阿韦利诺1912体育联盟"
+   },
+   "away": {
+    "en": "AS Giana Erminio",
+    "zh": "吉亚纳埃尔米尼奥"
+   },
+   "kickoff": "2027-01-03T13:30:00Z"
+  },
+  {
+   "id": "1625819",
+   "slug": "serc-arz-lec-2027-01-03",
+   "league": {
+    "en": "Serie C",
+    "zh": "意丙"
+   },
+   "home": {
+    "en": "FC Arzignano Valchiampo",
+    "zh": "阿尔齐尼亚诺瓦尔基安波"
+   },
+   "away": {
+    "en": "Calcio Lecco 1912",
+    "zh": "莱科 1912"
+   },
+   "kickoff": "2027-01-03T13:30:00Z"
+  },
+  {
+   "id": "1625820",
+   "slug": "serc-gub-mon-2027-01-03",
+   "league": {
+    "en": "Serie C",
+    "zh": "意丙"
+   },
+   "home": {
+    "en": "AS Gubbio",
+    "zh": "古比奥1910体育俱乐部"
+   },
+   "away": {
+    "en": "Guidonia Montecelio 1937 FC",
+    "zh": "圭多尼亚蒙特切利奥 1937"
+   },
+   "kickoff": "2027-01-03T13:30:00Z"
+  },
+  {
+   "id": "1625821",
+   "slug": "serc-ata-vad-2027-01-03",
+   "league": {
+    "en": "Serie C",
+    "zh": "意丙"
+   },
+   "home": {
+    "en": "Atalanta BC U23",
+    "zh": "亚特兰大 U23"
+   },
+   "away": {
+    "en": "Vado FC",
+    "zh": "瓦多"
+   },
+   "kickoff": "2027-01-03T13:30:00Z"
+  },
+  {
+   "id": "1625822",
+   "slug": "serc-int-cat-2027-01-03",
+   "league": {
+    "en": "Serie C",
+    "zh": "意丙"
+   },
+   "home": {
+    "en": "Inter Milano U23",
+    "zh": "国际米兰 U23"
+   },
+   "away": {
+    "en": "Catania FC",
+    "zh": "卡塔尼亚"
+   },
+   "kickoff": "2027-01-03T13:30:00Z"
+  },
+  {
+   "id": "1593823",
+   "slug": "isp-ben-ker-2027-01-03",
+   "league": {
+    "en": "Indian Super League",
+    "zh": "印度超"
+   },
+   "home": {
+    "en": "Bengaluru FC",
+    "zh": "班加罗尔"
+   },
+   "away": {
+    "en": "Kerala Blasters FC",
+    "zh": "喀拉拉邦爆裂者"
+   },
+   "kickoff": "2027-01-03T14:00:00Z"
+  },
+  {
+   "id": "1620959",
+   "slug": "fl1-lmf-lyo-2027-01-03",
+   "league": {
+    "en": "Ligue 1",
+    "zh": "法甲"
+   },
+   "home": {
+    "en": "Le Mans FC",
+    "zh": "勒芒"
+   },
+   "away": {
+    "en": "Olympique Lyonnais",
+    "zh": "里昂"
+   },
+   "kickoff": "2027-01-03T14:00:00Z"
+  },
+  {
+   "id": "1621010",
+   "slug": "sea-udi-ata-2027-01-03",
+   "league": {
+    "en": "Serie A",
+    "zh": "意甲"
+   },
+   "home": {
+    "en": "Udinese Calcio",
+    "zh": "乌迪内斯"
+   },
+   "away": {
+    "en": "Atalanta BC",
+    "zh": "亚特兰大贝加莫"
+   },
+   "kickoff": "2027-01-03T14:00:00Z"
+  },
+  {
+   "id": "1621011",
+   "slug": "sea-com-lec-2027-01-03",
+   "league": {
+    "en": "Serie A",
+    "zh": "意甲"
+   },
+   "home": {
+    "en": "Como 1907",
+    "zh": "科莫 1907"
+   },
+   "away": {
+    "en": "US Lecce",
+    "zh": "莱切"
+   },
+   "kickoff": "2027-01-03T14:00:00Z"
+  },
+  {
+   "id": "1621047",
+   "slug": "epl-che-new-2027-01-03",
+   "league": {
+    "en": "Premier League",
+    "zh": "英超"
+   },
+   "home": {
+    "en": "Chelsea FC",
+    "zh": "切尔西"
+   },
+   "away": {
+    "en": "Newcastle United FC",
+    "zh": "纽卡斯尔联"
+   },
+   "kickoff": "2027-01-03T14:00:00Z"
+  },
+  {
+   "id": "1641776",
+   "slug": "scop-stm-abe-2027-01-03",
+   "league": {
+    "en": "Scottish Premiership",
+    "zh": "苏超"
+   },
+   "home": {
+    "en": "St Mirren FC",
+    "zh": "圣米伦"
+   },
+   "away": {
+    "en": "Aberdeen FC",
+    "zh": "阿伯丁"
+   },
+   "kickoff": "2027-01-03T14:30:00Z"
+  },
+  {
+   "id": "1621306",
+   "slug": "lal-rea-get-2027-01-03",
+   "league": {
+    "en": "La Liga",
+    "zh": "西甲"
+   },
+   "home": {
+    "en": "Real Madrid CF",
+    "zh": "皇家马德里"
+   },
+   "away": {
+    "en": "Getafe CF",
+    "zh": "赫塔菲"
+   },
+   "kickoff": "2027-01-03T15:15:00Z"
+  },
+  {
+   "id": "1641968",
+   "slug": "es2-cad-alb-2027-01-03",
+   "league": {
+    "en": "La Liga 2",
+    "zh": "西班牙足球乙级联赛"
+   },
+   "home": {
+    "en": "Cádiz CF",
+    "zh": "加的斯"
+   },
+   "away": {
+    "en": "Albacete Balompié",
+    "zh": "阿尔瓦塞特"
+   },
+   "kickoff": "2027-01-03T15:15:00Z"
+  },
+  {
+   "id": "1621240",
+   "slug": "por-mor-acv-2027-01-03",
+   "league": {
+    "en": "Primeira Liga",
+    "zh": "葡超"
+   },
+   "home": {
+    "en": "Moreirense FC",
+    "zh": "莫雷伦斯"
+   },
+   "away": {
+    "en": "Académico de Viseu FC",
+    "zh": "维塞乌大学体育俱乐部"
+   },
+   "kickoff": "2027-01-03T15:30:00Z"
+  },
+  {
+   "id": "1629722",
+   "slug": "pt2-fcp-tor-2027-01-03",
+   "league": {
+    "en": "Liga Portugal 2",
+    "zh": "葡乙"
+   },
+   "home": {
+    "en": "FC Porto B",
+    "zh": "波尔图足球俱乐部B队"
+   },
+   "away": {
+    "en": "SCU Torreense",
+    "zh": "杜连斯联盟体育会"
+   },
+   "kickoff": "2027-01-03T15:30:00Z"
+  },
+  {
+   "id": "1642102",
+   "slug": "ptc-far-aac-2027-01-03",
+   "league": {
+    "en": "Taca de Portugal",
+    "zh": "葡萄牙杯"
+   },
+   "home": {
+    "en": "SC Farense",
+    "zh": "法鲁人体育俱乐部"
+   },
+   "away": {
+    "en": "AA Coimbra",
+    "zh": "科英布拉竞技"
+   },
+   "kickoff": "2027-01-03T15:30:00Z"
+  },
+  {
+   "id": "1642183",
+   "slug": "uae1-hat-sah-2027-01-03",
+   "league": {
+    "en": "UAE Pro League",
+    "zh": "阿联酋超"
+   },
+   "home": {
+    "en": "Hatta SC",
+    "zh": "哈塔体育俱乐部"
+   },
+   "away": {
+    "en": "Shabab Al Ahli Dubai",
+    "zh": "迪拜青年国民"
+   },
+   "kickoff": "2027-01-03T15:45:00Z"
+  },
+  {
+   "id": "1642717",
+   "slug": "uae1-alw-jaz-2027-01-03",
+   "league": {
+    "en": "UAE Pro League",
+    "zh": "阿联酋超"
+   },
+   "home": {
+    "en": "Al Wahda FC (UAE",
+    "zh": "阿布扎比统一"
+   },
+   "away": {
+    "en": "Al Jazira (UAE",
+    "zh": "阿布扎比半岛俱乐部"
+   },
+   "kickoff": "2027-01-03T15:45:00Z"
+  },
+  {
+   "id": "1628653",
+   "slug": "mar1-rsb-wac-2027-01-03",
+   "league": {
+    "en": "Morocco Botola Pro",
+    "zh": "摩洛哥甲"
+   },
+   "home": {
+    "en": "RS Berkane",
+    "zh": "贝尔卡尼"
+   },
+   "away": {
+    "en": "Wydad Athletic Club",
+    "zh": "卡萨布兰卡维达德竞技俱乐部"
+   },
+   "kickoff": "2027-01-03T16:00:00Z"
+  },
+  {
+   "id": "1628654",
+   "slug": "mar1-mad-uts-2027-01-03",
+   "league": {
+    "en": "Morocco Botola Pro",
+    "zh": "摩洛哥甲"
+   },
+   "home": {
+    "en": "Maghreb AS de Fès",
+    "zh": "菲斯体育协会"
+   },
+   "away": {
+    "en": "Union Touarga Sports",
+    "zh": "图尔加体育联盟"
+   },
+   "kickoff": "2027-01-03T16:00:00Z"
   }
  ]
 }
