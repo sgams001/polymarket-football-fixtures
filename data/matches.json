@@ -1,41 +1,7 @@
 {
- "updatedAt": "2026-12-31T04:00:58Z",
- "count": 132,
+ "updatedAt": "2026-12-31T11:45:22Z",
+ "count": 138,
  "matches": [
-  {
-   "id": "1579397",
-   "slug": "aus-ccm-mct-2026-12-31",
-   "league": {
-    "en": "Australian A-League",
-    "zh": "澳超"
-   },
-   "home": {
-    "en": "Central Coast Mariners FC",
-    "zh": "中央海岸水手"
-   },
-   "away": {
-    "en": "Melbourne City FC",
-    "zh": "墨尔本城"
-   },
-   "kickoff": "2026-12-31T08:00:00Z"
-  },
-  {
-   "id": "1625244",
-   "slug": "ptc-fel-eda-2026-12-31",
-   "league": {
-    "en": "Taca de Portugal",
-    "zh": "葡萄牙杯"
-   },
-   "home": {
-    "en": "FC Felgueiras",
-    "zh": "费尔盖拉斯"
-   },
-   "away": {
-    "en": "CF Estrela da Amadora",
-    "zh": "阿马多拉之星"
-   },
-   "kickoff": "2026-12-31T11:00:00Z"
-  },
   {
    "id": "1625700",
    "slug": "spl-ett-fay-2026-12-31",
@@ -1652,6 +1618,40 @@
    "kickoff": "2027-01-02T15:00:00Z"
   },
   {
+   "id": "1645809",
+   "slug": "nls-bil-fol-2027-01-02",
+   "league": {
+    "en": "National League South",
+    "zh": "英格兰全国联赛南"
+   },
+   "home": {
+    "en": "Billericay Town",
+    "zh": "比勒里基"
+   },
+   "away": {
+    "en": "Folkestone Invicta",
+    "zh": "福克斯通英维克塔"
+   },
+   "kickoff": "2027-01-02T15:00:00Z"
+  },
+  {
+   "id": "1645810",
+   "slug": "nls-mu-sal-2027-01-02",
+   "league": {
+    "en": "National League South",
+    "zh": "英格兰全国联赛南"
+   },
+   "home": {
+    "en": "Maidenhead United FC",
+    "zh": "梅登黑德联"
+   },
+   "away": {
+    "en": "Salisbury FC",
+    "zh": "索尔兹伯里"
+   },
+   "kickoff": "2027-01-02T15:00:00Z"
+  },
+  {
    "id": "1616673",
    "slug": "lal-lev-val-2027-01-02",
    "league": {
@@ -1701,6 +1701,23 @@
     "zh": "拉马特甘吉夫阿塔伊姆哈普尔"
    },
    "kickoff": "2027-01-02T15:30:00Z"
+  },
+  {
+   "id": "1637489",
+   "slug": "uae1-aw-and-2027-01-02",
+   "league": {
+    "en": "UAE Pro League",
+    "zh": "阿联酋超"
+   },
+   "home": {
+    "en": "Al Wasl FC",
+    "zh": "迪拜祈祷"
+   },
+   "away": {
+    "en": "Al-Nasr Dubai CSC",
+    "zh": "迪拜胜利体育俱乐部"
+   },
+   "kickoff": "2027-01-02T15:45:00Z"
   },
   {
    "id": "1616707",
@@ -1767,23 +1784,6 @@
    "away": {
     "en": "US Amal Tiznit",
     "zh": "提兹尼特阿马尔体育俱乐部"
-   },
-   "kickoff": "2027-01-02T16:00:00Z"
-  },
-  {
-   "id": "1637489",
-   "slug": "uae1-aw-and-2027-01-02",
-   "league": {
-    "en": "UAE Pro League",
-    "zh": "阿联酋超"
-   },
-   "home": {
-    "en": "Al Wasl FC",
-    "zh": "迪拜祈祷"
-   },
-   "away": {
-    "en": "Al-Nasr Dubai CSC",
-    "zh": "迪拜胜利体育俱乐部"
    },
    "kickoff": "2027-01-02T16:00:00Z"
   },
@@ -2245,6 +2245,108 @@
     "zh": "圣克拉拉"
    },
    "kickoff": "2027-01-02T20:30:00Z"
+  },
+  {
+   "id": "1593890",
+   "slug": "aus-vic-per-2027-01-03",
+   "league": {
+    "en": "Australian A-League",
+    "zh": "澳超"
+   },
+   "home": {
+    "en": "Melbourne Victory FC",
+    "zh": "墨尔本胜利"
+   },
+   "away": {
+    "en": "Perth Glory FC",
+    "zh": "珀斯光荣"
+   },
+   "kickoff": "2027-01-03T06:00:00Z"
+  },
+  {
+   "id": "1593822",
+   "slug": "isp-ebe-ddy-2027-01-03",
+   "league": {
+    "en": "Indian Super League",
+    "zh": "印度超"
+   },
+   "home": {
+    "en": "East Bengal FC",
+    "zh": "东孟加拉"
+   },
+   "away": {
+    "en": "Odisha FC",
+    "zh": "奥里萨"
+   },
+   "kickoff": "2027-01-03T11:30:00Z"
+  },
+  {
+   "id": "1620509",
+   "slug": "sea-int-sas-2027-01-03",
+   "league": {
+    "en": "Serie A",
+    "zh": "意甲"
+   },
+   "home": {
+    "en": "FC Internazionale Milano",
+    "zh": "国际米兰"
+   },
+   "away": {
+    "en": "US Sassuolo Calcio",
+    "zh": "萨索洛足球体育俱乐部"
+   },
+   "kickoff": "2027-01-03T11:30:00Z"
+  },
+  {
+   "id": "1625424",
+   "slug": "serc-acl-osp-2027-01-03",
+   "league": {
+    "en": "Serie C",
+    "zh": "意丙"
+   },
+   "home": {
+    "en": "AC Lumezzane",
+    "zh": "卢梅扎内"
+   },
+   "away": {
+    "en": "ACD Ospitaletto",
+    "zh": "奥斯皮塔莱托"
+   },
+   "kickoff": "2027-01-03T11:30:00Z"
+  },
+  {
+   "id": "1625425",
+   "slug": "serc-cav-bar-2027-01-03",
+   "league": {
+    "en": "Serie C",
+    "zh": "意丙"
+   },
+   "home": {
+    "en": "Cavese 1919",
+    "zh": "卡维斯 1919"
+   },
+   "away": {
+    "en": "SSC Bari",
+    "zh": "巴里足球体育俱乐部"
+   },
+   "kickoff": "2027-01-03T11:30:00Z"
+  },
+  {
+   "id": "1625426",
+   "slug": "serc-caf-cor-2027-01-03",
+   "league": {
+    "en": "Serie C",
+    "zh": "意丙"
+   },
+   "home": {
+    "en": "Calcio Foggia",
+    "zh": "福贾"
+   },
+   "away": {
+    "en": "FC Crotone",
+    "zh": "克罗托内"
+   },
+   "kickoff": "2027-01-03T11:30:00Z"
   }
  ]
 }
