@@ -1,41 +1,7 @@
 {
- "updatedAt": "2027-01-01T16:01:04Z",
+ "updatedAt": "2027-01-01T17:49:58Z",
  "count": 162,
  "matches": [
-  {
-   "id": "1631909",
-   "slug": "spl-nsr-hil-2027-01-01",
-   "league": {
-    "en": "Saudi Professional League",
-    "zh": "沙特联"
-   },
-   "home": {
-    "en": "Al Nassr Saudi Club",
-    "zh": "利雅得胜利"
-   },
-   "away": {
-    "en": "Al Hilal Saudi Club",
-    "zh": "利雅得新月"
-   },
-   "kickoff": "2027-01-01T16:30:00Z"
-  },
-  {
-   "id": "1632165",
-   "slug": "elc-bur-she-2027-01-01",
-   "league": {
-    "en": "EFL Championship",
-    "zh": "英冠"
-   },
-   "home": {
-    "en": "Burnley FC",
-    "zh": "伯恩利"
-   },
-   "away": {
-    "en": "Sheffield United FC",
-    "zh": "谢菲尔德联"
-   },
-   "kickoff": "2027-01-01T17:30:00Z"
-  },
   {
    "id": "1613169",
    "slug": "epl-lee-eve-2027-01-01",
@@ -1172,6 +1138,23 @@
    "away": {
     "en": "Hapoel Ramat Gan Givatayim FC",
     "zh": "拉马特甘吉夫阿塔伊姆哈普尔"
+   },
+   "kickoff": "2027-01-02T15:30:00Z"
+  },
+  {
+   "id": "1651458",
+   "slug": "es3-rma-eur-2027-01-02",
+   "league": {
+    "en": "Primera Federación",
+    "zh": "西班牙皇家足协甲级联赛"
+   },
+   "home": {
+    "en": "Real Madrid Castilla",
+    "zh": "皇家马德里卡斯蒂利亚"
+   },
+   "away": {
+    "en": "CE Europa",
+    "zh": "欧罗巴"
    },
    "kickoff": "2027-01-02T15:30:00Z"
   },
@@ -2755,6 +2738,23 @@
     "zh": "阿拉伯承包商体育俱乐部"
    },
    "kickoff": "2027-01-04T15:00:00Z"
+  },
+  {
+   "id": "1602852",
+   "slug": "trsk-gal-kon-2027-01-04",
+   "league": {
+    "en": "TFF Super Kupa",
+    "zh": "土耳其超级杯"
+   },
+   "home": {
+    "en": "Galatasaray SK",
+    "zh": "加拉塔萨雷体育俱乐部"
+   },
+   "away": {
+    "en": "Konyaspor",
+    "zh": "科尼亚体育俱乐部"
+   },
+   "kickoff": "2027-01-04T17:30:00Z"
   }
  ]
 }
