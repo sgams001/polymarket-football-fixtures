@@ -1,24 +1,7 @@
 {
- "updatedAt": "2027-01-01T17:49:58Z",
- "count": 162,
+ "updatedAt": "2027-01-01T23:00:40Z",
+ "count": 181,
  "matches": [
-  {
-   "id": "1613169",
-   "slug": "epl-lee-eve-2027-01-01",
-   "league": {
-    "en": "Premier League",
-    "zh": "英超"
-   },
-   "home": {
-    "en": "Leeds United FC",
-    "zh": "利兹联"
-   },
-   "away": {
-    "en": "Everton FC",
-    "zh": "埃弗顿"
-   },
-   "kickoff": "2027-01-01T20:00:00Z"
-  },
   {
    "id": "1588676",
    "slug": "aus-wel-new-2027-01-01",
@@ -1329,6 +1312,23 @@
    "kickoff": "2027-01-02T16:30:00Z"
   },
   {
+   "id": "1651614",
+   "slug": "es3-gim-maj-2027-01-02",
+   "league": {
+    "en": "Primera Federación",
+    "zh": "西班牙皇家足协甲级联赛"
+   },
+   "home": {
+    "en": "Gimnastic de Tarragona",
+    "zh": "塔拉戈纳体操"
+   },
+   "away": {
+    "en": "CF Rayo Majadahonda",
+    "zh": "马哈达翁达闪电"
+   },
+   "kickoff": "2027-01-02T16:30:00Z"
+  },
+  {
    "id": "1616998",
    "slug": "sea-rom-fro-2027-01-02",
    "league": {
@@ -1412,6 +1412,40 @@
     "zh": "布尔戈斯"
    },
    "kickoff": "2027-01-02T17:30:00Z"
+  },
+  {
+   "id": "1651804",
+   "slug": "es3-ala-pon-2027-01-02",
+   "league": {
+    "en": "Primera Federación",
+    "zh": "西班牙皇家足协甲级联赛"
+   },
+   "home": {
+    "en": "RC Deportivo Fabril",
+    "zh": "法夫里尔体育"
+   },
+   "away": {
+    "en": "Pontevedra CF",
+    "zh": "蓬特韦德拉"
+   },
+   "kickoff": "2027-01-02T17:45:00Z"
+  },
+  {
+   "id": "1651805",
+   "slug": "es3-uni-udl-2027-01-02",
+   "league": {
+    "en": "Primera Federación",
+    "zh": "西班牙皇家足协甲级联赛"
+   },
+   "home": {
+    "en": "Unionistas de Salamanca CF",
+    "zh": "萨拉曼卡联队"
+   },
+   "away": {
+    "en": "UD Logrones",
+    "zh": "洛格罗涅斯体育联盟"
+   },
+   "kickoff": "2027-01-02T17:45:00Z"
   },
   {
    "id": "1628650",
@@ -1699,6 +1733,23 @@
    "away": {
     "en": "UD Almería",
     "zh": "阿尔梅里亚体育联盟"
+   },
+   "kickoff": "2027-01-02T20:00:00Z"
+  },
+  {
+   "id": "1652449",
+   "slug": "es3-her-alc-2027-01-02",
+   "league": {
+    "en": "Primera Federación",
+    "zh": "西班牙皇家足协甲级联赛"
+   },
+   "home": {
+    "en": "Hercules de Alicante CF",
+    "zh": "埃尔库莱斯"
+   },
+   "away": {
+    "en": "AD Alcorcon",
+    "zh": "阿尔科孔体育协会"
    },
    "kickoff": "2027-01-02T20:00:00Z"
   },
@@ -2755,6 +2806,278 @@
     "zh": "科尼亚体育俱乐部"
    },
    "kickoff": "2027-01-04T17:30:00Z"
+  },
+  {
+   "id": "1635238",
+   "slug": "pt2-viz-lei-2027-01-04",
+   "league": {
+    "en": "Liga Portugal 2",
+    "zh": "葡乙"
+   },
+   "home": {
+    "en": "FC Vizela",
+    "zh": "维泽拉"
+   },
+   "away": {
+    "en": "Leixoes SC",
+    "zh": "莱雄伊什体育俱乐部"
+   },
+   "kickoff": "2027-01-04T18:00:00Z"
+  },
+  {
+   "id": "1647332",
+   "slug": "egy1-sms-mos-2027-01-04",
+   "league": {
+    "en": "egypt premier league",
+    "zh": "埃及足球甲级联赛"
+   },
+   "home": {
+    "en": "Smouha SC",
+    "zh": "索莫哈競技俱樂部"
+   },
+   "away": {
+    "en": "Modern SC",
+    "zh": "德累斯顿体育俱乐部"
+   },
+   "kickoff": "2027-01-04T18:00:00Z"
+  },
+  {
+   "id": "1647333",
+   "slug": "egy1-zas-wds-2027-01-04",
+   "league": {
+    "en": "egypt premier league",
+    "zh": "埃及足球甲级联赛"
+   },
+   "home": {
+    "en": "Zamalek SC",
+    "zh": "扎马莱克体育俱乐部"
+   },
+   "away": {
+    "en": "Wadi Degla SC",
+    "zh": "瓦迪德格拉体育俱乐部"
+   },
+   "kickoff": "2027-01-04T18:00:00Z"
+  },
+  {
+   "id": "1647366",
+   "slug": "es2-leg-cel-2027-01-04",
+   "league": {
+    "en": "La Liga 2",
+    "zh": "西班牙足球乙级联赛"
+   },
+   "home": {
+    "en": "CD Leganés",
+    "zh": "莱加内斯"
+   },
+   "away": {
+    "en": "Celta Fortuna",
+    "zh": "塞尔塔足球俱乐部B队"
+   },
+   "kickoff": "2027-01-04T18:00:00Z"
+  },
+  {
+   "id": "1632373",
+   "slug": "isr-hta-mta-2027-01-04",
+   "league": {
+    "en": "Israel Premier League",
+    "zh": "以超"
+   },
+   "home": {
+    "en": "Hapoel Tel Aviv FC",
+    "zh": "特拉维夫哈普尔"
+   },
+   "away": {
+    "en": "Maccabi Tel Aviv FC",
+    "zh": "特拉维夫马加比"
+   },
+   "kickoff": "2027-01-04T18:30:00Z"
+  },
+  {
+   "id": "1632660",
+   "slug": "serc-ost-pcs-2027-01-04",
+   "league": {
+    "en": "Serie C",
+    "zh": "意丙"
+   },
+   "home": {
+    "en": "AS Ostiamare",
+    "zh": "奥斯蒂亚马雷体育协会"
+   },
+   "away": {
+    "en": "Perugia Calcio Spa",
+    "zh": "詹卢卡·曼奇尼"
+   },
+   "kickoff": "2027-01-04T19:30:00Z"
+  },
+  {
+   "id": "1632661",
+   "slug": "serc-p98-pes-2027-01-04",
+   "league": {
+    "en": "Serie C",
+    "zh": "意丙"
+   },
+   "home": {
+    "en": "Vis Pesaro 1898",
+    "zh": "佩萨罗 1898"
+   },
+   "away": {
+    "en": "Delfino Pescara",
+    "zh": "佩斯卡拉"
+   },
+   "kickoff": "2027-01-04T19:30:00Z"
+  },
+  {
+   "id": "1632662",
+   "slug": "serc-bc-cfc-2027-01-04",
+   "league": {
+    "en": "Serie C",
+    "zh": "意丙"
+   },
+   "home": {
+    "en": "Barletta Calcio",
+    "zh": "巴尔莱塔"
+   },
+   "away": {
+    "en": "Casertana FC",
+    "zh": "卡塞塔纳"
+   },
+   "kickoff": "2027-01-04T19:30:00Z"
+  },
+  {
+   "id": "1632663",
+   "slug": "serc-scc-giu-2027-01-04",
+   "league": {
+    "en": "Serie C",
+    "zh": "意丙"
+   },
+   "home": {
+    "en": "Scafatese Calcio 1922",
+    "zh": "斯卡法泰斯1922"
+   },
+   "away": {
+    "en": "Giugliano Calcio 1928",
+    "zh": "朱利亚诺卡尔乔 1928"
+   },
+   "kickoff": "2027-01-04T19:30:00Z"
+  },
+  {
+   "id": "1632664",
+   "slug": "serc-cas-pot-2027-01-04",
+   "league": {
+    "en": "Serie C",
+    "zh": "意丙"
+   },
+   "home": {
+    "en": "S.S.D. Casarano Calcio",
+    "zh": "卡萨拉诺"
+   },
+   "away": {
+    "en": "Potenza Calcio",
+    "zh": "波坦察"
+   },
+   "kickoff": "2027-01-04T19:30:00Z"
+  },
+  {
+   "id": "1647578",
+   "slug": "fr2-rei-lav-2027-01-04",
+   "league": {
+    "en": "Ligue 2",
+    "zh": "法国足球乙级联赛"
+   },
+   "home": {
+    "en": "Stade de Reims",
+    "zh": "兰斯体育俱乐部"
+   },
+   "away": {
+    "en": "Stade Lavallois Mayenne FC",
+    "zh": "拉瓦勒"
+   },
+   "kickoff": "2027-01-04T19:45:00Z"
+  },
+  {
+   "id": "1647579",
+   "slug": "fr2-fca-ass-2027-01-04",
+   "league": {
+    "en": "Ligue 2",
+    "zh": "法国足球乙级联赛"
+   },
+   "home": {
+    "en": "FC Annecy",
+    "zh": "昂西"
+   },
+   "away": {
+    "en": "AS Saint-Étienne",
+    "zh": "圣埃蒂安"
+   },
+   "kickoff": "2027-01-04T19:45:00Z"
+  },
+  {
+   "id": "1647580",
+   "slug": "fr2-met-asn-2027-01-04",
+   "league": {
+    "en": "Ligue 2",
+    "zh": "法国足球乙级联赛"
+   },
+   "home": {
+    "en": "FC Metz",
+    "zh": "梅斯"
+   },
+   "away": {
+    "en": "AS Nancy-Lorraine",
+    "zh": "南锡洛林体育协会"
+   },
+   "kickoff": "2027-01-04T19:45:00Z"
+  },
+  {
+   "id": "1627665",
+   "slug": "lal-bet-ala-2027-01-04",
+   "league": {
+    "en": "La Liga",
+    "zh": "西甲"
+   },
+   "home": {
+    "en": "Real Betis Balompié",
+    "zh": "皇家贝蒂斯"
+   },
+   "away": {
+    "en": "Deportivo Alavés",
+    "zh": "阿拉维斯"
+   },
+   "kickoff": "2027-01-04T20:00:00Z"
+  },
+  {
+   "id": "1647748",
+   "slug": "es2-eld-ceu-2027-01-04",
+   "league": {
+    "en": "La Liga 2",
+    "zh": "西班牙足球乙级联赛"
+   },
+   "home": {
+    "en": "CD Eldense",
+    "zh": "埃尔登斯"
+   },
+   "away": {
+    "en": "AD Ceuta FC",
+    "zh": "休达体育"
+   },
+   "kickoff": "2027-01-04T20:00:00Z"
+  },
+  {
+   "id": "1253810",
+   "slug": "por-est-csm-2026-11-08",
+   "league": {
+    "en": "Primeira Liga",
+    "zh": "葡超"
+   },
+   "home": {
+    "en": "Estoril Praia",
+    "zh": "埃斯托里尔普拉亚"
+   },
+   "away": {
+    "en": "CS Marítimo",
+    "zh": "马里迪莫"
+   },
+   "kickoff": "2027-01-04T20:15:00Z"
   }
  ]
 }
