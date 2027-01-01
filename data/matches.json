@@ -1,24 +1,7 @@
 {
- "updatedAt": "2027-01-01T01:01:46Z",
- "count": 193,
+ "updatedAt": "2027-01-01T04:01:14Z",
+ "count": 192,
  "matches": [
-  {
-   "id": "1583899",
-   "slug": "aus-auc-ade-2026-12-31",
-   "league": {
-    "en": "Australian A-League",
-    "zh": "澳超"
-   },
-   "home": {
-    "en": "Auckland FC",
-    "zh": "奥克兰"
-   },
-   "away": {
-    "en": "Adelaide United FC",
-    "zh": "阿德莱德联"
-   },
-   "kickoff": "2027-01-01T04:00:00Z"
-  },
   {
    "id": "1583900",
    "slug": "aus-wsw-mac-2027-01-01",
