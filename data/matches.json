@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-31T19:15:09Z",
- "count": 178,
+ "updatedAt": "2027-01-01T01:01:46Z",
+ "count": 193,
  "matches": [
   {
    "id": "1583899",
@@ -1601,6 +1601,91 @@
    "kickoff": "2027-01-02T15:00:00Z"
   },
   {
+   "id": "1648029",
+   "slug": "nirl1-ban-por-2027-01-02",
+   "league": {
+    "en": "NIFL Premiership",
+    "zh": "北爱超"
+   },
+   "home": {
+    "en": "Bangor FC",
+    "zh": "班戈"
+   },
+   "away": {
+    "en": "Portadown FC",
+    "zh": "波塔当"
+   },
+   "kickoff": "2027-01-02T15:00:00Z"
+  },
+  {
+   "id": "1648030",
+   "slug": "nirl1-col-car-2027-01-02",
+   "league": {
+    "en": "NIFL Premiership",
+    "zh": "北爱超"
+   },
+   "home": {
+    "en": "Coleraine FC",
+    "zh": "科尔雷恩"
+   },
+   "away": {
+    "en": "Carrick Rangers",
+    "zh": "卡域克流浪"
+   },
+   "kickoff": "2027-01-02T15:00:00Z"
+  },
+  {
+   "id": "1648031",
+   "slug": "nirl1-cru-lin-2027-01-02",
+   "league": {
+    "en": "NIFL Premiership",
+    "zh": "北爱超"
+   },
+   "home": {
+    "en": "Crusaders FC",
+    "zh": "十字军"
+   },
+   "away": {
+    "en": "Linfield FC",
+    "zh": "林菲尔德"
+   },
+   "kickoff": "2027-01-02T15:00:00Z"
+  },
+  {
+   "id": "1648032",
+   "slug": "nirl1-dus-lim-2027-01-02",
+   "league": {
+    "en": "NIFL Premiership",
+    "zh": "北爱超"
+   },
+   "home": {
+    "en": "Dungannon Swifts",
+    "zh": "邓根伦"
+   },
+   "away": {
+    "en": "Limavady United FC",
+    "zh": "利马瓦迪联"
+   },
+   "kickoff": "2027-01-02T15:00:00Z"
+  },
+  {
+   "id": "1648033",
+   "slug": "nirl1-lar-bal-2027-01-02",
+   "league": {
+    "en": "NIFL Premiership",
+    "zh": "北爱超"
+   },
+   "home": {
+    "en": "Larne FC",
+    "zh": "拉恩"
+   },
+   "away": {
+    "en": "Ballymena United",
+    "zh": "巴利米纳联"
+   },
+   "kickoff": "2027-01-02T15:00:00Z"
+  },
+  {
    "id": "1616673",
    "slug": "lal-lev-val-2027-01-02",
    "league": {
@@ -2043,6 +2128,23 @@
    "kickoff": "2027-01-02T18:00:00Z"
   },
   {
+   "id": "1648034",
+   "slug": "nirl1-gle-cli-2027-01-02",
+   "league": {
+    "en": "NIFL Premiership",
+    "zh": "北爱超"
+   },
+   "home": {
+    "en": "Glentoran FC",
+    "zh": "格伦杜兰"
+   },
+   "away": {
+    "en": "Cliftonville FC",
+    "zh": "克里夫顿维尔"
+   },
+   "kickoff": "2027-01-02T18:00:00Z"
+  },
+  {
    "id": "1617589",
    "slug": "sea-mon-mil-2027-01-02",
    "league": {
@@ -2311,6 +2413,23 @@
    "away": {
     "en": "Celtic FC",
     "zh": "凯尔特人"
+   },
+   "kickoff": "2027-01-03T12:00:00Z"
+  },
+  {
+   "id": "1648249",
+   "slug": "tha1-pau-rat-2027-01-03",
+   "league": {
+    "en": "Thai League 1",
+    "zh": "泰国足球甲级联赛"
+   },
+   "home": {
+    "en": "BG Pathum United",
+    "zh": "BG巴吞联"
+   },
+   "away": {
+    "en": "Ratchaburi FC",
+    "zh": "拉查布里"
    },
    "kickoff": "2027-01-03T12:00:00Z"
   },
@@ -3027,6 +3146,142 @@
     "zh": "佩塔提克瓦工人"
    },
    "kickoff": "2027-01-03T18:15:00Z"
+  },
+  {
+   "id": "1622325",
+   "slug": "fl1-rcl-psg-2027-01-03",
+   "league": {
+    "en": "Ligue 1",
+    "zh": "法甲"
+   },
+   "home": {
+    "en": "Racing Club de Lens",
+    "zh": "朗斯"
+   },
+   "away": {
+    "en": "Paris Saint-Germain FC",
+    "zh": "巴黎圣日耳曼"
+   },
+   "kickoff": "2027-01-03T19:45:00Z"
+  },
+  {
+   "id": "1622362",
+   "slug": "sea-bol-juv-2027-01-03",
+   "league": {
+    "en": "Serie A",
+    "zh": "意甲"
+   },
+   "home": {
+    "en": "Bologna FC 1909",
+    "zh": "博洛尼亚"
+   },
+   "away": {
+    "en": "Juventus FC",
+    "zh": "尤文图斯"
+   },
+   "kickoff": "2027-01-03T19:45:00Z"
+  },
+  {
+   "id": "1622280",
+   "slug": "lal-cel-dep-2027-01-03",
+   "league": {
+    "en": "La Liga",
+    "zh": "西甲"
+   },
+   "home": {
+    "en": "RC Celta de Vigo",
+    "zh": "皇家维戈塞尔塔"
+   },
+   "away": {
+    "en": "RC Deportivo A Coruña",
+    "zh": "拉科鲁尼亚体育"
+   },
+   "kickoff": "2027-01-03T20:00:00Z"
+  },
+  {
+   "id": "1628656",
+   "slug": "mar1-fus-asf-2027-01-03",
+   "league": {
+    "en": "Morocco Botola Pro",
+    "zh": "摩洛哥甲"
+   },
+   "home": {
+    "en": "Fath Union Sport",
+    "zh": "法斯联盟体育俱乐部"
+   },
+   "away": {
+    "en": "AS FAR",
+    "zh": "皇家武装部队体育俱乐部"
+   },
+   "kickoff": "2027-01-03T20:00:00Z"
+  },
+  {
+   "id": "1643551",
+   "slug": "es2-rm-spo-2027-01-03",
+   "league": {
+    "en": "La Liga 2",
+    "zh": "西班牙足球乙级联赛"
+   },
+   "home": {
+    "en": "RCD Mallorca",
+    "zh": "皇家马略卡体育俱乐部"
+   },
+   "away": {
+    "en": "Real Sporting de Gijón",
+    "zh": "希洪体育"
+   },
+   "kickoff": "2027-01-03T20:00:00Z"
+  },
+  {
+   "id": "1622388",
+   "slug": "por-gui-rio-2027-01-03",
+   "league": {
+    "en": "Primeira Liga",
+    "zh": "葡超"
+   },
+   "home": {
+    "en": "Vitória SC",
+    "zh": "维多利亚体育俱乐部"
+   },
+   "away": {
+    "en": "Rio Ave FC",
+    "zh": "里奥阿维"
+   },
+   "kickoff": "2027-01-03T20:30:00Z"
+  },
+  {
+   "id": "1596451",
+   "slug": "brcm-nor-urt-2027-01-03",
+   "league": {
+    "en": "Campeonato Mineiro",
+    "zh": "米纳斯吉拉斯州足球联赛"
+   },
+   "home": {
+    "en": "North EC",
+    "zh": "北欧"
+   },
+   "away": {
+    "en": "UR dos Trabalhadores",
+    "zh": "2018年4月逝世人物列表"
+   },
+   "kickoff": "2027-01-03T22:00:00Z"
+  },
+  {
+   "id": "1644009",
+   "slug": "fpd-sap-car-2027-01-03",
+   "league": {
+    "en": "Liga Promerica",
+    "zh": "哥斯达黎加足球甲级联赛"
+   },
+   "home": {
+    "en": "Deportivo Saprissa",
+    "zh": "萨普里萨体育俱乐部"
+   },
+   "away": {
+    "en": "CS Cartaginés",
+    "zh": "卡达真尼斯体育会"
+   },
+   "kickoff": "2027-01-03T22:00:00Z"
   }
  ]
 }
