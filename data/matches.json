@@ -1,551 +1,7 @@
 {
- "updatedAt": "2027-01-01T09:00:46Z",
- "count": 191,
+ "updatedAt": "2027-01-01T16:01:04Z",
+ "count": 162,
  "matches": [
-  {
-   "id": "1630912",
-   "slug": "elc-mil-wol-2027-01-01",
-   "league": {
-    "en": "EFL Championship",
-    "zh": "英冠"
-   },
-   "home": {
-    "en": "Millwall FC",
-    "zh": "米尔沃尔"
-   },
-   "away": {
-    "en": "Wolverhampton Wanderers FC",
-    "zh": "狼队"
-   },
-   "kickoff": "2027-01-01T12:30:00Z"
-  },
-  {
-   "id": "1630911",
-   "slug": "spl-abh-fat-2027-01-01",
-   "league": {
-    "en": "Saudi Professional League",
-    "zh": "沙特联"
-   },
-   "home": {
-    "en": "Abha Saudi Club",
-    "zh": "艾卜哈"
-   },
-   "away": {
-    "en": "Al Fateh Saudi Club",
-    "zh": "哈萨征服体育俱乐部"
-   },
-   "kickoff": "2027-01-01T12:50:00Z"
-  },
-  {
-   "id": "1631097",
-   "slug": "spl-neo-ahl-2027-01-01",
-   "league": {
-    "en": "Saudi Professional League",
-    "zh": "沙特联"
-   },
-   "home": {
-    "en": "NEOM SC",
-    "zh": "尼奥姆体育俱乐部"
-   },
-   "away": {
-    "en": "Al Ahli Saudi Club",
-    "zh": "吉达国民"
-   },
-   "kickoff": "2027-01-01T14:00:00Z"
-  },
-  {
-   "id": "1616563",
-   "slug": "el1-wim-pet-2027-01-01",
-   "league": {
-    "en": "League One",
-    "zh": "英格兰足球甲级联赛"
-   },
-   "home": {
-    "en": "AFC Wimbledon",
-    "zh": "AFC温布尔登"
-   },
-   "away": {
-    "en": "Peterborough United FC",
-    "zh": "彼得伯勒联"
-   },
-   "kickoff": "2027-01-01T15:00:00Z"
-  },
-  {
-   "id": "1616564",
-   "slug": "el1-ley-oxf-2027-01-01",
-   "league": {
-    "en": "League One",
-    "zh": "英格兰足球甲级联赛"
-   },
-   "home": {
-    "en": "Leyton Orient FC",
-    "zh": "莱顿东方"
-   },
-   "away": {
-    "en": "Oxford United FC",
-    "zh": "牛津联"
-   },
-   "kickoff": "2027-01-01T15:00:00Z"
-  },
-  {
-   "id": "1616565",
-   "slug": "el1-bar-not-2027-01-01",
-   "league": {
-    "en": "League One",
-    "zh": "英格兰足球甲级联赛"
-   },
-   "home": {
-    "en": "Barnsley FC",
-    "zh": "巴恩斯利"
-   },
-   "away": {
-    "en": "Notts County FC",
-    "zh": "诺茨郡"
-   },
-   "kickoff": "2027-01-01T15:00:00Z"
-  },
-  {
-   "id": "1616566",
-   "slug": "el1-rea-mkd-2027-01-01",
-   "league": {
-    "en": "League One",
-    "zh": "英格兰足球甲级联赛"
-   },
-   "home": {
-    "en": "Reading FC",
-    "zh": "雷丁"
-   },
-   "away": {
-    "en": "Milton Keynes Dons FC",
-    "zh": "米尔顿凯恩斯"
-   },
-   "kickoff": "2027-01-01T15:00:00Z"
-  },
-  {
-   "id": "1616567",
-   "slug": "el1-bro-ste-2027-01-01",
-   "league": {
-    "en": "League One",
-    "zh": "英格兰足球甲级联赛"
-   },
-   "home": {
-    "en": "Bromley FC",
-    "zh": "布罗姆利"
-   },
-   "away": {
-    "en": "Stevenage FC",
-    "zh": "斯蒂夫尼奇"
-   },
-   "kickoff": "2027-01-01T15:00:00Z"
-  },
-  {
-   "id": "1616568",
-   "slug": "el1-bla-don-2027-01-01",
-   "league": {
-    "en": "League One",
-    "zh": "英格兰足球甲级联赛"
-   },
-   "home": {
-    "en": "Blackpool FC",
-    "zh": "布莱克浦"
-   },
-   "away": {
-    "en": "Doncaster Rovers FC",
-    "zh": "唐卡斯特流浪"
-   },
-   "kickoff": "2027-01-01T15:00:00Z"
-  },
-  {
-   "id": "1616569",
-   "slug": "el1-wig-bra-2027-01-01",
-   "league": {
-    "en": "League One",
-    "zh": "英格兰足球甲级联赛"
-   },
-   "home": {
-    "en": "Wigan Athletic FC",
-    "zh": "维冈竞技"
-   },
-   "away": {
-    "en": "Bradford City AFC",
-    "zh": "布拉德福德城"
-   },
-   "kickoff": "2027-01-01T15:00:00Z"
-  },
-  {
-   "id": "1616570",
-   "slug": "el1-wyc-lei-2027-01-01",
-   "league": {
-    "en": "League One",
-    "zh": "英格兰足球甲级联赛"
-   },
-   "home": {
-    "en": "Wycombe Wanderers FC",
-    "zh": "韦康比流浪者"
-   },
-   "away": {
-    "en": "Leicester City FC",
-    "zh": "莱斯特城"
-   },
-   "kickoff": "2027-01-01T15:00:00Z"
-  },
-  {
-   "id": "1616571",
-   "slug": "el1-swe-hud-2027-01-01",
-   "league": {
-    "en": "League One",
-    "zh": "英格兰足球甲级联赛"
-   },
-   "home": {
-    "en": "Sheffield Wednesday FC",
-    "zh": "谢菲尔德星期三"
-   },
-   "away": {
-    "en": "Huddersfield Town AFC",
-    "zh": "哈德斯菲尔德镇"
-   },
-   "kickoff": "2027-01-01T15:00:00Z"
-  },
-  {
-   "id": "1616621",
-   "slug": "el2-swi-cra-2027-01-01",
-   "league": {
-    "en": "League Two",
-    "zh": "英乙"
-   },
-   "home": {
-    "en": "Swindon Town FC",
-    "zh": "斯温登"
-   },
-   "away": {
-    "en": "Crawley Town FC",
-    "zh": "克劳利镇"
-   },
-   "kickoff": "2027-01-01T15:00:00Z"
-  },
-  {
-   "id": "1616622",
-   "slug": "el2-pvl-fle-2027-01-01",
-   "league": {
-    "en": "League Two",
-    "zh": "英乙"
-   },
-   "home": {
-    "en": "Port Vale FC",
-    "zh": "韦尔港"
-   },
-   "away": {
-    "en": "Fleetwood Town FC",
-    "zh": "弗利特伍德镇"
-   },
-   "kickoff": "2027-01-01T15:00:00Z"
-  },
-  {
-   "id": "1616623",
-   "slug": "el2-new-bar-2027-01-01",
-   "league": {
-    "en": "League Two",
-    "zh": "英乙"
-   },
-   "home": {
-    "en": "Newport County AFC",
-    "zh": "纽波特郡"
-   },
-   "away": {
-    "en": "Barnet FC",
-    "zh": "巴尼特"
-   },
-   "kickoff": "2027-01-01T15:00:00Z"
-  },
-  {
-   "id": "1616624",
-   "slug": "el2-wal-che-2027-01-01",
-   "league": {
-    "en": "League Two",
-    "zh": "英乙"
-   },
-   "home": {
-    "en": "Walsall FC",
-    "zh": "沃尔索尔"
-   },
-   "away": {
-    "en": "Cheltenham Town FC",
-    "zh": "切尔滕汉姆"
-   },
-   "kickoff": "2027-01-01T15:00:00Z"
-  },
-  {
-   "id": "1616625",
-   "slug": "el2-roc-ches-2027-01-01",
-   "league": {
-    "en": "League Two",
-    "zh": "英乙"
-   },
-   "home": {
-    "en": "Rochdale AFC",
-    "zh": "罗奇代尔"
-   },
-   "away": {
-    "en": "Chesterfield FC",
-    "zh": "切斯特菲尔德"
-   },
-   "kickoff": "2027-01-01T15:00:00Z"
-  },
-  {
-   "id": "1616626",
-   "slug": "el2-yor-sal-2027-01-01",
-   "league": {
-    "en": "League Two",
-    "zh": "英乙"
-   },
-   "home": {
-    "en": "York City FC",
-    "zh": "约克城"
-   },
-   "away": {
-    "en": "Salford City FC",
-    "zh": "索尔福德城"
-   },
-   "kickoff": "2027-01-01T15:00:00Z"
-  },
-  {
-   "id": "1616627",
-   "slug": "el2-ast-shr-2027-01-01",
-   "league": {
-    "en": "League Two",
-    "zh": "英乙"
-   },
-   "home": {
-    "en": "Accrington Stanley FC",
-    "zh": "艾宁顿斯坦利"
-   },
-   "away": {
-    "en": "Shrewsbury Town FC",
-    "zh": "什鲁斯伯里镇"
-   },
-   "kickoff": "2027-01-01T15:00:00Z"
-  },
-  {
-   "id": "1616628",
-   "slug": "el2-gri-tra-2027-01-01",
-   "league": {
-    "en": "League Two",
-    "zh": "英乙"
-   },
-   "home": {
-    "en": "Grimsby Town FC",
-    "zh": "格林斯比镇"
-   },
-   "away": {
-    "en": "Tranmere Rovers FC",
-    "zh": "特兰米尔流浪"
-   },
-   "kickoff": "2027-01-01T15:00:00Z"
-  },
-  {
-   "id": "1616629",
-   "slug": "el2-cre-old-2027-01-01",
-   "league": {
-    "en": "League Two",
-    "zh": "英乙"
-   },
-   "home": {
-    "en": "Crewe Alexandra FC",
-    "zh": "克鲁"
-   },
-   "away": {
-    "en": "Oldham Athletic AFC",
-    "zh": "奥尔德姆"
-   },
-   "kickoff": "2027-01-01T15:00:00Z"
-  },
-  {
-   "id": "1616630",
-   "slug": "el2-col-rot-2027-01-01",
-   "league": {
-    "en": "League Two",
-    "zh": "英乙"
-   },
-   "home": {
-    "en": "Colchester United FC",
-    "zh": "科尔切斯特联"
-   },
-   "away": {
-    "en": "Rotherham United FC",
-    "zh": "罗瑟勒姆"
-   },
-   "kickoff": "2027-01-01T15:00:00Z"
-  },
-  {
-   "id": "1631323",
-   "slug": "elc-sot-car-2027-01-01",
-   "league": {
-    "en": "EFL Championship",
-    "zh": "英冠"
-   },
-   "home": {
-    "en": "Southampton FC",
-    "zh": "南安普顿"
-   },
-   "away": {
-    "en": "Cardiff City FC",
-    "zh": "卡迪夫城"
-   },
-   "kickoff": "2027-01-01T15:00:00Z"
-  },
-  {
-   "id": "1631325",
-   "slug": "elc-bri-whu-2027-01-01",
-   "league": {
-    "en": "EFL Championship",
-    "zh": "英冠"
-   },
-   "home": {
-    "en": "Bristol City FC",
-    "zh": "布里斯托城"
-   },
-   "away": {
-    "en": "West Ham United FC",
-    "zh": "西汉姆联"
-   },
-   "kickoff": "2027-01-01T15:00:00Z"
-  },
-  {
-   "id": "1631326",
-   "slug": "elc-wba-sto-2027-01-01",
-   "league": {
-    "en": "EFL Championship",
-    "zh": "英冠"
-   },
-   "home": {
-    "en": "West Bromwich Albion FC",
-    "zh": "西布罗姆维奇俱乐部"
-   },
-   "away": {
-    "en": "Stoke City FC",
-    "zh": "斯托克城"
-   },
-   "kickoff": "2027-01-01T15:00:00Z"
-  },
-  {
-   "id": "1631327",
-   "slug": "elc-wat-qpr-2027-01-01",
-   "league": {
-    "en": "EFL Championship",
-    "zh": "英冠"
-   },
-   "home": {
-    "en": "Watford FC",
-    "zh": "沃特福德"
-   },
-   "away": {
-    "en": "Queens Park Rangers FC",
-    "zh": "女王公园巡游者"
-   },
-   "kickoff": "2027-01-01T15:00:00Z"
-  },
-  {
-   "id": "1631328",
-   "slug": "elc-mid-pne-2027-01-01",
-   "league": {
-    "en": "EFL Championship",
-    "zh": "英冠"
-   },
-   "home": {
-    "en": "Middlesbrough FC",
-    "zh": "米德尔斯堡"
-   },
-   "away": {
-    "en": "Preston North End FC",
-    "zh": "普雷斯顿北端"
-   },
-   "kickoff": "2027-01-01T15:00:00Z"
-  },
-  {
-   "id": "1631329",
-   "slug": "elc-bir-por-2027-01-01",
-   "league": {
-    "en": "EFL Championship",
-    "zh": "英冠"
-   },
-   "home": {
-    "en": "Birmingham City FC",
-    "zh": "伯明翰城"
-   },
-   "away": {
-    "en": "Portsmouth FC",
-    "zh": "朴茨茅斯"
-   },
-   "kickoff": "2027-01-01T15:00:00Z"
-  },
-  {
-   "id": "1631330",
-   "slug": "elc-nor-lin-2027-01-01",
-   "league": {
-    "en": "EFL Championship",
-    "zh": "英冠"
-   },
-   "home": {
-    "en": "Norwich City FC",
-    "zh": "诺维奇城"
-   },
-   "away": {
-    "en": "Lincoln City FC",
-    "zh": "林肯城"
-   },
-   "kickoff": "2027-01-01T15:00:00Z"
-  },
-  {
-   "id": "1631331",
-   "slug": "elc-swa-cha-2027-01-01",
-   "league": {
-    "en": "EFL Championship",
-    "zh": "英冠"
-   },
-   "home": {
-    "en": "Swansea City AFC",
-    "zh": "斯旺西城"
-   },
-   "away": {
-    "en": "Charlton Athletic FC",
-    "zh": "查尔顿竞技"
-   },
-   "kickoff": "2027-01-01T15:00:00Z"
-  },
-  {
-   "id": "1631332",
-   "slug": "elc-wre-bol-2027-01-01",
-   "league": {
-    "en": "EFL Championship",
-    "zh": "英冠"
-   },
-   "home": {
-    "en": "Wrexham AFC",
-    "zh": "雷克瑟姆"
-   },
-   "away": {
-    "en": "Bolton Wanderers FC",
-    "zh": "博尔顿 Wanderers"
-   },
-   "kickoff": "2027-01-01T15:00:00Z"
-  },
-  {
-   "id": "1631333",
-   "slug": "elc-der-bbr-2027-01-01",
-   "league": {
-    "en": "EFL Championship",
-    "zh": "英冠"
-   },
-   "home": {
-    "en": "Derby County FC",
-    "zh": "德比郡"
-   },
-   "away": {
-    "en": "Blackburn Rovers FC",
-    "zh": "布莱克本"
-   },
-   "kickoff": "2027-01-01T15:00:00Z"
-  },
   {
    "id": "1631909",
    "slug": "spl-nsr-hil-2027-01-01",
@@ -647,6 +103,23 @@
     "zh": "热那亚板球与"
    },
    "kickoff": "2027-01-02T11:30:00Z"
+  },
+  {
+   "id": "1651094",
+   "slug": "es3-mir-leo-2027-01-02",
+   "league": {
+    "en": "Primera Federación",
+    "zh": "西班牙皇家足协甲级联赛"
+   },
+   "home": {
+    "en": "CD Mirandes",
+    "zh": "米兰德斯体育俱乐部"
+   },
+   "away": {
+    "en": "Cultural Leonesa",
+    "zh": "莱昂内萨文化和体育俱乐部"
+   },
+   "kickoff": "2027-01-02T12:00:00Z"
   },
   {
    "id": "1616095",
@@ -3248,6 +2721,40 @@
     "zh": "卡达真尼斯体育会"
    },
    "kickoff": "2027-01-03T22:00:00Z"
+  },
+  {
+   "id": "1634089",
+   "slug": "clf-vfb-al-2027-01-04",
+   "league": {
+    "en": "Club Friendlies",
+    "zh": "按竞技荣誉排列的足球俱乐部列表"
+   },
+   "home": {
+    "en": "VfB Stuttgart",
+    "zh": "斯图加特"
+   },
+   "away": {
+    "en": "Austria Lustenau",
+    "zh": "奥地利卢斯特瑙体育俱乐部"
+   },
+   "kickoff": "2027-01-04T13:00:00Z"
+  },
+  {
+   "id": "1646809",
+   "slug": "egy1-pyf-eme-2027-01-04",
+   "league": {
+    "en": "egypt premier league",
+    "zh": "埃及足球甲级联赛"
+   },
+   "home": {
+    "en": "Pyramids FC",
+    "zh": "金字塔"
+   },
+   "away": {
+    "en": "El Mokawloon El Arab SC",
+    "zh": "阿拉伯承包商体育俱乐部"
+   },
+   "kickoff": "2027-01-04T15:00:00Z"
   }
  ]
 }

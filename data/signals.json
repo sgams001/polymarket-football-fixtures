@@ -1,37 +1,67 @@
 {
- "updatedAt": "2026-12-30T16:41:37Z",
+ "updatedAt": "2027-01-01T16:01:07Z",
  "version": "v2",
- "count": 1,
+ "count": 3,
  "signals": {
-  "2026-12-30T20:15:00Z|Premier League|Aston Villa FC|Liverpool FC": {
-   "tier": "strict",
+  "2027-01-02T17:00:00Z|Serie A|AS Roma|Frosinone Calcio": {
+   "tier": "core",
    "rules": [
-    {
-     "tier": "strict",
-     "name": "4+ 强信号",
-     "odds": {
-      "s4": 3.9,
-      "s5": 6.0,
-      "s6": 9.0,
-      "s7": 11.0
-     }
-    },
     {
      "tier": "core",
      "name": "4+ 核心",
      "odds": {
-      "s4": 3.9,
-      "s5": 6.0,
-      "s6": 9.0,
-      "s7": 11.0
+      "s4": 4.2,
+      "s5": 4.7,
+      "s6": 6.5,
+      "s7": 5.75
      }
     }
    ],
-   "market_p4p": 0.4988,
-   "model_p4p": 0.4766,
-   "xg_total": 3.562,
-   "ttg4_match_id": "2026-12-30_周三007",
-   "link": "http://43.139.17.37/ttg4/match/2026-12-30_周三007"
+   "market_p4p": 0.6207,
+   "model_p4p": 0.6545,
+   "xg_total": 4.481,
+   "ttg4_match_id": "2027-01-02_周六013",
+   "link": "http://43.139.17.37/ttg4/match/2027-01-02_周六013"
+  },
+  "2027-01-02T20:00:00Z|La Liga|RCD Espanyol de Barcelona|FC Barcelona": {
+   "tier": "core",
+   "rules": [
+    {
+     "tier": "core",
+     "name": "4+ 核心",
+     "odds": {
+      "s4": 4.05,
+      "s5": 5.1,
+      "s6": 7.5,
+      "s7": 6.8
+     }
+    }
+   ],
+   "market_p4p": 0.5773,
+   "model_p4p": 0.685,
+   "xg_total": 4.667,
+   "ttg4_match_id": "2027-01-02_周六017",
+   "link": "http://43.139.17.37/ttg4/match/2027-01-02_周六017"
+  },
+  "2027-01-03T11:30:00Z|Serie A|FC Internazionale Milano|US Sassuolo Calcio": {
+   "tier": "core",
+   "rules": [
+    {
+     "tier": "core",
+     "name": "4+ 核心",
+     "odds": {
+      "s4": 4.2,
+      "s5": 5.2,
+      "s6": 7.5,
+      "s7": 7.5
+     }
+    }
+   ],
+   "market_p4p": 0.556,
+   "model_p4p": 0.7046,
+   "xg_total": 4.792,
+   "ttg4_match_id": "2027-01-03_周日002",
+   "link": "http://43.139.17.37/ttg4/match/2027-01-03_周日002"
   }
  }
 }
