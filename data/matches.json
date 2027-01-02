@@ -1,194 +1,7 @@
 {
- "updatedAt": "2027-01-02T16:01:07Z",
- "count": 112,
+ "updatedAt": "2027-01-02T17:41:31Z",
+ "count": 109,
  "matches": [
-  {
-   "id": "1621515",
-   "slug": "serc-pin-lat-2027-01-02",
-   "league": {
-    "en": "Serie C",
-    "zh": "意丙"
-   },
-   "home": {
-    "en": "ASD Pineto Calcio",
-    "zh": "皮内托"
-   },
-   "away": {
-    "en": "Latina Calcio",
-    "zh": "拉蒂纳体育俱乐部"
-   },
-   "kickoff": "2027-01-02T16:30:00Z"
-  },
-  {
-   "id": "1621516",
-   "slug": "serc-ssm-alt-2027-01-02",
-   "league": {
-    "en": "Serie C",
-    "zh": "意丙"
-   },
-   "home": {
-    "en": "SS Monopoli",
-    "zh": "蒙诺波利"
-   },
-   "away": {
-    "en": "Altamura Societa' Sportiva SRL",
-    "zh": "巴勒莫"
-   },
-   "kickoff": "2027-01-02T16:30:00Z"
-  },
-  {
-   "id": "1621517",
-   "slug": "serc-cos-cer-2027-01-02",
-   "league": {
-    "en": "Serie C",
-    "zh": "意丙"
-   },
-   "home": {
-    "en": "Cosenza Calcio",
-    "zh": "科森扎"
-   },
-   "away": {
-    "en": "Audace Cerignola",
-    "zh": "切里尼奥拉奥达切"
-   },
-   "kickoff": "2027-01-02T16:30:00Z"
-  },
-  {
-   "id": "1621518",
-   "slug": "serc-sav-azp-2027-01-02",
-   "league": {
-    "en": "Serie C",
-    "zh": "意丙"
-   },
-   "home": {
-    "en": "AC Savoia 1908",
-    "zh": "萨瓦1908"
-   },
-   "away": {
-    "en": "AZ Picerno",
-    "zh": "皮切尔诺"
-   },
-   "kickoff": "2027-01-02T16:30:00Z"
-  },
-  {
-   "id": "1637238",
-   "slug": "spl-qad-kha-2027-01-02",
-   "league": {
-    "en": "Saudi Professional League",
-    "zh": "沙特联"
-   },
-   "home": {
-    "en": "Al Qadisiyah Saudi Club",
-    "zh": "胡拜尔库迪西亚"
-   },
-   "away": {
-    "en": "Al Khaleej Saudi Club",
-    "zh": "赛哈特海湾"
-   },
-   "kickoff": "2027-01-02T16:30:00Z"
-  },
-  {
-   "id": "1651614",
-   "slug": "es3-gim-maj-2027-01-02",
-   "league": {
-    "en": "Primera Federación",
-    "zh": "西班牙皇家足协甲级联赛"
-   },
-   "home": {
-    "en": "Gimnastic de Tarragona",
-    "zh": "塔拉戈纳体操"
-   },
-   "away": {
-    "en": "CF Rayo Majadahonda",
-    "zh": "马哈达翁达闪电"
-   },
-   "kickoff": "2027-01-02T16:30:00Z"
-  },
-  {
-   "id": "1616998",
-   "slug": "sea-rom-fro-2027-01-02",
-   "league": {
-    "en": "Serie A",
-    "zh": "意甲"
-   },
-   "home": {
-    "en": "AS Roma",
-    "zh": "罗马"
-   },
-   "away": {
-    "en": "Frosinone Calcio",
-    "zh": "弗罗西诺内"
-   },
-   "kickoff": "2027-01-02T17:00:00Z"
-  },
-  {
-   "id": "1617032",
-   "slug": "epl-bou-ast-2027-01-02",
-   "league": {
-    "en": "Premier League",
-    "zh": "英超"
-   },
-   "home": {
-    "en": "AFC Bournemouth",
-    "zh": "伯恩茅斯"
-   },
-   "away": {
-    "en": "Aston Villa FC",
-    "zh": "阿斯顿维拉"
-   },
-   "kickoff": "2027-01-02T17:30:00Z"
-  },
-  {
-   "id": "1617081",
-   "slug": "lal-rso-osa-2027-01-02",
-   "league": {
-    "en": "La Liga",
-    "zh": "西甲"
-   },
-   "home": {
-    "en": "Real Sociedad de Fútbol",
-    "zh": "皇家 Sociedad"
-   },
-   "away": {
-    "en": "CA Osasuna",
-    "zh": "奥萨苏纳"
-   },
-   "kickoff": "2027-01-02T17:30:00Z"
-  },
-  {
-   "id": "1621734",
-   "slug": "isr-mpt-bei-2027-01-02",
-   "league": {
-    "en": "Israel Premier League",
-    "zh": "以超"
-   },
-   "home": {
-    "en": "Maccabi Petah Tikva FC",
-    "zh": "佩塔提克瓦马卡比"
-   },
-   "away": {
-    "en": "Beitar Jerusalem FC",
-    "zh": "耶路撒冷贝塔尔"
-   },
-   "kickoff": "2027-01-02T17:30:00Z"
-  },
-  {
-   "id": "1637271",
-   "slug": "es2-vld-bur-2027-01-02",
-   "league": {
-    "en": "La Liga 2",
-    "zh": "西班牙足球乙级联赛"
-   },
-   "home": {
-    "en": "Real Valladolid CF",
-    "zh": "皇家巴利亚多利德"
-   },
-   "away": {
-    "en": "Burgos CF",
-    "zh": "布尔戈斯"
-   },
-   "kickoff": "2027-01-02T17:30:00Z"
-  },
   {
    "id": "1651804",
    "slug": "es3-ala-pon-2027-01-02",
@@ -987,6 +800,91 @@
     "zh": "阿伯丁"
    },
    "kickoff": "2027-01-03T14:30:00Z"
+  },
+  {
+   "id": "1656055",
+   "slug": "es3-avi-cac-2027-01-03",
+   "league": {
+    "en": "Primera Federación",
+    "zh": "西班牙皇家足协甲级联赛"
+   },
+   "home": {
+    "en": "Real Aviles CF",
+    "zh": "皇家阿维莱斯工业"
+   },
+   "away": {
+    "en": "CP Cacereno SAD",
+    "zh": "卡塞雷尼奥体育中心俱乐部"
+   },
+   "kickoff": "2027-01-03T15:00:00Z"
+  },
+  {
+   "id": "1656056",
+   "slug": "es3-ter-ant-2027-01-03",
+   "league": {
+    "en": "Primera Federación",
+    "zh": "西班牙皇家足协甲级联赛"
+   },
+   "home": {
+    "en": "CD Teruel",
+    "zh": "特鲁埃尔体育俱乐部"
+   },
+   "away": {
+    "en": "Antequera CF",
+    "zh": "安特克拉"
+   },
+   "kickoff": "2027-01-03T15:00:00Z"
+  },
+  {
+   "id": "1656311",
+   "slug": "es3-cor-fer-2027-01-03",
+   "league": {
+    "en": "Primera Federación",
+    "zh": "西班牙皇家足协甲级联赛"
+   },
+   "home": {
+    "en": "CD Coria",
+    "zh": "科里亚体育"
+   },
+   "away": {
+    "en": "Racing Club de Ferrol",
+    "zh": "费罗尔竞赛会"
+   },
+   "kickoff": "2027-01-03T15:00:00Z"
+  },
+  {
+   "id": "1656312",
+   "slug": "es3-sp-acg-2027-01-03",
+   "league": {
+    "en": "Primera Federación",
+    "zh": "西班牙皇家足协甲级联赛"
+   },
+   "home": {
+    "en": "SD Ponferradina",
+    "zh": "蓬费拉迪纳体育协会"
+   },
+   "away": {
+    "en": "Arenas Club Getxo",
+    "zh": "格乔阿雷纳斯俱乐部"
+   },
+   "kickoff": "2027-01-03T15:00:00Z"
+  },
+  {
+   "id": "1656314",
+   "slug": "es3-alg-zar-2027-01-03",
+   "league": {
+    "en": "Primera Federación",
+    "zh": "西班牙皇家足协甲级联赛"
+   },
+   "home": {
+    "en": "CF Algeciras",
+    "zh": "阿尔赫西拉斯"
+   },
+   "away": {
+    "en": "Real Zaragoza",
+    "zh": "皇家萨拉戈萨"
+   },
+   "kickoff": "2027-01-03T15:00:00Z"
   },
   {
    "id": "1621306",
@@ -1905,6 +1803,57 @@
     "zh": "国民体育俱乐部 (埃及)"
    },
    "kickoff": "2027-01-05T15:00:00Z"
+  },
+  {
+   "id": "1608188",
+   "slug": "trsk-tra-fen-2027-01-05",
+   "league": {
+    "en": "TFF Super Kupa",
+    "zh": "土耳其超级杯"
+   },
+   "home": {
+    "en": "Trabzonspor",
+    "zh": "特拉布宗体育"
+   },
+   "away": {
+    "en": "Fenerbahçe SK",
+    "zh": "费内巴切体育俱乐部"
+   },
+   "kickoff": "2027-01-05T17:30:00Z"
+  },
+  {
+   "id": "1631956",
+   "slug": "sea-ven-rom-2027-01-05",
+   "league": {
+    "en": "Serie A",
+    "zh": "意甲"
+   },
+   "home": {
+    "en": "Venezia FC",
+    "zh": "威尼斯"
+   },
+   "away": {
+    "en": "AS Roma",
+    "zh": "罗马"
+   },
+   "kickoff": "2027-01-05T17:30:00Z"
+  },
+  {
+   "id": "1631957",
+   "slug": "sea-gen-mon-2027-01-05",
+   "league": {
+    "en": "Serie A",
+    "zh": "意甲"
+   },
+   "home": {
+    "en": "Genoa CFC",
+    "zh": "热那亚板球与"
+   },
+   "away": {
+    "en": "AC Monza",
+    "zh": "蒙扎"
+   },
+   "kickoff": "2027-01-05T17:30:00Z"
   }
  ]
 }
