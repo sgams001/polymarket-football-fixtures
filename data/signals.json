@@ -1,8 +1,48 @@
 {
- "updatedAt": "2027-01-01T23:00:42Z",
+ "updatedAt": "2027-01-02T04:01:13Z",
  "version": "v2",
- "count": 3,
+ "count": 5,
  "signals": {
+  "2027-01-02T15:00:00Z|Premier League|Arsenal FC|Ipswich Town FC": {
+   "tier": "core",
+   "rules": [
+    {
+     "tier": "core",
+     "name": "4+ 核心",
+     "odds": {
+      "s4": 4.4,
+      "s5": 6.1,
+      "s6": 9.75,
+      "s7": 11.0
+     }
+    }
+   ],
+   "market_p4p": 0.4664,
+   "model_p4p": 0.6477,
+   "xg_total": 4.441,
+   "ttg4_match_id": "2027-01-02_周六006",
+   "link": "http://43.139.17.37/ttg4/match/2027-01-02_周六006"
+  },
+  "2027-01-02T15:00:00Z|Premier League|Liverpool FC|Coventry City FC": {
+   "tier": "core",
+   "rules": [
+    {
+     "tier": "core",
+     "name": "4+ 核心",
+     "odds": {
+      "s4": 4.15,
+      "s5": 5.5,
+      "s6": 8.0,
+      "s7": 8.5
+     }
+    }
+   ],
+   "market_p4p": 0.5311,
+   "model_p4p": 0.6819,
+   "xg_total": 4.647,
+   "ttg4_match_id": "2027-01-02_周六009",
+   "link": "http://43.139.17.37/ttg4/match/2027-01-02_周六009"
+  },
   "2027-01-02T17:00:00Z|Serie A|AS Roma|Frosinone Calcio": {
    "tier": "core",
    "rules": [
@@ -12,12 +52,12 @@
      "odds": {
       "s4": 4.2,
       "s5": 4.7,
-      "s6": 6.5,
-      "s7": 5.75
+      "s6": 6.2,
+      "s7": 5.0
      }
     }
    ],
-   "market_p4p": 0.6207,
+   "market_p4p": 0.6472,
    "model_p4p": 0.6545,
    "xg_total": 4.481,
    "ttg4_match_id": "2027-01-02_周六013",
