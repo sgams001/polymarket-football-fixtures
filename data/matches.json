@@ -1,41 +1,7 @@
 {
- "updatedAt": "2027-01-02T04:04:49Z",
- "count": 180,
+ "updatedAt": "2027-01-02T11:50:56Z",
+ "count": 178,
  "matches": [
-  {
-   "id": "1588677",
-   "slug": "aus-syd-bri-2027-01-02",
-   "league": {
-    "en": "Australian A-League",
-    "zh": "澳超"
-   },
-   "home": {
-    "en": "Sydney FC",
-    "zh": "悉尼"
-   },
-   "away": {
-    "en": "Brisbane Roar FC",
-    "zh": "布里斯班狮吼"
-   },
-   "kickoff": "2027-01-02T08:40:00Z"
-  },
-  {
-   "id": "1615820",
-   "slug": "sea-cag-gen-2027-01-02",
-   "league": {
-    "en": "Serie A",
-    "zh": "意甲"
-   },
-   "home": {
-    "en": "Cagliari Calcio",
-    "zh": "卡利亚里"
-   },
-   "away": {
-    "en": "Genoa CFC",
-    "zh": "热那亚板球与"
-   },
-   "kickoff": "2027-01-02T11:30:00Z"
-  },
   {
    "id": "1651094",
    "slug": "es3-mir-leo-2027-01-02",
